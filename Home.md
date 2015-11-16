@@ -30,9 +30,9 @@ Markups and crosshair are also very useful tools. Please, check the following li
 
 
 ## Modules description 
-Documentation about the Slicer modules is available at the following link:   http://slicer.org/slicerWiki/index.php/Documentation/4.5#Modules_by_name
+Documentation for the Slicer modules is available at the following link:   http://slicer.org/slicerWiki/index.php/Documentation/4.5#Modules_by_name
 
-Proper documentation of SlicerAstro modules is not available at the moment, 
+Proper documentation for SlicerAstro modules is not available at the moment, 
 but please check:  
 https://github.com/Punzo/SlicerAstro/wiki/SlicerAstroModules 
  
