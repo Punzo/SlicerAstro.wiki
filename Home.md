@@ -16,8 +16,8 @@ For general information about 3-DSlicer and tutorials we refer to
 * http://slicer.org/slicerWiki/index.php/Documentation/Nightly/Training
 
 ## The interface
-Many information are given here:
-* http://slicer.org/slicerWiki/index.php/Documentation/4.5/SlicerApplication/MainApplicationGUI
+For information about the GUI and the navigation, we refer to the Slicer documentation:
+* http://slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/MainApplicationGUI
 * http://www.na-mic.org/Wiki/images/7/71/3DDataLoadingandVisualization_SoniaPujol_slicer4.4.pdf
 * and Welcome module (see the picture below) 
 
