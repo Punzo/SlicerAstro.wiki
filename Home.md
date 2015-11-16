@@ -22,7 +22,7 @@ Many information are given here:
 
 ![Welcome module](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki1.png)
 
-## The Modules description 
+## Modules description 
 See http://slicer.org/slicerWiki/index.php/Documentation/4.5#Modules_by_name
 
 Warning: only few of them are available in the pre-alpha release https://github.com/Punzo/SlicerAstro/releases/tag/Alpha-Linux 
