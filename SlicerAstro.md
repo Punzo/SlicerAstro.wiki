@@ -11,11 +11,20 @@ Fig1: AstroDataProbe module. Warning: the interface has to be designed still. Fe
 
 Take care of display the fits files. The interface is composed by three principal blocks:
 
-### Volume information: regards the display coordiantes
+### Volume information: 
+
+Regards the display coordiantes
+
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki4.png)
 
-### Display: control the 2-D Views color function
+### Display: 
+
+Control the 2-D Views color function
+
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki5.png)
 
-### Rendering: control the 3-D Views color transfer function and parameters for the rendering
+### Rendering: 
+
+Control the 3-D Views color transfer function and parameters for the rendering
+
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki6.png)
