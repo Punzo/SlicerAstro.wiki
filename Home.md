@@ -31,7 +31,7 @@ Warning: only few of them are available in the pre-alpha release https://github.
 
 ## Python interactor:
 
-It is a very useful util to access run-time the Slicer classes (fits data are stored in the AstroVolume class). 
+It is a very useful util to access run-time the Slicer classes (e.g. the data of the fits file are stored in the AstroVolume class). 
 
 See:
 * https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Python_scripting
