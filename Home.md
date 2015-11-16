@@ -18,6 +18,7 @@ For general information about 3-DSlicer and tutorials we refer to
 ## The interface
 Many information are given here:
 * http://slicer.org/slicerWiki/index.php/Documentation/4.5/SlicerApplication/MainApplicationGUI
+* http://www.na-mic.org/Wiki/images/7/71/3DDataLoadingandVisualization_SoniaPujol_slicer4.4.pdf
 * and Welcome module (see the picture below) 
 
 ![Welcome module](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki1.png)
@@ -37,5 +38,4 @@ See:
 * http://www.slicer.org/slicerWiki/images/d/d7/Slicer4_ProgrammingTutorial_SPujol-SPieper_slicer4.4.pdf
 
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki7.png)
-
 
