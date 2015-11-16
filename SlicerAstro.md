@@ -13,7 +13,7 @@ Take care of display the fits files. The interface is composed by three principa
 
 ### Volume information: 
 
-Regards the display coordiantes
+Control the display coordiantes
 
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki4.png)
 
