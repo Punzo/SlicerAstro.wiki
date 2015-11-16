@@ -39,7 +39,7 @@ https://github.com/Punzo/SlicerAstro/wiki/SlicerAstroModules
 Warning: only few of them are available in the pre-alpha release https://github.com/Punzo/SlicerAstro/releases/tag/Alpha-Linux 
 (all the medical medical images analysis modules has been removed). 
 
-## Python interactor:
+## Python interactor
 
 It is a very useful util to access run-time the Slicer classes (e.g. the data of the fits file are stored in the AstroVolume class). 
 
