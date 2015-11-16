@@ -30,8 +30,12 @@ Markups and crosshair are also very useful tools. Please, check the following li
 
 
 ## Modules description 
-See http://slicer.org/slicerWiki/index.php/Documentation/4.5#Modules_by_name
+Documentation about the Slicer modules is available at the following link:   http://slicer.org/slicerWiki/index.php/Documentation/4.5#Modules_by_name
 
+Proper documentation of SlicerAstro modules is not available at the moment, 
+but please check:  
+https://github.com/Punzo/SlicerAstro/wiki/SlicerAstroModules 
+ 
 Warning: only few of them are available in the pre-alpha release https://github.com/Punzo/SlicerAstro/releases/tag/Alpha-Linux 
 (all the medical medical images analysis modules has been removed). 
 
