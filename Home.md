@@ -31,11 +31,10 @@ Warning: only few of them are available in the pre-alpha release https://github.
 
 ## Python interactor:
 
-It is a very useful util to access the Slicer class (data are stored in AstroVolume class) run-time. 
+It is a very useful util to access run-time the Slicer classes (fits data are stored in the AstroVolume class). 
 
 See:
 * https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Python_scripting
 * http://www.slicer.org/slicerWiki/images/d/d7/Slicer4_ProgrammingTutorial_SPujol-SPieper_slicer4.4.pdf
 
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki7.png)
-
