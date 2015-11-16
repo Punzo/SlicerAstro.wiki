@@ -8,7 +8,7 @@
 A pre-Alpha release of SlicerAstro, an (unofficial, for the moment) extension of 3-DSlicer is available here:
 https://github.com/Punzo/SlicerAstro/releases/tag/Alpha-Linux
 
-SlicerAstro, at the moment, enables the loading of fits file and display of Astronomical World Coordinates in 3-DSlicer. This pre-release is meant to be temporary. As soon as more (stable) features will be added to SlicerAstro, it will be released officially as a 3-DSlicer extension.
+SlicerAstro, at the moment, enables the loading of fits file and display of Astronomical World Coordinates in 3-DSlicer. The pre-alpha-release is meant to be temporary. As soon as more (stable) features will be added to SlicerAstro, it will be released officially as a 3-DSlicer extension.
 
 For general information and tutorials we refer to 
 * http://www.slicer.org/ 
