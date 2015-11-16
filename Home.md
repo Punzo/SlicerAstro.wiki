@@ -28,6 +28,9 @@ See http://slicer.org/slicerWiki/index.php/Documentation/4.5#Modules_by_name
 Warning: only few of them are available in the pre-alpha release https://github.com/Punzo/SlicerAstro/releases/tag/Alpha-Linux 
 (all the medical medical images analysis modules has been removed). 
 
-
+## Python interactor:
+It is a very useful utily for example to access the data run-time. 
+See https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Python_scripting
+![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki7.png)
 
 
