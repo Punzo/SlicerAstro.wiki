@@ -21,7 +21,7 @@ Many information are given here:
 * http://www.na-mic.org/Wiki/images/7/71/3DDataLoadingandVisualization_SoniaPujol_slicer4.4.pdf
 * and Welcome module (see the picture below) 
 
-Markups and crosshair are also very useful tools. Check 
+Markups and crosshair are also very useful tools. Check: 
 * http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/MouseandKeyboardShortcuts
 * http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Modules/Markups
 
