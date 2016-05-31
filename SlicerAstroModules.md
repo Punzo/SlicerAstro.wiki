@@ -22,7 +22,7 @@ Control the 3-D Views color transfer function and parameters for the rendering
 
 ## AstroDataProbe 
 
-Take care of display WCS coordinates. At the moment no interface is released for this module. Feedback regarding the desired functionality will be appreciated (i.e. tool for transformation of coordinate system reference, display of WCS in hours/minutes/seconds, etc.; see Fig1). 
+Take care of display WCS coordinates. At the moment no interface is released for this module. Feedback regarding the desired functionality will be appreciated (i.e. tool for transformation of coordinate system reference, display of WCS in hours/minutes/seconds, etc.). 
 
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki3.png)
 
