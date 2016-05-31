@@ -25,6 +25,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 * First desing of the AstroVolume interface done.
 * Added WCS axis in the 2-D views. 
 * Customization of 2-D and 3-D Views.
+* Done!
 </div>
 
 <h3> Progress (3):  </h3>
@@ -32,6 +33,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 * interface designed;
 * Logic methods implemented on CPU (OpenMP);
 * Logic methods implemented on GPU (OpenGL);
+* Done!
 </div>
 
 <h3> General NOTE  </h3>
