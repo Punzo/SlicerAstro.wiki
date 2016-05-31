@@ -42,7 +42,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 
 ## Get SlicerAstro
 
-SlicerAstro soon will be an official extenstion. It will be possible to donwload it unsing 3-DSlicer the extension manager tool:
+SlicerAstro soon will be an official 3-DSlicer extension (31/05/2016). It will be possible to donwload it unsing 3-DSlicer the extension manager tool:
 http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/ExtensionsManager
 
 For general information about 3-DSlicer and tutorials we refer to 
