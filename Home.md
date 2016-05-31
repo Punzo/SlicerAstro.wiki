@@ -40,7 +40,10 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 * at the moment SlicerAstro doesn't "align" label and foreground volume to the background. This means that, at the moment, the users should take care to load datacubes with same gridding and and same WCS.
 </div>
 
-SlicerAstro, at the moment, enables the loading of fits file and display of Astronomical World Coordinates in 3-DSlicer. The pre-alpha-release is meant to be temporary. As soon as more (stable) features will be added to SlicerAstro, it will be released officially as a 3-DSlicer extension.
+## Get SlicerAstro
+
+SlicerAstro soon will be an official extenstion. It will be possible to donwload it unsing 3-DSlicer the extension manager tool:
+http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/ExtensionsManager
 
 For general information about 3-DSlicer and tutorials we refer to 
 * http://www.slicer.org/ 
