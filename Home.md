@@ -50,7 +50,7 @@ http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplicat
 **SlcierAstro not available in the ExtesionManager at the moment (01/June/2016). Please recheck in one week.**
 
 After the installation, please configure the settings (to open the popup interface press ctrl+2) with the following instruction:
-* Volume Rendering: setup if the default rendering piepeling runs on CPU or GPU.
+* Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU.
 * Modules: skip loading CLI modules as shown in figure: 
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png)
 restart. </div>
