@@ -48,9 +48,12 @@ SlicerAstro is an official 3-DSlicer extension. Please, donwload it using the 3-
 http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/ExtensionsManager
 
 After the installation, please configure the settings (to open the popup interface press ctrl+2) with the following instruction:
-* Modules: 
-** A) 
+* Modules: skip loading CLI modules as shown in figure: 
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png)
+restart, and unclick all the remaining modules which are not includes in the following list:
+Annotations, AstroDataProbe, AstroVolume, Cameras, Charting, Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups, Models, Reformat, Scene Views, Smooth Volume, 
+Subject Hierarchy, Tables, Transforms, Volume Rendering, Volumes, Welcome to Slicer.
+*Volume Rendering: setup if the defualt rendering piepeling runs on CPU or GPU.
 
 For general information about 3-DSlicer and tutorials we refer to 
 * http://www.slicer.org/ 
