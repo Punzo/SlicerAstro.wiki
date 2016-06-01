@@ -58,7 +58,7 @@ P.S. some medical modules will be still present in the interface. While later on
 Annotations, AstroDataProbe, AstroVolume, Cameras, Charting, Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups, Models, Reformat, Scene Views, Smooth Volume, 
 Subject Hierarchy, Tables, Transforms, Volume Rendering, Volumes, Welcome to Slicer.
 
-* Volume Rendering: setup if the defualt rendering piepeling runs on CPU or GPU.
+* Volume Rendering: setup if the default rendering piepeling runs on CPU or GPU.
 
 For general information about 3-DSlicer and tutorials we refer to 
 * http://www.slicer.org/ 
