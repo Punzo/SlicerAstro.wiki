@@ -60,7 +60,7 @@ After the installation, please configure the settings (to open the popup interfa
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png)
 restart. </div>
 
-P.S. some medical modules will be still present in the interface. While later on this procedure may be done automatically; at the moment, they may be removed in the same setting section by unclicking all the remaining modules which are not included in the following list:
+P.S. some medical modules will be still present in the interface. While later on this procedure may be implemented as an automatic routine; at the moment, they may be removed in the same setting section by unclicking all the remaining modules which are not included in the following list:
 Annotations, AstroDataProbe, AstroVolume, Cameras, Charting, Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups, Models, Reformat, Scene Views, Smooth Volume, 
 Subject Hierarchy, Tables, Transforms, Volume Rendering, Volumes, Welcome to Slicer.
 
