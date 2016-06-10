@@ -10,10 +10,10 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 
 <h3> Objective: general description</h3>
 * [x] 1) proper visualization of astronomical data cubes: using data astronomical data formats, such as FITS, and astronomical world coordinates system (WCS);
-* [] 2) generation of Histogram, flux density profiles, moment maps and position-velocity diagrams linked with the 3-D view;
+* [ ] 2) generation of Histogram, flux density profiles, moment maps and position-velocity diagrams linked with the 3-D view;
 * [x] 3) enabling interactive smoothing in all three dimensions;
-* [] 4) interactive HI data modeling coupled to visualization;
-* [] 5) introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
+* [ ] 4) interactive HI data modeling coupled to visualization;
+* [ ] 5) introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
 </div>
 
 <h3> Progress (1):  </h3>
@@ -37,11 +37,11 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 </div>
 
 <h3> Progress (4):  </h3>
-* [] implementing ClouadLasso (3-D Lasso) effect in the segmentation editor
-* [] enabling AstroWCSDispaly for SegmentationNodes (AstroSegmentationNode)
-* [] adding tilted-ring model routines (3DBarolo, Tirific);
-* [] visualziation: use segmentation for models, implement 3-D Views link.
-* [] Done!
+* [ ] implementing ClouadLasso (3-D Lasso) effect in the segmentation editor
+* [ ] enabling AstroWCSDispaly for SegmentationNodes (AstroSegmentationNode)
+* [ ] adding tilted-ring model routines (3DBarolo, Tirific);
+* [ ] visualziation: use segmentation for models, implement 3-D Views link.
+* [ ] Done!
 </div>
 
 <h3> General NOTE  </h3>
