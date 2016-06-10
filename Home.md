@@ -50,6 +50,10 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 * [ ] visualziation: use segmentation for models, implement 3-D Views link;
 </div>
 
+<h3> Progress (5):  </h3>
+* [ ] implementing SAMP protocol in SlicerAstro;
+</div>
+
 <h3> General NOTE  </h3>
 * at the moment the SlicerAstro is not aware of the CELLSCAL keyword.
 * at the moment datacubes NAXIS>3 not supported (NAXIS=4 and NAXIS4=1 -> NAXIS=3).
