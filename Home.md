@@ -9,31 +9,39 @@
 Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automated processing using the full 3-D information (two positional dimensions and one spectral dimension) to find and characterize HI objects is imperative. In this context, visualization is an essential tool for enabling qualitative and quantitative human control on an automated source finding and analysis pipeline. Visual Analytics, the combination of automated data processing and human reasoning, creativity and intuition, supported by interactive visualization, enables flexible and fast interaction with the 3-D data, helping the astronomer to deal with the analysis of complex sources. 3-D visualization, coupled to modeling, provides additional capabilities helping the discovery and analysis of subtle structures in the 3-D domain.
 
 <h3> Objective: general description</h3>
-* 1) proper visualization of astronomical data cubes: using data astronomical data formats, such as FITS, and astronomical world coordinates system (WCS);
-* 2) generation of Histogram, flux density profiles, moment maps and position-velocity diagrams linked with the 3-D view;
-* 3) enabling interactive smoothing in all three dimensions;
-* 4) interactive HI data modeling coupled to visualization;
-* 5) introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
+* [x] 1) proper visualization of astronomical data cubes: using data astronomical data formats, such as FITS, and astronomical world coordinates system (WCS);
+* [] 2) generation of Histogram, flux density profiles, moment maps and position-velocity diagrams linked with the 3-D view;
+* [x] 3) enabling interactive smoothing in all three dimensions;
+* [] 4) interactive HI data modeling coupled to visualization;
+* [] 5) introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
 </div>
 
 <h3> Progress (1):  </h3>
-* FITS reader and AstroVolume done;
-* WCS included in AstroVolume.
-* Added AstroLabelMapVolume (WCS compatible).
-* Generalization of qSlicerUnits.
-* Slicer dataProbe moduile overrided with AstroDataProbe one.
-* First desing of the AstroVolume interface done.
-* Added WCS axis in the 2-D views. 
-* Customization of 2-D and 3-D Views.
-* Done!
+* [x] FITS reader and AstroVolume done;
+* [x] WCS included in AstroVolume.
+* [x] Added AstroLabelMapVolume (WCS compatible).
+* [x] Generalization of qSlicerUnits.
+* [x] Slicer dataProbe moduile overrided with AstroDataProbe one.
+* [x] First desing of the AstroVolume interface done.
+* [x] Added WCS axis in the 2-D views. 
+* [x] Customization of 2-D and 3-D Views.
+* [x] Done!
 </div>
 
 <h3> Progress (3):  </h3>
-* module created;
-* interface designed;
-* Logic methods implemented on CPU (OpenMP);
-* Logic methods implemented on GPU (OpenGL);
-* Done!
+* [x] module created;
+* [x] interface designed;
+* [x] Logic methods implemented on CPU (OpenMP);
+* [x] Logic methods implemented on GPU (OpenGL);
+* [x] Done!
+</div>
+
+<h3> Progress (4):  </h3>
+* [] implementing ClouadLasso (3-D Lasso) effect in the segmentation editor
+* [] enabling AstroWCSDispaly for SegmentationNodes (AstroSegmentationNode)
+* [] adding tilted-ring model routines (3DBarolo, Tirific);
+* [] visualziation: use segmentation for models, implement 3-D Views link.
+* [] Done!
 </div>
 
 <h3> General NOTE  </h3>
