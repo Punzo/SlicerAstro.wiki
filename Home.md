@@ -25,7 +25,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 * [x] First desing of the AstroVolume interface done;
 * [x] Added WCS axis in the 2-D views;
 * [x] Customization of 2-D and 3-D Views;
-* [x] Welcoming to SlicerAstro and AstroSampleData implemented;
+* [x] Welcoming to SlicerAstro and AstroSampleData modules implemented;
 * [x] Done!
 </div>
 
