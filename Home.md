@@ -18,14 +18,21 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 
 <h3> Progress (1):  </h3>
 * [x] FITS reader and AstroVolume done;
-* [x] WCS included in AstroVolume.
-* [x] Added AstroLabelMapVolume (WCS compatible).
-* [x] Generalization of qSlicerUnits.
-* [x] Slicer dataProbe moduile overrided with AstroDataProbe one.
-* [x] First desing of the AstroVolume interface done.
-* [x] Added WCS axis in the 2-D views. 
-* [x] Customization of 2-D and 3-D Views.
+* [x] WCS included in AstroVolume;
+* [x] Added AstroLabelMapVolume (WCS compatible);
+* [x] Generalization of qSlicerUnits;
+* [x] Slicer dataProbe moduile overrided with AstroDataProbe one;
+* [x] First desing of the AstroVolume interface done;
+* [x] Added WCS axis in the 2-D views;
+* [x] Customization of 2-D and 3-D Views;
 * [x] Done!
+</div>
+
+<h3> Progress (2):  </h3>
+* [ ] Histogram;
+* [ ] flux density profiles;
+* [ ] moment maps;
+* [ ] position-velocity diagrams;
 </div>
 
 <h3> Progress (3):  </h3>
@@ -41,7 +48,6 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 * [ ] enabling AstroWCSDispaly for SegmentationNodes (AstroSegmentationNode);
 * [ ] adding tilted-ring model routines (3DBarolo, Tirific);
 * [ ] visualziation: use segmentation for models, implement 3-D Views link;
-* [ ] Done!
 </div>
 
 <h3> General NOTE  </h3>
