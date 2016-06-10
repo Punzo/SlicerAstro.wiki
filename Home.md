@@ -37,16 +37,16 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 </div>
 
 <h3> Progress (4):  </h3>
-* [ ] implementing ClouadLasso (3-D Lasso) effect in the segmentation editor
-* [ ] enabling AstroWCSDispaly for SegmentationNodes (AstroSegmentationNode)
+* [ ] implementing ClouadLasso (3-D Lasso) effect in the segmentation editor;
+* [ ] enabling AstroWCSDispaly for SegmentationNodes (AstroSegmentationNode);
 * [ ] adding tilted-ring model routines (3DBarolo, Tirific);
-* [ ] visualziation: use segmentation for models, implement 3-D Views link.
+* [ ] visualziation: use segmentation for models, implement 3-D Views link;
 * [ ] Done!
 </div>
 
 <h3> General NOTE  </h3>
-* at the moment the SlicerAstro is not aware of the CELLSCAL keyword
-* at the moment datacubes NAXIS>3 not supported (NAXIS=4 and NAXIS4=1 -> NAXIS=3)
+* at the moment the SlicerAstro is not aware of the CELLSCAL keyword.
+* at the moment datacubes NAXIS>3 not supported (NAXIS=4 and NAXIS4=1 -> NAXIS=3).
 * In Slicer is possible to overley two datacube in the 2-D visualziation Views. However, at the moment, SlicerAstro does not perform any regridding and/or reprojection operation. This means that, at the moment, the users should take care to load datacubes with same gridding and and same WCS if she/he desires to overlay them on the 2-D Views.
 </div>
 
