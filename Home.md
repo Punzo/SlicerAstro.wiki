@@ -47,7 +47,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 <h3> General NOTE  </h3>
 * at the moment the SlicerAstro is not aware of the CELLSCAL keyword
 * at the moment datacubes NAXIS>3 not supported (NAXIS=4 and NAXIS4=1 -> NAXIS=3)
-* at the moment SlicerAstro doesn't "align" label and foreground volume to the background. This means that, at the moment, the users should take care to load datacubes with same gridding and and same WCS.
+* In Slicer is possible to overley two datacube in the 2-D visualziation Views. However, at the moment, SlicerAstro does not perform any regridding and/or reprojection operation. This means that, at the moment, the users should take care to load datacubes with same gridding and and same WCS if she/he desires to overlay them on the 2-D Views.
 </div>
 
 ## Get SlicerAstro
