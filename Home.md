@@ -56,13 +56,9 @@ http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplicat
 
 After the installation, please configure the settings (to open the popup interface press ctrl+2) with the following instruction:
 * Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU.
-* Modules: skip loading CLI modules as shown in figure: 
-![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png)
-restart. </div>
-some medical modules will be still present in the interface. they may be removed in the same setting section by unclicking all the remaining modules which are not included in the following list:
-Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Charting, Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups, Models, Reformat, Scene Views, Smooth Volume, 
+* Modules: Remove all the medical modules by unclicking all the modules which are not included in the following list: Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Crop Volume, Cameras, Charting, Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups, Models, Reformat, Scene Views, Smooth Volume, 
 Subject Hierarchy, Tables, Transforms, Volume Rendering, Volumes, Welcome to Slicer, Welcome to SlicerAstro
-* set the default startup module: Welcome to SlicerAstro.
+* Set the default startup module: Welcome to SlicerAstro.
 
 This procedure will be soon implemented as an automatic routine during the instalaltion (see http://na-mic.org/Mantis/view.php?id=2920#c13958);
 
