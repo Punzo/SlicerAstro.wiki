@@ -61,8 +61,8 @@ After the installation, please configure the settings (to open the popup interfa
 restart. </div>
 
 P.S. some medical modules will be still present in the interface. While later on this procedure may be implemented as an automatic routine (see http://na-mic.org/Mantis/view.php?id=2920#c13958); at the moment, they may be removed in the same setting section by unclicking all the remaining modules which are not included in the following list:
-Annotations, AstroDataProbe, AstroVolume, Cameras, Charting, Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups, Models, Reformat, Scene Views, Smooth Volume, 
-Subject Hierarchy, Tables, Transforms, Volume Rendering, Volumes, Welcome to Slicer.
+Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Charting, Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups, Models, Reformat, Scene Views, Smooth Volume, 
+Subject Hierarchy, Tables, Transforms, Volume Rendering, Volumes, Welcome to Slicer, Welcome to SlicerAstro
 
 For general information about 3-DSlicer and tutorials we refer to 
 * http://www.slicer.org/ 
