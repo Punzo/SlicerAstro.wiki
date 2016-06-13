@@ -46,7 +46,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 </div>
 
 <h3> Progress (4):  </h3>
-* [ ] implementing ClouadLasso (3-D Lasso) effect in the segmentation editor;
+* [ ] implementing CloudLasso (3-D Lasso) effect in the segmentation editor;
 * [ ] enabling AstroWCSDisplay for SegmentationNodes (AstroSegmentationNode);
 * [ ] adding tilted-ring model routines (3DBarolo, Tirific);
 * [ ] visualziation: use segmentation for models, implement 3-D Views link;
