@@ -59,9 +59,9 @@ Check also:  https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/E
 </div>
 
 <h3> General NOTE  </h3>
-* at the moment the SlicerAstro is not aware of the CELLSCAL keyword.
 * at the moment datacubes NAXIS>3 not supported (NAXIS=4 and NAXIS4=1 -> NAXIS=3).
 * In Slicer is possible to overley two datacube in the 2-D Views. However, at the moment, SlicerAstro does not perform any regridding and/or reprojection operations. This means that, at the moment, the user should take care to load datacubes with same gridding and and same WCS if she/he desires to overlay them on the 2-D Views.
+* at the moment the SlicerAstro is not aware of the CELLSCAL keyword.
 * 3-DSlicer, at the moment, uses Qt4.8.5. For example, using last versions of Ubuntu, it may happen to spot odd behaviour for the popup menus. This will be solved by the upgrade of 3-DSlicer to Qt5 (see https://www.slicer.org/slicerWiki/index.php/Documentation/Labs/Qt5).
 
 ## Get SlicerAstro
