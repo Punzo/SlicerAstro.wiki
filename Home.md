@@ -78,8 +78,8 @@ http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplicat
 
 After the installation, please configure the settings with the following instruction (to open the setting interface, you may press ctrl+2):
 * Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU.
-* Modules: A) toggle command-line plugins under the line Skip loading of any
-           B) Remove all the remaining medical modules by untoggling all the modules which are not included in 
+* Modules: * toggle command-line plugins under the line Skip loading of any
+           * Remove all the remaining medical modules by untoggling all the modules which are not included in 
               the following list: Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Charting, 
               Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups,  
               Reformat, Scene Views, Smooth Volume, Subject Hierarchy, Tables, Transforms, Volume Rendering, 
