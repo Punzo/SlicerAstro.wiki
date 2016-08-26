@@ -66,7 +66,7 @@ Check also:  https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/E
 
 ## Get SlicerAstro
 
-SlicerAstro is an official 3-DSlicer extension. Please, download 3-DSlicer:
+SlicerAstro is an official 3-DSlicer extension. Please, download 3-DSlicer (nightly build):
 </div>
 http://download.slicer.org/
 </div>
@@ -74,7 +74,7 @@ http://download.slicer.org/
 donwload SlicerAstro using the 3-DSlicer extension manager tool (available for Linux and MAC):
 http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/ExtensionsManager
 
-**At the moment, SlicerAstro is not available in the ExtesionManager (01/June/2016). Please recheck in few weeks using the last version of the nightly build of 3-DSlicer.**
+**SlicerAstro will be available in the ExtesionManager in date 27/August/2016.**
 
 After the installation, please configure the settings with the following instruction (to open the setting interface, you may press ctrl+2):
 * Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU.
