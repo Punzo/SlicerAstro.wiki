@@ -79,8 +79,6 @@ After the installation, please configure the settings with the following instruc
 * Modules: A) toggle _command-line plugins_ under the line _Skip loading of any_; B) Remove all the remaining medical modules by untoggling all the modules which are not included in the following list: Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Charting, Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups, Reformat, Scene Views, Screen Capture, Segment Editor, Segmentations, Smooth Volume, Subject Hierarchy, Tables, Transforms, Volume Rendering, Volumes, Welcome to Slicer, Welcome to SlicerAstro.
 * Set the default startup module: Welcome to SlicerAstro.
 
-This procedure will be soon implemented as an automatic routine during the instalaltion (see http://na-mic.org/Mantis/view.php?id=2920#c13958);
-
 For general information about 3-DSlicer and tutorials we refer to 
 * http://www.slicer.org/ 
 * http://slicer.org/slicerWiki/index.php/Main_Page
