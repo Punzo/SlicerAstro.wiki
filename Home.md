@@ -66,7 +66,7 @@ Check also:  https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/E
 
 ## Get SlicerAstro
 
-SlicerAstro is an official 3-DSlicer extension. Please, download 3-DSlicer (nightly build):
+SlicerAstro is an official 3-DSlicer extension. Please, download 3-DSlicer **nightly build**:
 </div>
 http://download.slicer.org/
 </div>
