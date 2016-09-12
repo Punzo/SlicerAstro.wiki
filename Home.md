@@ -98,7 +98,7 @@ Markups and crosshair are also very useful tools. Please, check the following li
 
 
 
-## The SlicerAstro's Modules 
+## The SlicerAstro's Modules Interface 
 Check https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerAstro
 
 ## Python interactor
