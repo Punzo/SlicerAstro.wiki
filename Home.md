@@ -76,7 +76,7 @@ donwload SlicerAstro using the 3-DSlicer extension manager tool (available for L
 http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/ExtensionsManager
 
 After the installation, please configure the settings with the following instruction (to open the setting interface, you may press ctrl+2):
-* Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU.
+* Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM).
 * Modules: A) toggle _command-line plugins_ under the line _Skip loading of any_; B) Remove all the remaining medical modules by untoggling all the modules which are not included in the following list: Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Charting, Colors, Compare Volumes, Data, DataProbe, DataStore, DoubleArrays, Event Broker, Markups, Reformat, Scene Views, Screen Capture, Segment Editor, Segmentations, Smooth Volume, Subject Hierarchy, Tables, Transforms, Volume Rendering, Volumes, Welcome to Slicer, Welcome to SlicerAstro.
 * Set the default startup module: Welcome to SlicerAstro.
 
