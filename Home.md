@@ -111,3 +111,6 @@ See:
 * http://www.slicer.org/slicerWiki/images/d/d7/Slicer4_ProgrammingTutorial_SPujol-SPieper_slicer4.4.pdf
 
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki7.png)
+
+## SlicerAstro Python scripts repository
+Coming soon...
