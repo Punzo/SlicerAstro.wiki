@@ -57,6 +57,7 @@ http://arxiv.org/abs/1505.06976
 
 <h3> Progress (5):  </h3>
 * [ ] implementing SAMP protocol in SlicerAstro;
+* [ ] skill to overlay observations at different wavelength (i.e. different WCS and gridding);  
 </div>
 
 <h3> General NOTE  </h3>
