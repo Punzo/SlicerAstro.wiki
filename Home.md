@@ -49,7 +49,7 @@ http://arxiv.org/abs/1505.06976
 </div>
 
 <h3> Progress (4):  </h3>
-* [ ] implementing CloudLasso (3-D Lasso) effect in the segmentation editor;
+* [ ] implementing CloudLasso (3-D Lasso) effect in the segmentation editor (**currently on work**);
 * [ ] enabling AstroWCSDisplay and Reading/Writing to fits files for SegmentationNodes (in order to use source finder mask as segmentation);
 * [ ] adding tilted-ring model routines (3DBarolo, Tirific);
 * [ ] visualization: use segmentation for models, implement 3-D Views link;
