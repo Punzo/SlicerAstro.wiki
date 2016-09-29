@@ -115,7 +115,7 @@ See:
 
 ## SlicerAstro Python scripts repository
 
-Smooth + rendering + save videos
+* SmoothRenderSaveVideos.py:
 
 ```python
 slicer.util.loadVolume("/full_path/WEIN069.fits",{"center":True})
@@ -156,6 +156,6 @@ instance.videoLengthSliderWidget.setValue(6)
 instance.onCaptureButton()
 ```
 
-running it: ./Slicer --python-script SlicerAstroPythonScript.py
+run as: ./Slicer --python-script SmoothRenderSaveVideos.py
 
 
