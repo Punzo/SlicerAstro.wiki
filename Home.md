@@ -121,19 +121,23 @@ See:
 slicer.util.loadVolume("/full_path/WEIN069.fits",{"center":True})
 mw = slicer.util.mainWindow()
 ms = mw.moduleSelector()
+# Smooth the datacube
 ms.selectModule('AstroSmoothing')
 smowidget = slicer.modules.astrosmoothing.widgetRepresentation()
 smomrmlpara = smowidget.mrmlAstroSmoothingParametersNode()
 smomrmlpara.SetMode("Manual")
-smomrmlpara.SetHardware(1)
+# only if a GPU is present:
+#smomrmlpara.SetHardware(1)
 smowidget.onApply()
 ms.selectModule('AstroVolume')
+# Setting maximum quality for the rendering
 astrovolumewidget = slicer.modules.astrovolume.widgetRepresentation()
 astrovolumewidget.onCurrentQualityControlChanged(1)
 volumes = slicer.mrmlScene.GetNodesByClass("vtkMRMLAstroVolumeNode")
 volumefiltered = volumes.GetItemAsObject(1)
 smomrmlpara.SetInputVolumeNodeID(volumefiltered.GetID())
 astrovolumewidget.onCurrentQualityControlChanged(1)
+# Create videos 
 ms.selectModule('ScreenCapture')
 screencapturewidget = slicer.modules.screencapture.widgetRepresentation()
 instance = screencapturewidget.self()
