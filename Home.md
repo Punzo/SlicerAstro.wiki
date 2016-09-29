@@ -114,4 +114,49 @@ See:
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki7.png)
 
 ## SlicerAstro Python scripts repository
-Coming soon...
+
+Smooth + rendering + save videos
+sudo ./Slicer --python-script ../../temp/SlicerAstroPythonScript.py
+
+```python
+slicer.util.loadVolume("/media/Storage/PhD_Groningen/smoothing/filtering_data/WEIN069.fits",{"center":True})
+mw = slicer.util.mainWindow()
+ms = mw.moduleSelector()
+ms.selectModule('AstroSmoothing')
+smowidget = slicer.modules.astrosmoothing.widgetRepresentation()
+smomrmlpara = smowidget.mrmlAstroSmoothingParametersNode()
+smomrmlpara.SetMode("Manual")
+smomrmlpara.SetHardware(1)
+smowidget.onApply()
+ms.selectModule('AstroVolume')
+astrovolumewidget = slicer.modules.astrovolume.widgetRepresentation()
+astrovolumewidget.onCurrentQualityControlChanged(1)
+volumes = slicer.mrmlScene.GetNodesByClass("vtkMRMLAstroVolumeNode")
+volumefiltered = volumes.GetItemAsObject(1)
+smomrmlpara.SetInputVolumeNodeID(volumefiltered.GetID())
+astrovolumewidget.onCurrentQualityControlChanged(1)
+ms.selectModule('ScreenCapture')
+screencapturewidget = slicer.modules.screencapture.widgetRepresentation()
+instance = screencapturewidget.self()
+viewNode = slicer.util.getNode('vtkMRMLViewNode1')
+instance.viewNodeSelector.setCurrentNode(viewNode)
+instance.numberOfStepsSliderWidget.setValue(360)
+instance.videoExportCheckBox.setChecked(1)
+instance.videoFormatWidget.setCurrentIndex(1)
+instance.videoFileNameWidget.setText("WEIN069.mp4")
+instance.videoLengthSliderWidget.setValue(6)
+instance.onCaptureButton()
+viewNode = slicer.util.getNode('vtkMRMLViewNode2')
+instance.viewNodeSelector.setCurrentNode(viewNode)
+instance.viewNodeSelector.setCurrentNode(viewNode)
+instance.numberOfStepsSliderWidget.setValue(360)
+instance.videoExportCheckBox.setChecked(1)
+instance.videoFormatWidget.setCurrentIndex(1)
+instance.videoFileNameWidget.setText("WEIN069_smoothed.mp4")
+instance.videoLengthSliderWidget.setValue(6)
+instance.onCaptureButton()
+```
+
+
+
+
