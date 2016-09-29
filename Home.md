@@ -118,7 +118,7 @@ See:
 Smooth + rendering + save videos
 
 ```python
-slicer.util.loadVolume("/media/Storage/PhD_Groningen/smoothing/filtering_data/WEIN069.fits",{"center":True})
+slicer.util.loadVolume("/full_path/WEIN069.fits",{"center":True})
 mw = slicer.util.mainWindow()
 ms = mw.moduleSelector()
 ms.selectModule('AstroSmoothing')
