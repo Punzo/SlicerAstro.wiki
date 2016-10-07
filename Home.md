@@ -51,8 +51,7 @@ http://arxiv.org/abs/1505.06976
 <h3> Progress (4):  </h3>
 * [ ] implementing CloudLasso (3-D Lasso) effect in the segmentation editor (**currently working**);
 * [ ] implementing interface for easy conversion of AstroLabelMapVolume to/from SegmentationNode (**currently working**);
-* [ ] enabling AstroWCSDisplay and Reading/Writing to fits files for SegmentationNodes (**
-postponed**);
+* [ ] enabling AstroWCSDisplay and Reading/Writing to fits files for SegmentationNodes (**postponed**);
 * [ ] adding tilted-ring model routines (3DBarolo, Tirific);
 * [ ] visualization: use segmentation for models, implement 3-D Views link;
 </div>
