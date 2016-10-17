@@ -10,7 +10,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 
 <h3> Objective: general description</h3>
 * [x] 1) proper visualization of astronomical data cubes: using data astronomical data formats, such as FITS, and astronomical world coordinates system (WCS);
-* [ ] 2) Quantification: generation of Histogram, flux density profiles, moment maps and position-velocity diagrams, statistics linked with the 3-D view;
+* [ ] 2) Quantification: visualization of the beam, generation of Histogram, flux density profiles, moment maps and position-velocity diagrams, statistics linked with the 3-D view;
 * [x] 3) enabling interactive smoothing in all three dimensions;
 * [ ] 4) interactive HI data modeling coupled to visualization;
 * [ ] 5) introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
@@ -33,6 +33,7 @@ http://arxiv.org/abs/1505.06976
 </div>
 
 <h3> Progress (2):  </h3>
+* [ ] Beam;
 * [ ] Histogram;
 * [ ] flux density profiles;
 * [ ] moment maps;
