@@ -39,7 +39,7 @@ http://arxiv.org/abs/1505.06976
 * [ ] moment maps;
 * [ ] position-velocity diagrams;
 * [ ] statistics;
-* [ ] masking volumes with segmentations;
+* [ ] cropping volumes with segmentations;
 </div>
 
 <h3> Progress (3):  </h3>
