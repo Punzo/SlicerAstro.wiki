@@ -37,7 +37,7 @@ http://arxiv.org/abs/1505.06976
 * [ ] Histogram;
 * [ ] flux density profiles;
 * [ ] moment maps;
-* [ ] position-velocity diagrams;
+* [ ] position-velocity diagrams and linking with modeling projected rotation curve;
 * [ ] statistics;
 * [ ] module for cropping / masking volumes with segmentations (taking care of WCS);
 </div>
