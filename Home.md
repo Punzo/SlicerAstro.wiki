@@ -12,7 +12,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 * [x] 1) proper visualization of astronomical data cubes: using data astronomical data formats, such as FITS, and astronomical world coordinates system (WCS);
 * [ ] 2) Quantification: visualization of the beam, generation of Histogram, flux density profiles, moment maps and position-velocity diagrams, statistics linked with the 3-D view, masking volumes with segmentations;
 * [x] 3) enabling interactive smoothing in all three dimensions;
-* [ ] 4) interactive HI data modeling coupled to visualization;
+* [x] 4) interactive HI data modeling coupled to visualization;
 * [ ] 5) introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
 </div>
 
@@ -53,7 +53,8 @@ http://arxiv.org/abs/1505.06976
 <h3> Progress (4):  </h3>
 * [x] implementing CloudLasso (3-D Lasso) effect in the segmentation editor;
 * [x] implementing interface for easy conversion of AstroLabelMapVolume to/from SegmentationNode;
-* [ ] adding tilted-ring model routines (e.g.: 3DBarolo)  (**currently working**);
+* [x] adding tilted-ring model routines (e.g.: 3DBarolo);
+* [x] Done!
 </div>
 
 <h3> Progress (5):  </h3>
