@@ -165,4 +165,4 @@ instance.onCaptureButton()
 
 run as: ./Slicer --python-script SmoothRenderSaveVideos.py
 
-
+more to come...
