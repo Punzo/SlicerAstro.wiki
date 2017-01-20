@@ -19,7 +19,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 Check also:  https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerAstro
 http://arxiv.org/abs/1505.06976
 
-**SlicerAstro is a project still a work in progress. Below you can find a detiled list of the current status. Moreover, please report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
+**SlicerAstro is a work in progress project. Below you can find a detiled list of the current status. Moreover, please report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
 
 <h3> Progress (1):  </h3>
 * [x] FITS reader and AstroVolume done;
