@@ -36,6 +36,7 @@ http://arxiv.org/abs/1505.06976
 * [ ] Beam;
 * [ ] Histogram;
 * [ ] flux density profiles;
+* [ ] easy creation of contour plots;
 * [ ] moment maps;
 * [ ] position-velocity diagrams and linking with the projected model rotation curve;
 * [ ] statistics;
