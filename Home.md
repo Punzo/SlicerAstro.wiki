@@ -70,6 +70,10 @@ http://arxiv.org/abs/1505.06976
 * In Slicer is possible to overley two datacube in the 2-D Views. However, at the moment, SlicerAstro does not perform any regridding and/or reprojection operations. This means that, at the moment, the user should take care to load datacubes with same gridding and and same WCS if she/he desires to overlay them on the 2-D Views.
 * at the moment the SlicerAstro is not aware of the CELLSCAL keyword.
 * 3-DSlicer, at the moment, uses Qt4.8.5. For example, using last versions of Ubuntu, it may happen to spot odd behaviour for the popup menus. This will be solved by the upgrade of 3-DSlicer to Qt5 (see https://www.slicer.org/slicerWiki/index.php/Documentation/Labs/Qt5).
+* OpenGL filters in the current binaries are disabled. They require Slicer_VTK_RENDERING_BACKEND set to OpenGL2
+(current binaries use OpenGL). If such features is required the user may try to comnpile silcer following
+https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions and setting in cmake 
+Slicer_VTK_RENDERING_BACKEND=OpenGL2. 
 
 ## Get SlicerAstro
 
