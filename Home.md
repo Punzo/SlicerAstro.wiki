@@ -89,6 +89,8 @@ After the installation, please configure the settings with the following instruc
 * Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM).
 * Modules: A) toggle _command-line plugins_ under the line _Skip loading of any_; B) Remove all the remaining medical modules by untoggling all the modules which are not included in the following list: Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Colors, Data, DataProbe, DataStore, Markups, Reformat, Scene Views, Screen Capture, Segment Editor, Segmentations, Smooth Volume, Subject Hierarchy, Tables, Transforms, Units, Volume Rendering, Volumes, Welcome to Slicer, Welcome to SlicerAstro, Smooth Volume.
 * Set the default startup module: Welcome to SlicerAstro.
+* Set as favourite modules the Astro ones.
+* Restart
 
 For general information about 3-DSlicer and tutorials we refer to 
 * http://www.slicer.org/ 
