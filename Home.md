@@ -171,6 +171,21 @@ instance.videoLengthSliderWidget.setValue(6)
 instance.onCaptureButton()
 ```
 
+* 0th_moment_map.py:
+
+Node = getNode('WEIN069')
+datacube = Node.GetImageData()
+
+
+
+
+N1 = int(Node.GetAttribute("SlicerAstro.NAXIS1"))
+N2 = int(Node.GetAttribute("SlicerAstro.NAXIS2"))
+N3 = int(Node.GetAttribute("SlicerAstro.NAXIS3"))
+
+
+datacube.GetScalarComponentAsDouble(0,0,0,0)
+
 run as: ./Slicer --python-script SmoothRenderSaveVideos.py
 
 more to come...
