@@ -124,6 +124,10 @@ See:
 
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki7.png)
 
+## 3DSlicer Python scripts repository
+
+* https://www.slicer.org/wiki/Documentation/Nightly/ScriptRepository
+
 ## SlicerAstro Python scripts repository
 
 * SmoothRenderSaveVideos.py:
