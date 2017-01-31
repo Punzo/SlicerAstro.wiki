@@ -175,6 +175,76 @@ instance.videoLengthSliderWidget.setValue(6)
 instance.onCaptureButton()
 ```
 
+* create.py:
+
+```
+# Get the data-cube volume
+volumeNode = getNode('WEIN069')
+datacube = volumeNode.GetImageData()
+
+# Get dimensions
+N1 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS1"))
+N2 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS2"))
+RMS = float(volumeNode.GetAttribute("SlicerAstro.RMS"))
+
+# Create an empty 2-D image
+imageSize = [N1, N2, 1]
+imageSpacing = [1.0, 1.0, 1.0]
+voxelType = vtk.VTK_FLOAT
+imageDataTemp = vtk.vtkImageData()
+imageDataTemp.SetDimensions(imageSize)
+imageDataTemp.AllocateScalars(voxelType, 1)
+
+extentTemp = imageDataTemp.GetExtent()
+for i in xrange(extentTemp[0], extentTemp[1]+1):
+    for j in xrange(extentTemp[2], extentTemp[3]+1):
+       for k in xrange(extentTemp[4], extentTemp[5]+1):
+          imageDataTemp.SetScalarComponentFromFloat(i,j,k,0,0.)
+
+# calculate moment map
+imageData = volumeNode.GetImageData()
+extent = imageData.GetExtent()
+for i in xrange(extent[0], extent[1]+1):
+    for j in xrange(extent[2], extent[3]+1):
+       sum = 0.
+       for k in xrange(extent[4], extent[5]+1):
+          value = imageData.GetScalarComponentAsFloat(i,j,k,0)
+          if value > 3 * RMS:
+             sum += imageData.GetScalarComponentAsFloat(i,j,k,0)
+       imageDataTemp.SetScalarComponentFromFloat(i,j,0,0,sum)
+
+imageDataTemp.Modified()
+point = imageDataMomentMap.GetPointData()
+array = piont.GetArray("ImageScalars")
+point.Modified()
+array.Modified()
+array.GetValueRange()
+
+# create Astro Volume for the moment map
+astroVolumeLogic = slicer.modules.astrovolume.logic()
+volumeNodeMomentMap = astroVolumeLogic.CloneVolume(slicer.mrmlScene, volumeNode, 'MomentMap')
+
+# modify fits attributes
+volumeNodeMomentMap.SetAttribute("SlicerAstro.NAXIS", "2")
+volumeNodeMomentMap.RemoveAttribute("SlicerAstro.NAXIS3")
+volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CROTA3")
+volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRPIX3")
+volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRVAL3")
+volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CTYPE3")
+volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CUNIT3")
+volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DTYPE3")
+volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DRVAL3")
+volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DUNIT3")
+
+# copy 2-D image into the Astro Volume object
+volumeNodeMomentMap.SetAndObserveImageData(imageDataTemp)
+volumeNodeMomentMap.UpdateNoiseAttributes()
+volumeNodeMomentMap.UpdateRangeAttributes()
+
+```
+
 run as: ./Slicer --python-script SmoothRenderSaveVideos.py
+or copy and paste in the python console
+
 
 more to come...
