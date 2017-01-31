@@ -133,7 +133,7 @@ See:
 * SmoothRenderSaveVideos.py:
 
 ```python
-slicer.util.loadVolume("/full_path/WEIN069.fits",{"center":True})
+slicer.util.loadVolume("/full_path/galaxy.fits",{"center":True})
 mw = slicer.util.mainWindow()
 ms = mw.moduleSelector()
 # Smooth the datacube
@@ -175,11 +175,11 @@ instance.videoLengthSliderWidget.setValue(6)
 instance.onCaptureButton()
 ```
 
-* create.py:
+* create moment map.py:
 
 ```
 # Get the data-cube volume
-volumeNode = getNode('WEIN069')
+volumeNode = getNode('name of the object')
 datacube = volumeNode.GetImageData()
 
 # Get dimensions
