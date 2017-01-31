@@ -176,7 +176,7 @@ instance.onCaptureButton()
 ```
 
 
-* **create moment map.py**:
+* **CreateMomentMap.py**:
 
 
 ```
