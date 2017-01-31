@@ -130,7 +130,7 @@ See:
 
 ## SlicerAstro Python scripts repository
 
-* SmoothRenderSaveVideos.py:
+*  **SmoothRenderSaveVideos.py**:
 
 ```python
 slicer.util.loadVolume("/full_path/galaxy.fits",{"center":True})
@@ -175,7 +175,9 @@ instance.videoLengthSliderWidget.setValue(6)
 instance.onCaptureButton()
 ```
 
-* create moment map.py:
+
+* **create moment map.py**:
+
 
 ```
 # Get the data-cube volume
