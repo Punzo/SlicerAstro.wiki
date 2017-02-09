@@ -216,7 +216,7 @@ for i in xrange(extent[0], extent[1]+1):
        imageDataTemp.SetScalarComponentFromFloat(i,j,0,0,sum)
 
 imageDataTemp.Modified()
-point = imageDataMomentMap.GetPointData()
+point = imageDataTemp.GetPointData()
 array = piont.GetArray("ImageScalars")
 point.Modified()
 array.Modified()
