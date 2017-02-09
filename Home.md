@@ -243,6 +243,16 @@ volumeNodeMomentMap.SetAndObserveImageData(imageDataTemp)
 volumeNodeMomentMap.UpdateNoiseAttributes()
 volumeNodeMomentMap.UpdateRangeAttributes()
 
+# change colorMap of the 2-D image
+displayNode = volumeNodeMomentMap.GetDisplayNode()
+displayNode.SetAndObserveColorNodeID('vtkMRMLColorTableNodeRainbow')
+
+# changing the colorMap parameters
+#displayNode.AutoWindowLevelOff()
+#displayNode.SetWindow(??)
+#displayNode.SetLevel(??)
+
+
 ```
 
 run as: ./Slicer --python-script SmoothRenderSaveVideos.py
