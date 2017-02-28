@@ -16,7 +16,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 * [ ] 5) introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
 </div>
 
-Additional Users documentation (advised for first-time users):   https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerAstro
+Additional Users documentation (first-time users are advised to check it):   https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerAstro
 
 Developers documentation: coming soon...
 
