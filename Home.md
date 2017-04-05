@@ -29,7 +29,7 @@ https://arxiv.org/abs/1609.03782
 
 **SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
 
-<h3> Progress (1):  </h3>
+#### Progress (1): 
 * [x] FITS reader and AstroVolume done;
 * [x] WCS included in AstroVolume;
 * [x] Added AstroLabelMapVolume (WCS compatible);
@@ -42,7 +42,7 @@ https://arxiv.org/abs/1609.03782
 * [x] Done!
 </div>
 
-<h3> Progress (2):  </h3>
+#### Progress (2): 
 * [ ] Beam;
 * [ ] Histogram;
 * [ ] flux density profiles;
@@ -53,7 +53,7 @@ https://arxiv.org/abs/1609.03782
 * [ ] module for cropping / masking volumes with segmentations (taking care of WCS);
 </div>
 
-<h3> Progress (3):  </h3>
+####  Progress (3):
 * [x] module created;
 * [x] interface designed;
 * [x] Logic methods implemented on CPU (OpenMP);
@@ -61,19 +61,19 @@ https://arxiv.org/abs/1609.03782
 * [x] Done!
 </div>
 
-<h3> Progress (4):  </h3>
+#### Progress (4): 
 * [x] implementing CloudLasso (3-D Lasso) effect in the segmentation editor;
 * [x] implementing interface for easy conversion of AstroLabelMapVolume to/from SegmentationNode;
 * [x] adding tilted-ring model routine (3DBarolo);
 * [x] Done!
 </div>
 
-<h3> Progress (5):  </h3>
+####  Progress (5): 
 * [ ] implementing SAMP protocol in SlicerAstro;
 * [ ] skill to overlay observations at different wavelength (i.e. different WCS and gridding);  
 </div>
 
-<h3> General NOTE  </h3>
+###  General NOTE 
 * at the moment datacubes NAXIS>3 not supported (NAXIS=4 and NAXIS4=1 -> NAXIS=3).
 * In Slicer is possible to overley two datacube in the 2-D Views. However, at the moment, SlicerAstro does not perform any regridding and/or reprojection operations. This means that, at the moment, the user should take care to load datacubes with same gridding and and same WCS if she/he desires to overlay them on the 2-D Views.
 * at the moment the SlicerAstro is not aware of the CELLSCAL keyword.
