@@ -29,7 +29,7 @@ https://arxiv.org/abs/1609.03782
 **SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
 
 <h3> Progress (1):  </h3>
-*[x] FITS reader and AstroVolume done;
+* FITS reader and AstroVolume done;
 * [x] WCS included in AstroVolume;
 * [x] Added AstroLabelMapVolume (WCS compatible);
 * [x] Generalization of qSlicerUnits;
