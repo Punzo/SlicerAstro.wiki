@@ -27,6 +27,10 @@ https://arxiv.org/abs/1505.06976
 
 https://arxiv.org/abs/1609.03782
 
+https://arxiv.org/pdf/1703.06651
+
+http://ascl.net/1611.021
+
 **SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
 
 #### Progress (1): 
