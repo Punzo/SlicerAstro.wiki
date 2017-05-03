@@ -1,6 +1,6 @@
-SlicerAstro is an official 3DSlicer extension. 
+SlicerAstro is an official 3DSlicer extension. Please follow these instructions to download SlicerAstro
 
-1. Download 3DSlicer [**nightly build**](http://download.slicer.org/)
+1. Download 3DSlicer [**nightly build**](http://download.slicer.org/) binaries.
 
 1. Donwload SlicerAstro (available for Linux and MAC) using the **3DSlicer extension manager tool**:
    <br />
