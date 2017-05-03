@@ -9,6 +9,9 @@
 * [SlicerAstro Roadmap](https://github.com/Punzo/SlicerAstro/wiki/SlicerAstro-Roadmap)
 * [3DSlicer User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-3DSlicer-User-Manual) 
 * [SlicerAstro User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-SlicerAstro-User-Manual) 
+    * [AstroVolume](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module)
+    * [AstroSmoothing](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module)
+    * [AstroModeling](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module)
 
 ### Utility
 * [Python Interactor](https://github.com/Punzo/SlicerAstro/wiki/Python-interactor)
