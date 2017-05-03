@@ -11,7 +11,7 @@ are given in the **Welcoming** module (e.g., zomming, rotate 3D View, etc...)
 
 1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module
 
-1. Download **WEIN069 mask** from the **Astro Sample Data** module and convert it to a segmentations object in the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module.
+1. Download **WEIN069 mask** from the **Astro Sample Data** module and [convert](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#tools-to-convert-mask-from-fits-files-eg-generated-by-sofia-into-segmentations-objects-and-viceversa) it to a segmentations object in the **AstroVolume** module.
 
 1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume.
 
