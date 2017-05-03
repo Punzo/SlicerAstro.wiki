@@ -15,7 +15,7 @@ are given in the **Welcoming** module (e.g., zomming, rotate 3D View, etc...):
 
 1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-display-coordinates) the display coordinates from the widgets.
 
-1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-2d-color-transfer-function) the 2D color transfer function from the widgets and directly from the 2D Views. Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and ![here](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
+1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-2d-color-transfer-function) the 2D color transfer function from the widgets and directly from the 2D Views. Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [here](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
 
 1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-3d-color-transfer-function) the 3D color transfer function and navigate the 3D View.
 
