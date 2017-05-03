@@ -1,13 +1,15 @@
 1. Downaload **SlicerAstro** following the [instructions](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro)
 
-1. Download **WEIN069** datacube from the **Astro Data Sample** module. 
+1. Download **WEIN069** datacube from the **Astro Sample Data** module. 
 
-1. Navigate the interface and the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module (this controls the color functions and the displays)
+1. Navigate the interface and the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module (this controls the color functions and the displays).
 
-1. Download WEIN069 mask from the Astro Data Sample module and convert it to a segmentation object in the AstroVolume module
+1. Download **WEIN069 mask** from the **Astro Sample Data** module and convert it to a segmentations object in the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module.
 
-1. Navigate to the Smooth Volume Module and smooth the volume:
+1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume.
 
-1. Navigate the Segmentation Editor Module and modify the selection:
+1. Navigate the **Segmentation Editor** Module and modify the segmentation done by the smoothing module.
 
-1. Navigate to the Astro Modeling Module for running 3DBarolo:
+1. Download **NGC2403** data-cube from the **Astro Sample Data** module.
+
+1. Navigate to the [**AstroModeling**](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module) Module and run **<sup>3D<\sup>BAROLO**.
