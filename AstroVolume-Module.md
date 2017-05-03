@@ -1,7 +1,7 @@
 The **AstroVolume** module provides an interface for:
 
 * Handling the loading and writing of FITS files;
-* MRML nodes that store the data in the 3DSlicer object-tree;
+* MRML nodes that store the data-cube and the FITS keywords in the 3DSlicer object-tree ([Data module](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Data));
 * The display of the Astronomical World Coordinate (WCS);
 * The control of the 2D and 3D color transfer functions;
 * Tools to operate 3D selections (segmentation objects);
