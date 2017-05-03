@@ -1,6 +1,7 @@
 1. Downaload **SlicerAstro** following the [instructions](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro)
 
-1. Download **WEIN069** datacube from the **Astro Sample Data** module. 
+1. Download **WEIN069** datacube from the **Astro Sample Data** module:
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroDataSampleMenu.png) 
 
 1. Navigate the interface and the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module (this controls the color functions and the displays).
 
