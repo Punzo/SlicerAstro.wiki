@@ -1,6 +1,6 @@
 The SlicerAstro functionality is implemented as multiple plug-in modules, bundled as one downloadable extension as shown in figure:
 
-![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroDesign.png)
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroDesign.png=200x200)
 
 The AstroVolume component is the core module; AstroSmoothing and AstroModeling modules take care of specific operations (smoothing and modeling respectively), with their own interface widgets for user interaction.
 
