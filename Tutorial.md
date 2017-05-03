@@ -3,7 +3,7 @@
 1. Download **WEIN069** datacube from the **Astro Sample Data** module:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroDataSampleMenu.png) 
 
-1. Navigate the ![interface](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI) and the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module (this controls the color functions and the displays).
+1. Navigate the [interface](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI) and the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module (this controls the color functions and the displays).
 
 1. Download **WEIN069 mask** from the **Astro Sample Data** module and convert it to a segmentations object in the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module.
 
