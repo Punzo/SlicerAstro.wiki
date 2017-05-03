@@ -22,8 +22,8 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
           DataStore, Markups, Reformat, Scene Views, Screen Capture, Segment Editor, Segmentations, Smooth Volume, 
           Subject Hierarchy, Tables, Transforms, Units, Volume Rendering, Volumes, Welcome to Slicer, Welcome to 
           SlicerAstro, Smooth Volume**.
-    * Set the default startup module: AstroVolume.
-    * Set as favourite modules the Astro ones.
+    * Set the default startup module: **AstroVolume**.
+    * Set as favourite modules the **Astro** modules.
     * Restart
 
 1. first-time users are advised to visit the module **Welcome to SlicerAstro** and the online [User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-SlicerAstro-User-Manual).
