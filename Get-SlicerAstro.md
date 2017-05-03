@@ -14,14 +14,14 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
    (to open the setting interface, you may press ctrl+2 / Command ⌘+2):
     * Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM).
     * Modules: 
-          A) toggle _Skip loading of any_ for the _command-line plugins_    <br />
+          * Toggle _Skip loading of any_ for the _command-line plugins_ :   <br />
           ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png) <br />
  
-          B) Remove all the remaining medical modules by untoggling all the modules which are not included in the 
-             following list: Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Colors, Data, DataProbe, 
-             DataStore, Markups, Reformat, Scene Views, Screen Capture, Segment Editor, Segmentations, Smooth Volume, 
-             Subject Hierarchy, Tables, Transforms, Units, Volume Rendering, Volumes, Welcome to Slicer, Welcome to 
-             SlicerAstro, Smooth Volume.
+          * Remove all the remaining medical modules by untoggling all the modules which are not included in the 
+            following list: Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Colors, Data, DataProbe, 
+            DataStore, Markups, Reformat, Scene Views, Screen Capture, Segment Editor, Segmentations, Smooth Volume, 
+            Subject Hierarchy, Tables, Transforms, Units, Volume Rendering, Volumes, Welcome to Slicer, Welcome to 
+            SlicerAstro, Smooth Volume.
     * Set the default startup module: AstroVolume.
     * Set as favourite modules the Astro ones.
     * Restart
