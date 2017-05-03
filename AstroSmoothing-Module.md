@@ -3,3 +3,7 @@ The **AstroSmoothing** module contains a set of filters (parallelized both with 
 * Anisotropic Box 
 * Anisotropic Gaussian 
 * Intensity-driven Gradient 
+
+## Panels and their use
+
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki8.png)
