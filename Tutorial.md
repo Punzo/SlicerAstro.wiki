@@ -21,7 +21,7 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 
 1. Download **WEIN069 mask** from the **Astro Sample Data** module and [**convert**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#tools-to-convert-mask-from-fits-files-eg-generated-by-sofia-into-segmentations-objects-and-viceversa) it to a segmentations object in the **AstroVolume** module.
 
-1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume with the Intensity-Driven Gradient with default parameters.
+1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume with the Intensity-Driven Gradient and default parameters.
 
 1. Click on the eye to visualize the automated generated, 3 _rms_, selections provided by the smoothing algorithm:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MaskFromFilter.png)
