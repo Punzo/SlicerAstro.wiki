@@ -11,13 +11,13 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 ## SlicerAstro papers
 If you find SlicerAstro useful and intend to use it for your own research, we would appreciate a **reference** to the original SlicerAstro papers in any publication resulting from that work:
 
-* [SlicerAstro: A 3-D interactive visual analytics tool for HI data](http://adsabs.harvard.edu/abs/2017A%26C....19...45P)
+* [SlicerAstro: A 3-D interactive visual analytics tool for HI data](http://adsabs.harvard.edu/abs/2017A%26C....19...45P) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C.; Yu, L.
-* [SlicerAstro: Astronomy (HI) extension for 3D Slicer](http://adsabs.harvard.edu/abs/2016ascl.soft11021P)
+* [SlicerAstro: Astronomy (HI) extension for 3D Slicer](http://adsabs.harvard.edu/abs/2016ascl.soft11021P) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C.
-* [Finding faint H I structure in and around galaxies: Scraping the barrel](http://adsabs.harvard.edu/abs/2016A%26C....17..163P)
+* [Finding faint H I structure in and around galaxies: Scraping the barrel](http://adsabs.harvard.edu/abs/2016A%26C....17..163P) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.
-* [The role of 3-D interactive visualization in blind surveys of H I in galaxies](http://adsabs.harvard.edu/abs/2015A%26C....12...86P)
+* [The role of 3-D interactive visualization in blind surveys of H I in galaxies](http://adsabs.harvard.edu/abs/2015A%26C....12...86P) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Oosterloo, T. A.; Ramatsoku, M.; Verheijen, M. A. W.
 
 ## Contacts
