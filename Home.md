@@ -93,6 +93,10 @@ SlicerAstro is an official 3-DSlicer extension. Please, download 3-DSlicer **nig
 http://download.slicer.org/
 
 donwload SlicerAstro (available for Linux and MAC) using the **3-DSlicer extension manager tool**:
+https://www.slicer.org/w/images/5/59/ExtensionsManager-4.1-Install_0_ExtensionsManagerMenu.jpg
+
+
+For more information, please visit:
 http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/ExtensionsManager
 
 After the installation, please configure the settings (not necessary, but suggested) with the following instructions (to open the setting interface, you may press ctrl+2 / Command ⌘+2):
