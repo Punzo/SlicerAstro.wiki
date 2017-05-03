@@ -3,13 +3,13 @@ The Python interactor is a very useful util to access run-time the Slicer classe
 Slicer --python-script SmoothRenderSaveVideos.py
 ```
 
-or copying and pasting the code in the python console of 3DSlicer.
-
-See:
-* https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Python_scripting
-* http://www.slicer.org/slicerWiki/images/d/d7/Slicer4_ProgrammingTutorial_SPujol-SPieper_slicer4.4.pdf
+or copying and pasting the code in the python console of 3DSlicer:
 
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki7.png)
+
+See also:
+* https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Python_scripting
+* http://www.slicer.org/slicerWiki/images/d/d7/Slicer4_ProgrammingTutorial_SPujol-SPieper_slicer4.4.pdf
 
 ## 3DSlicer Python scripts repository
 
