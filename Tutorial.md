@@ -9,7 +9,15 @@
 are given in the **Welcoming** module (e.g., zomming, rotate 3D View, etc...)
    ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki1.png)
 
-1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module
+1. [Enable](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-display-of-the-astronomical-world-coordinate-wcs-and-data-probing-for-2d-views) Astronomical World Coordinates display in the 2D Views   
+
+1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module1. 
+
+1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-display-coordinates) the display coordinates
+
+1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-2d-color-transfer-function) the 2D color transfer function
+
+1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-3d-color-transfer-function) the 3D color transfer function
 
 1. Download **WEIN069 mask** from the **Astro Sample Data** module and [**convert**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#tools-to-convert-mask-from-fits-files-eg-generated-by-sofia-into-segmentations-objects-and-viceversa) it to a segmentations object in the **AstroVolume** module.
 
