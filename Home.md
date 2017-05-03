@@ -24,8 +24,17 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
 
 ## Contacts
 
-Davide Punzo: d.punzo@astro.rug.nl • punzodavide@hotmail.it <br />
-Thijs van der Hulst: J.M.van.der.Hulst@astro.rug.nl <br />
-<br />
+* Davide Punzo (Kapteyn Astronomical Institute, University of Groningen): d.punzo@astro.rug.nl • punzodavide@hotmail.it 
+* Thijs van der Hulst (Kapteyn Astronomical Institute, University of Groningen): J.M.van.der.Hulst@astro.rug.nl 
+* Jos Roerdink (Johann Bernoulli Institute for Mathematics and Computer Science, University of Groningen): j.b.t.m.roerdink@rug.nl 
+
+## Contributors 
+Contributors: 
+* Jean-Christophe Fillion-Robin (Kitware) 
+* Steve Pieper (Isomics) 
+* Andras Lasso (PerkLab, Queen's) 
+
+## Acknowledgements: 
+This work was supported by the European Research Council under the European Union's Seventh Framework Programme (FP/2007-2013)/ERC Grant Agreement nr. 291-531.
 
 **SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
