@@ -17,5 +17,5 @@
 ### Utility
 * [Python Interactor](https://github.com/Punzo/SlicerAstro/wiki/Python-interactor)
 
-### Developers
+### Developer Documentation
 * [Developer Manual](https://github.com/Punzo/SlicerAstro/wiki/Developer-Manual) 
