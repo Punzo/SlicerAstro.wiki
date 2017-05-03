@@ -8,6 +8,13 @@
 
 Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automated processing using the full 3-D information (two positional dimensions and one spectral dimension) to find and characterize HI objects is imperative. In this context, visualization is an essential tool for enabling qualitative and quantitative human control on an automated source finding and analysis pipeline. Visual Analytics, the combination of automated data processing and human reasoning, creativity and intuition, supported by interactive visualization, enables flexible and fast interaction with the 3-D data, helping the astronomer to deal with the analysis of complex sources. 3-D visualization, coupled to modeling, provides additional capabilities helping the discovery and analysis of subtle structures in the 3-D domain.
 
+Check also:
+
+https://arxiv.org/abs/1505.06976
+https://arxiv.org/abs/1609.03782
+https://arxiv.org/pdf/1703.06651
+http://ascl.net/1611.021
+
 #### Objective: general description
 
 * [x] Proper visualization of astronomical data cubes: using data astronomical data formats, such as FITS, and astronomical world coordinates system (WCS);
@@ -16,20 +23,6 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 * [x] Interactive HI data modeling coupled to visualization;
 * [ ] Introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
 </div>
-
-**Additional Users documentation (first-time users are advised to check it):**   https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerAstro
-
-**Developers documentation: coming soon...**
-
-Check also:
-
-https://arxiv.org/abs/1505.06976
-
-https://arxiv.org/abs/1609.03782
-
-https://arxiv.org/pdf/1703.06651
-
-http://ascl.net/1611.021
 
 **SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
 
@@ -108,6 +101,8 @@ After the installation, please configure the settings (not necessary, but sugges
 
 Before the use, visit the Module: Welcome to SlicerAstro.
 
+**Additional Users documentation (first-time users are advised to check it):**   https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerAstro
+
 For general information about 3-DSlicer and tutorials we refer to 
 * http://www.slicer.org/ 
 * http://slicer.org/slicerWiki/index.php/Main_Page
@@ -129,6 +124,8 @@ Markups and crosshair are also very useful tools. Please, check the following li
 
 ## The SlicerAstro's Modules Interface 
 Check https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerAstro
+
+**Developers documentation: coming soon...**
 
 ## Python interactor
 
