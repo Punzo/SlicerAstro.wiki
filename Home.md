@@ -278,11 +278,11 @@ def array(pattern = "", index = 0):
 
   import vtk.util.numpy_support
   n = getNode(pattern=pattern, index=index)
-    i = n.GetImageData()
-    shape = list(n.GetImageData().GetDimensions())
-    shape.reverse()
-    a = vtk.util.numpy_support.vtk_to_numpy(i.GetPointData().GetScalars()).reshape(shape)
-    return a
+  i = n.GetImageData()
+  shape = list(n.GetImageData().GetDimensions())
+  shape.reverse()
+  a = vtk.util.numpy_support.vtk_to_numpy(i.GetPointData().GetScalars()).reshape(shape)
+  return a
 
 ```
 
