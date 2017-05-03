@@ -3,7 +3,7 @@
 1. Download **WEIN069** datacube from the **Astro Sample Data** module:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroDataSampleMenu.png) 
 
-1. Navigate to the **Data** module to [inspect](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#mrml-nodes-that-store-the-data-cube-and-the-fits-keywords-in-the-3dslicer-object-tree-data-module) the 3DSlicer data structure and the **WEIN069** keywords. 
+1. Navigate to the **Data** module to [**inspect**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#mrml-nodes-that-store-the-data-cube-and-the-fits-keywords-in-the-3dslicer-object-tree-data-module) the 3DSlicer data structure and the **WEIN069** keywords. 
 
 1. Information regarding the navigation and the [GUI](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI)
 are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, etc...):
