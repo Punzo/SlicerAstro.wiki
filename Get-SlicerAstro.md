@@ -1,4 +1,4 @@
-SlicerAstro is an official 3DSlicer extension. Please follow these instructions to download SlicerAstro
+SlicerAstro is an official 3DSlicer extension. Please follow the instructions below to download SlicerAstro.
 
 1. Download 3DSlicer [**nightly build**](http://download.slicer.org/) binaries.
 
@@ -12,15 +12,15 @@ SlicerAstro is an official 3DSlicer extension. Please follow these instructions 
 
 1. After the installation, please configure the settings (not necessary, but suggested) with the following instructions 
    (to open the setting interface, you may press ctrl+2 / Command ⌘+2):
-  * Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM).
-  * Modules: A) toggle _Skip loading of any_ for the _command-line plugins_; B) restart; C) Remove all the remaining 
-    medical modules by untoggling all the modules which are not included in the following list: Annotations, 
-    AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Colors, Data, DataProbe, DataStore, Markups, Reformat, Scene 
-    Views, Screen Capture, Segment Editor, Segmentations, Smooth Volume, Subject Hierarchy, Tables, Transforms, Units, 
-    Volume Rendering, Volumes, Welcome to Slicer, Welcome to SlicerAstro, Smooth Volume.
-  * Set the default startup module: Welcome to AstroVolume.
-  * Set as favourite modules the Astro ones.
-  * Restart
+    * Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM).
+    * Modules: A) toggle _Skip loading of any_ for the _command-line plugins_; B) restart; C) Remove all the remaining 
+      medical modules by untoggling all the modules which are not included in the following list: Annotations, 
+      AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Colors, Data, DataProbe, DataStore, Markups, Reformat, Scene 
+      Views, Screen Capture, Segment Editor, Segmentations, Smooth Volume, Subject Hierarchy, Tables, Transforms, Units, 
+      Volume Rendering, Volumes, Welcome to Slicer, Welcome to SlicerAstro, Smooth Volume.
+    * Set the default startup module: Welcome to AstroVolume.
+    * Set as favourite modules the Astro ones.
+    * Restart
 
 1. Before the use, visit the Module: Welcome to SlicerAstro.
 
