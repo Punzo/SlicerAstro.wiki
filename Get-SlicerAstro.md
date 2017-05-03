@@ -1,0 +1,20 @@
+SlicerAstro is an official 3DSlicer extension. Please, download 3DSlicer **nightly build**:
+http://download.slicer.org/
+
+donwload SlicerAstro (available for Linux and MAC) using the **3DSlicer extension manager tool**:
+
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionsManager.jpg)
+
+For more information, please visit:
+http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/ExtensionsManager
+
+After the installation, please configure the settings (not necessary, but suggested) with the following instructions (to open the setting interface, you may press ctrl+2 / Command ⌘+2):
+* Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM).
+* Modules: A) toggle _Skip loading of any_ for the _command-line plugins_; B) restart; C) Remove all the remaining medical modules by untoggling all the modules which are not included in the following list: Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Colors, Data, DataProbe, DataStore, Markups, Reformat, Scene Views, Screen Capture, Segment Editor, Segmentations, Smooth Volume, Subject Hierarchy, Tables, Transforms, Units, Volume Rendering, Volumes, Welcome to Slicer, Welcome to SlicerAstro, Smooth Volume.
+* Set the default startup module: Welcome to AstroVolume.
+* Set as favourite modules the Astro ones.
+* Restart
+
+Before the use, visit the Module: Welcome to SlicerAstro.
+
+**Additional Users documentation (first-time users are advised to check it):**   https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerAstro
