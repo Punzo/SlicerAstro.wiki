@@ -9,9 +9,9 @@
 are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, etc...):
    ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki1.png)
 
-1. [Enable](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-display-of-the-astronomical-world-coordinate-wcs-and-data-probing-for-2d-views) Astronomical World Coordinates display in the 2D Views .  
+1. [Enable](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-display-of-the-astronomical-world-coordinate-wcs-and-data-probing-for-2d-views) Astronomical World Coordinates display in the 2D Views.  
 
-1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module1. 
+1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module. 
 
 1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-display-coordinates) the display coordinates from the widgets.
 
