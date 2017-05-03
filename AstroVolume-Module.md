@@ -1,7 +1,7 @@
 The **AstroVolume** module provides specilized interface in the [3DSlicer enviroment](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI) for:
 
 * #### Handling the loading and writing of FITS files
-![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/Loading.png?raw=true)
+    ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/Loading.png?raw=true)
 * MRML nodes that store the data-cube and the FITS keywords in the 3DSlicer object-tree ([Data module](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Data))
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Data.png)
 * The display of the Astronomical World Coordinate (WCS) and Data Probing for 2D views
