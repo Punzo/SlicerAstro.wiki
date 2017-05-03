@@ -20,5 +20,8 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
 * [The role of 3-D interactive visualization in blind surveys of H I in galaxies](http://adsabs.harvard.edu/abs/2015A%26C....12...86P)
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Oosterloo, T. A.; Ramatsoku, M.; Verheijen, M. A. W.
 
+## Dontacts
+
+Davide Punzo: d.punzo@astro.rug.nl • punzodavide@hotmail.it
 
 **SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
