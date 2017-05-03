@@ -91,7 +91,8 @@ Slicer_VTK_RENDERING_BACKEND=OpenGL2.
 
 SlicerAstro is an official 3-DSlicer extension. Please, download 3-DSlicer **nightly build**:
 </div>
-http://download.slicer.org/
+http://download.slicer.org
+</div>
 </div>
 
 donwload SlicerAstro using the 3-DSlicer extension manager tool (available for Linux and MAC):
