@@ -1,6 +1,6 @@
 
 ***
-# Welcome to the SlicerAstro wiki
+# Welcome to the SlicerAstro wiki ![](https://raw.githubusercontent.com/Punzo/SlicerAstro/master/SlicerAstroIcon.png)
 
 ***
 
