@@ -1,3 +1,5 @@
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstro/master/SlicerAstroIcon.png)
 
-# Content
+## Contents
+
+* [Home](https://github.com/Punzo/SlicerAstro/wiki)
