@@ -1,1 +1,2 @@
 The AstroVolume module provides an interface for handling the loading and writing of FITS files, MRML nodes that store the data in the 3DSlicer object-tree, the display of the WCS and the control of the 2D and 3D color transfer functions.
+![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/SlicerAstroFig1.pdf)
