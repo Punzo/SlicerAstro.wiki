@@ -2,6 +2,9 @@ The Python interactor is a very useful util to access run-time the Slicer classe
 ```
 Slicer --python-script SmoothRenderSaveVideos.py
 ```
+
+or copying and pasting the code in the python console of 3DSlicer.
+
 See:
 * https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Python_scripting
 * http://www.slicer.org/slicerWiki/images/d/d7/Slicer4_ProgrammingTutorial_SPujol-SPieper_slicer4.4.pdf
@@ -157,9 +160,5 @@ def array(pattern = "", index = 0):
   return a
 
 ```
-
-run as: ./Slicer --python-script SmoothRenderSaveVideos.py
-or copy and paste in the python console
-
 
 more to come...
