@@ -32,4 +32,4 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 
 1. Download **NGC2403** data-cube from the **Astro Sample Data** module.
 
-1. Navigate to the [**AstroModeling**](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module) Module and create a model with **<sup>3D</sup>BAROLO**.
+1. Navigate to the [**AstroModeling**](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module) Module and create a model with **<sup>3D</sup>BAROLO**. 
