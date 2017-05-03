@@ -12,6 +12,7 @@
     * [AstroVolume Module](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module)
     * [AstroSmoothing Module](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module)
     * [AstroModeling Module](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module)
+* [Tutorial](https://github.com/Punzo/SlicerAstro/wiki/Tutorial)
 
 ### Utility
 * [Python Interactor](https://github.com/Punzo/SlicerAstro/wiki/Python-interactor)
