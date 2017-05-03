@@ -19,6 +19,6 @@ It is also possible to edit the value of each parameter for each ring of the til
     graphical user interface). The green rendering of the data, from an intensity level of 3 times the 
     _rms_, clearly shows unsettled gas in the inner region. The top-right view has plotting capabilities and the 
     different parameters of the rings of the output model can be shown. The bottom views are slices of the data-
-    cube: bottom-left, XY; bottom-middle, XZ; bottom-right, ZY. The blue and the pink segmentations (in the 2-D 
-    views) are contours of the data and model, respectively, at the _rms_ value chosen 
-    in the _Contour_ level widget.
+    cube: bottom-left, XY; bottom-middle, XZ; bottom-right, ZY. The white and the pink segmentations (in the 2-D 
+    views) are contours of the data and model, respectively, at the _rms_ value chosen in the _Contour_ level 
+    widget.
