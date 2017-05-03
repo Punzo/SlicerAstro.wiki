@@ -22,4 +22,4 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
     * Set as favourite modules the Astro ones.
     * Restart
 
-1. first-time users are advised to visit the module **Welcome to SlicerAstro** and the online [User Manual]().
+1. first-time users are advised to visit the module **Welcome to SlicerAstro** and the online [User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-SlicerAstro-User-Manual).
