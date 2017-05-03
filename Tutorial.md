@@ -1,9 +1,15 @@
 1. Downaload **SlicerAstro** following the [instructions](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro)
 
-1. Download **WEIN069** datacube from the **Astro Sample Data** module:
+1. Download **WEIN069** datacube from the **Astro Sample Data** module
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroDataSampleMenu.png) 
 
-1. Navigate the [interface](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI) and the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module (this controls the color functions and the displays).
+1. Navigate to the **Data** module to [inspect](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#mrml-nodes-that-store-the-data-cube-and-the-fits-keywords-in-the-3dslicer-object-tree-data-module) the 3DSlicer data structure and the **WEIN069** keywords. 
+
+1. Information regarding the navigation and the [GUI](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI)
+are given in the **Welcoming** module 
+   ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki1.png)
+
+1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module
 
 1. Download **WEIN069 mask** from the **Astro Sample Data** module and convert it to a segmentations object in the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module.
 
