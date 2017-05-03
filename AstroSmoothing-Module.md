@@ -1,8 +1,8 @@
 The **AstroSmoothing** module contains a set of filters aimed to denoise astronomical (HI) dataset: 
 
-* Anisotropic Box 
-* Anisotropic Gaussian 
-* Intensity-driven Gradient 
+* Anisotropic Box; 
+* Anisotropic Gaussian; 
+* Intensity-driven Gradient. 
 
 These algorithms are available in SlicerAstro as parallelized implementations on both CPU and GPU hardware, offering interactive performance when processing data-cubes of dimensions up to 10<sup>7</sup> voxels and very fast performance (< 3.5 sec) for larger ones (up to 10<sup>8</sup> voxels).
 <br />
