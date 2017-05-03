@@ -23,7 +23,8 @@ are given in the **Welcoming** module (e.g., zomming, rotate 3D View, etc...):
 
 1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume with the Intensity-Driven Gradient with default parameters.
 
-1. Click on the eye to visualize the automated generated, 3 _rms_, selections provided by the smoothing algorithm. 
+1. Click on the eye to visualize the automated generated, 3 _rms_, selections provided by the smoothing algorithm:
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MaskFromFilter.png)
 
 1. Run the Gaussian filter with different parameters and check the differences with the Gradient filter (e.g., overlaying the segmentations on the rendering of the filtered data-cube).
 
