@@ -21,9 +21,13 @@ are given in the **Welcoming** module (e.g., zomming, rotate 3D View, etc...)
 
 1. Download **WEIN069 mask** from the **Astro Sample Data** module and [**convert**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#tools-to-convert-mask-from-fits-files-eg-generated-by-sofia-into-segmentations-objects-and-viceversa) it to a segmentations object in the **AstroVolume** module.
 
-1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume.
+1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume with the Intensity-Driven Gradient with default parameters.
 
-1. Navigate the **Segmentation Editor** Module and modify the segmentation done by the smoothing module.
+1. Click on the eye to visualize the automated generated, 3 _rms_, selections provided by the smoothing algorithm. 
+
+1. Run the Gaussian filter with different parameters and check the difference with the Gradient filter (e.g., overlaying the segmentations on the rendering of the filtered data-cube).
+
+1. Navigate the **Segmentation Editor** Module and [**modify**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#cloudlasso-tool-to-operate-3d-selections-segmentations-objects) the segmentation provided by the smoothing module.
 
 1. Download **NGC2403** data-cube from the **Astro Sample Data** module.
 
