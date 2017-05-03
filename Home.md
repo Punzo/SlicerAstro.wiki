@@ -112,12 +112,7 @@ For general information about 3-DSlicer and tutorials we refer to
 For information about the GUI and the navigation, we refer to the Slicer documentation:
 * http://slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/MainApplicationGUI
 * http://www.na-mic.org/Wiki/images/7/71/3DDataLoadingandVisualization_SoniaPujol_slicer4.4.pdf
-* and Welcome module (see the picture below) 
-
-Markups and crosshair are also very useful tools. Please, check the following links: 
-* http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/MouseandKeyboardShortcuts
-* http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Modules/Markups
-
+* and Welcome module:
 ![Welcome module](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki1.png)
 
 
