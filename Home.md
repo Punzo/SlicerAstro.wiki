@@ -103,11 +103,6 @@ Before the use, visit the Module: Welcome to SlicerAstro.
 
 **Additional Users documentation (first-time users are advised to check it):**   https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Extensions/SlicerAstro
 
-For general information about 3-DSlicer and tutorials we refer to 
-* http://www.slicer.org/ 
-* http://slicer.org/slicerWiki/index.php/Main_Page
-* http://slicer.org/slicerWiki/index.php/Documentation/Nightly/Training
-
 ## The interface
 For information about the GUI and the navigation, we refer to the Slicer documentation:
 * http://slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/MainApplicationGUI
