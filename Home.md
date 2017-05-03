@@ -267,6 +267,25 @@ displayNode.SetAndObserveColorNodeID('vtkMRMLColorTableNodeRainbow')
 
 ```
 
+* **AccessDataAsNumpy.py**:
+
+```
+def array(pattern = "", index = 0):
+  """Return the array you are "most likely to want" from the indexth
+  MRML node that matches the pattern.  Meant to be used in the python
+  console for quick debugging/testing.
+  """
+
+  import vtk.util.numpy_support
+  n = getNode(pattern=pattern, index=index)
+    i = n.GetImageData()
+    shape = list(n.GetImageData().GetDimensions())
+    shape.reverse()
+    a = vtk.util.numpy_support.vtk_to_numpy(i.GetPointData().GetScalars()).reshape(shape)
+    return a
+
+```
+
 run as: ./Slicer --python-script SmoothRenderSaveVideos.py
 or copy and paste in the python console
 
