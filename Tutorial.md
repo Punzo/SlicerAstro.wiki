@@ -1,23 +1,23 @@
-1. Downaload **SlicerAstro** following the [instructions](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro)
+1. Downaload **SlicerAstro** following the [instructions](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro).
 
-1. Download **WEIN069** datacube from the **Astro Sample Data** module
+1. Download **WEIN069** datacube from the **Astro Sample Data** module:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroDataSampleMenu.png) 
 
 1. Navigate to the **Data** module to [inspect](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#mrml-nodes-that-store-the-data-cube-and-the-fits-keywords-in-the-3dslicer-object-tree-data-module) the 3DSlicer data structure and the **WEIN069** keywords. 
 
 1. Information regarding the navigation and the [GUI](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI)
-are given in the **Welcoming** module (e.g., zomming, rotate 3D View, etc...)
+are given in the **Welcoming** module (e.g., zomming, rotate 3D View, etc...):
    ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki1.png)
 
-1. [Enable](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-display-of-the-astronomical-world-coordinate-wcs-and-data-probing-for-2d-views) Astronomical World Coordinates display in the 2D Views   
+1. [Enable](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-display-of-the-astronomical-world-coordinate-wcs-and-data-probing-for-2d-views) Astronomical World Coordinates display in the 2D Views .  
 
 1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module1. 
 
-1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-display-coordinates) the display coordinates
+1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-display-coordinates) the display coordinates from the widgets.
 
-1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-2d-color-transfer-function) the 2D color transfer function
+1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-2d-color-transfer-function) the 2D color transfer function from the widgets and directly from the 2D Views. Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and ![here](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
 
-1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-3d-color-transfer-function) the 3D color transfer function
+1. [**Change**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#the-control-of-the-3d-color-transfer-function) the 3D color transfer function and navigate the 3D View.
 
 1. Download **WEIN069 mask** from the **Astro Sample Data** module and [**convert**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#tools-to-convert-mask-from-fits-files-eg-generated-by-sofia-into-segmentations-objects-and-viceversa) it to a segmentations object in the **AstroVolume** module.
 
@@ -25,7 +25,7 @@ are given in the **Welcoming** module (e.g., zomming, rotate 3D View, etc...)
 
 1. Click on the eye to visualize the automated generated, 3 _rms_, selections provided by the smoothing algorithm. 
 
-1. Run the Gaussian filter with different parameters and check the difference with the Gradient filter (e.g., overlaying the segmentations on the rendering of the filtered data-cube).
+1. Run the Gaussian filter with different parameters and check the differences with the Gradient filter (e.g., overlaying the segmentations on the rendering of the filtered data-cube).
 
 1. Navigate the **Segmentation Editor** Module and [**modify**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module#cloudlasso-tool-to-operate-3d-selections-segmentations-objects) the segmentation provided by the smoothing module.
 
