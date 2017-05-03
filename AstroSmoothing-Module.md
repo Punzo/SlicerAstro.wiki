@@ -1,8 +1,12 @@
-The **AstroSmoothing** module contains a set of filters (parallelized both with OpenMP and OpenGL) aimed to denoise astronomical (HI) dataset: 
+The **AstroSmoothing** module contains a set of filters aimed to denoise astronomical (HI) dataset: 
 
 * Anisotropic Box 
 * Anisotropic Gaussian 
 * Intensity-driven Gradient 
+
+These algorithms are available in SlicerAstro as parallelized implementations on both CPU and GPU hardware, offering interactive performance when processing data-cubes of dimensions up to 10<sup>7</sup> voxels and very fast performance (< 3.5 sec) for larger ones (up to 10<sup>8</sup> voxels).
+<br />
+The intensity-driven gradient filter, due to its adaptive characteristics, is the optimal choice for HI data (see [Punzo2016]()). Therefore, it is the default method when the automatic mode has been chosen. This algorithm preserves the detailed structure of the signal with high signal-to-noise ratio (> 3) at the highest resolution, while smoothing only the faint part of the signal (signal-to-noise ratio < 3). For more information regarding the filters and their performance, default parameters, advantages and disadvantages, we refer to [Punzo2016](). 
 
 ### Panels and their use
 
