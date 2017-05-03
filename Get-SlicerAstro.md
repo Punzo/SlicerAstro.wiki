@@ -15,7 +15,7 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
     * Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM).
     * Modules: 
           A) toggle _Skip loading of any_ for the _command-line plugins_    <br />
-          https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png    <br />
+          ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png) <br />
  
           B) Remove all the remaining medical modules by untoggling all the modules which are not included in the 
              following list: Annotations, AstroDataProbe, AstroDataSample, AstroVolume, Cameras, Colors, Data, DataProbe, 
