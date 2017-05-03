@@ -15,6 +15,8 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C.; Yu, L., 2017, A&C, Volume 19, p. 45-59.
 * [**SlicerAstro: Astronomy (HI) extension for 3D Slicer**](http://adsabs.harvard.edu/abs/2016ascl.soft11021P) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C., Astrophysics Source Code Library, record ascl:1611.021, 2016.
+
+## Other pubblications
 * [**Finding faint H I structure in and around galaxies: Scraping the barrel**](http://adsabs.harvard.edu/abs/2016A%26C....17..163P) [(arXiv e-print)](https://arxiv.org/pdf/1609.03782.pdf) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M., 2016, A&C, Volume 17, p. 163-176. 
 * [**The role of 3-D interactive visualization in blind surveys of H I in galaxies**](http://adsabs.harvard.edu/abs/2015A%26C....12...86P) [(arXiv e-print)](https://arxiv.org/pdf/1505.06976.pdf) <br />
