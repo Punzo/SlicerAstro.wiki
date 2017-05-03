@@ -24,6 +24,6 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
 
 ## Contacts
 
-Davide Punzo: d.punzo@astro.rug.nl • punzodavide@hotmail.it
-Thijs van der Hulst: J.M.van.der.Hulst@astro.rug.nl 
+Davide Punzo: d.punzo@astro.rug.nl • punzodavide@hotmail.it <br />
+Thijs van der Hulst: J.M.van.der.Hulst@astro.rug.nl <br />
 **SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
