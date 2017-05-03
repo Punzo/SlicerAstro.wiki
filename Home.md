@@ -26,7 +26,7 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
 
 * Davide Punzo (Kapteyn Astronomical Institute, University of Groningen) <br /> d.punzo@astro.rug.nl • punzodavide@hotmail.it 
 * Thijs van der Hulst (Kapteyn Astronomical Institute, University of Groningen) <br /> J.M.van.der.Hulst@astro.rug.nl 
-* Jos Roerdink (Johann Bernoulli Institute for Mathematics and Computer Science, University of Groningen) <br /> j.b.t.m.roerdink@rug.nl 
+* Jos Roerdink (Johann Bernoulli Institute for Mathematics and Computer Science) <br /> j.b.t.m.roerdink@rug.nl 
 
 ## Contributors 
 Contributors: 
