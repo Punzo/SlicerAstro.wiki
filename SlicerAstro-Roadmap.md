@@ -7,4 +7,57 @@
 * [ ] Introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
 </div>
 
-**SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/
+**SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/**
+
+#### Progress (1):
+
+* FITS reader and AstroVolume done;
+* WCS included in AstroVolume;
+* Added AstroLabelMapVolume (WCS compatible);
+* Generalization of qSlicerUnits;
+* Slicer dataProbe moduile overrided with AstroDataProbe one;
+* First desing of the AstroVolume interface done;
+* Added WCS axis in the 2-D views;
+* Customization of 2-D and 3-D Views;
+* Welcoming to SlicerAstro and AstroSampleData modules implemented;
+* Done!
+
+#### Progress (2):
+
+* Beam;
+* Histogram;
+* flux density profiles;
+* easy creation of contour plots;
+* moment maps;
+* position-velocity diagrams and linking with the projected model rotation curve;
+* statistics;
+* module for cropping / masking volumes with segmentations (taking care of WCS);
+
+#### Progress (3):
+
+* module created;
+* interface designed;
+* Logic methods implemented on CPU (OpenMP);
+* Logic methods implemented on GPU (OpenGL);
+* Done!
+
+##### Progress (4):
+
+* implementing CloudLasso (3-D Lasso) effect in the segmentation editor;
+* implementing interface for easy conversion of AstroLabelMapVolume to/from SegmentationNode;
+* adding tilted-ring model routine (3DBarolo);
+* Done!
+
+#### Progress (5):
+
+* implementing SAMP protocol in SlicerAstro;
+* skill to overlay observations at different wavelength (i.e. different WCS and gridding);
+
+### General NOTE
+
+* At the moment datacubes NAXIS>3 not supported (NAXIS=4 and NAXIS4=1 -> NAXIS=3).
+* In Slicer is possible to overley two datacube in the 2-D Views. However, at the moment, SlicerAstro does not 
+perform any regridding and/or reprojection operations. This means that, at the moment, the user should take care to load datacubes with same gridding and and same WCS if she/he desires to overlay them on the 2-D Views.
+at the moment the SlicerAstro is not aware of the CELLSCAL keyword.
+* 3-DSlicer, at the moment, uses Qt4.8.5. For example, using last versions of Ubuntu, it may happen to spot odd behaviour for the popup menus. This will be solved by the upgrade of 3-DSlicer to Qt5 (see https://www.slicer.org/slicerWiki/index.php/Documentation/Labs/Qt5).
+* OpenGL filters in the current binaries are disabled. They require Slicer_VTK_RENDERING_BACKEND set to OpenGL2 (current 3-DSlicer binaries use OpenGL; https://www.slicer.org/wiki/Documentation/Labs/VTK7). If such features is required the user may try to compile 3-DSlicer following https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions and setting in cmake Slicer_VTK_RENDERING_BACKEND=OpenGL2.
