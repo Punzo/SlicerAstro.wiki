@@ -1,9 +1,8 @@
-The Python interactor is a very useful util to access run-time the Slicer classes (e.g. the data of the fits file are stored in the AstroVolume class). Python script can also be runned typing on terminal:
+The Python interactor is a very useful util to access run-time any 3DSlicer and SlicerAstro classes: MRML nodes, Widgets and Logics (e.g., the data of the fits file are stored in the MRML AstroVolume class). Python script can also be runned by typing on the terminal:
 ```
-Slicer --python-script SmoothRenderSaveVideos.py
+Slicer --python-script example.py
 ```
-
-or copying and pasting the code in the python console of 3DSlicer:
+or by copying and pasting the code in the python console of 3DSlicer:
 
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki7.png)
 
