@@ -43,9 +43,9 @@
 
 ##### Progress (4):
 
-* [x] implementing CloudLasso (3-D Lasso) effect in the segmentation editor;
+* [x] implementing CloudLasso (3D Lasso) effect in the segmentation editor;
 * [x] implementing interface for easy conversion of AstroLabelMapVolume to/from SegmentationNode;
-* [x] adding tilted-ring model routine (3DBarolo);
+* [x] adding tilted-ring model routine [(**<sup>3D</sup>Barolo**)](http://editeodoro.github.io/Bbarolo);
 * [x] Done!
 
 #### Progress (5):
