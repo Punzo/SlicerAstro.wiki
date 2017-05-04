@@ -7,7 +7,7 @@
 * [ ] Introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
 </div>
 
-**SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/)**
+**SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/)** any bug and error that you may encounter.
 
 #### Progress (1):
 
@@ -17,8 +17,8 @@
 * [x] Generalization of qSlicerUnits;
 * [x] Slicer dataProbe moduile overrided with AstroDataProbe one;
 * [x] First desing of the AstroVolume interface done;
-* [x] Added WCS axis in the 2-D views;
-* [x] Customization of 2-D and 3-D Views;
+* [x] Added WCS axis in the 2D views;
+* [x] Customization of 2D and 3D Views;
 * [x] Welcoming to SlicerAstro and AstroSampleData modules implemented;
 * [x] Done!
 
@@ -56,8 +56,8 @@
 ### General NOTE
 
 * At the moment datacubes NAXIS>3 not supported (NAXIS=4 and NAXIS4=1 -> NAXIS=3).
-* In Slicer is possible to overley two datacube in the 2-D Views. However, at the moment, SlicerAstro does not 
-perform any regridding and/or reprojection operations. This means that, at the moment, the user should take care to load datacubes with same gridding and and same WCS if she/he desires to overlay them on the 2-D Views.
+* In Slicer is possible to overley two datacube in the 2D Views. However, at the moment, SlicerAstro does not 
+perform any regridding and/or reprojection operations. This means that, at the moment, the user should take care to load datacubes with same gridding and and same WCS if she/he desires to overlay them on the 2D Views.
 at the moment the SlicerAstro is not aware of the CELLSCAL keyword.
-* 3-DSlicer, at the moment, uses Qt4.8.5. For example, using last versions of Ubuntu, it may happen to spot odd behaviour for the popup menus. This will be solved by the upgrade of 3-DSlicer to Qt5 (see https://www.slicer.org/slicerWiki/index.php/Documentation/Labs/Qt5).
-* OpenGL filters in the current binaries are disabled. They require Slicer_VTK_RENDERING_BACKEND set to OpenGL2 (current 3-DSlicer binaries use OpenGL; https://www.slicer.org/wiki/Documentation/Labs/VTK7). If such features is required the user may try to compile 3-DSlicer following https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions and setting in cmake Slicer_VTK_RENDERING_BACKEND=OpenGL2.
+* 3DSlicer, at the moment, uses Qt4.8.5. For example, using last versions of Ubuntu, it may happen to spot odd behaviour for the popup menus. This will be solved by the upgrade of 3-DSlicer to Qt5 (see https://www.slicer.org/slicerWiki/index.php/Documentation/Labs/Qt5).
+* OpenGL filters in the current binaries are disabled. They require Slicer_VTK_RENDERING_BACKEND set to OpenGL2 (current 3DSlicer binaries use OpenGL; https://www.slicer.org/wiki/Documentation/Labs/VTK7). If such features is required the user may try to compile 3-DSlicer following https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions and setting in cmake Slicer_VTK_RENDERING_BACKEND=OpenGL2.
