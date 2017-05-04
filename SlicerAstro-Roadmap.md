@@ -7,51 +7,51 @@
 * [ ] Introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
 </div>
 
-**SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/**
+**SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/)**
 
 #### Progress (1):
 
-* FITS reader and AstroVolume done;
-* WCS included in AstroVolume;
-* Added AstroLabelMapVolume (WCS compatible);
-* Generalization of qSlicerUnits;
-* Slicer dataProbe moduile overrided with AstroDataProbe one;
-* First desing of the AstroVolume interface done;
-* Added WCS axis in the 2-D views;
-* Customization of 2-D and 3-D Views;
-* Welcoming to SlicerAstro and AstroSampleData modules implemented;
-* Done!
+* [x] FITS reader and AstroVolume done;
+* [x] WCS included in AstroVolume;
+* [x] Added AstroLabelMapVolume (WCS compatible);
+* [x] Generalization of qSlicerUnits;
+* [x] Slicer dataProbe moduile overrided with AstroDataProbe one;
+* [x] First desing of the AstroVolume interface done;
+* [x] Added WCS axis in the 2-D views;
+* [x] Customization of 2-D and 3-D Views;
+* [x] Welcoming to SlicerAstro and AstroSampleData modules implemented;
+* [x] Done!
 
 #### Progress (2):
 
-* Beam;
-* Histogram;
-* flux density profiles;
-* easy creation of contour plots;
-* moment maps;
-* position-velocity diagrams and linking with the projected model rotation curve;
-* statistics;
-* module for cropping / masking volumes with segmentations (taking care of WCS);
+* [ ] Beam;
+* [ ] Histogram;
+* [ ] flux density profiles;
+* [ ] easy creation of contour plots;
+* [ ] moment maps;
+* [ ] position-velocity diagrams and linking with the projected model rotation curve;
+* [ ] statistics;
+* [ ] module for cropping / masking volumes with segmentations (taking care of WCS);
 
 #### Progress (3):
 
-* module created;
-* interface designed;
-* Logic methods implemented on CPU (OpenMP);
-* Logic methods implemented on GPU (OpenGL);
-* Done!
+* [x] module created;
+* [x] interface designed;
+* [x] Logic methods implemented on CPU (OpenMP);
+* [x] Logic methods implemented on GPU (OpenGL);
+* [x] Done!
 
 ##### Progress (4):
 
-* implementing CloudLasso (3-D Lasso) effect in the segmentation editor;
-* implementing interface for easy conversion of AstroLabelMapVolume to/from SegmentationNode;
-* adding tilted-ring model routine (3DBarolo);
-* Done!
+* [x] implementing CloudLasso (3-D Lasso) effect in the segmentation editor;
+* [x] implementing interface for easy conversion of AstroLabelMapVolume to/from SegmentationNode;
+* [x] adding tilted-ring model routine (3DBarolo);
+* [x] Done!
 
 #### Progress (5):
 
-* implementing SAMP protocol in SlicerAstro;
-* skill to overlay observations at different wavelength (i.e. different WCS and gridding);
+* [ ] implementing SAMP protocol in SlicerAstro;
+* [ ] skill to overlay observations at different wavelength (i.e. different WCS and gridding);
 
 ### General NOTE
 
