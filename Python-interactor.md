@@ -161,4 +161,4 @@ See also:
 
     ```
 
-* more to come...
+* **more to come...**
