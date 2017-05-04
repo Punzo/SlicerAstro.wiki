@@ -66,99 +66,99 @@ See also:
 * **Create(alike)MomentMap.py**:
 
 
-```
-# Get the data-cube volume
-volumeNode = getNode('name of the object')
-datacube = volumeNode.GetImageData()
+    ```
+    # Get the data-cube volume
+    volumeNode = getNode('name of the object')
+    datacube = volumeNode.GetImageData()
 
-# Get dimensions
-N1 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS1"))
-N2 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS2"))
-RMS = float(volumeNode.GetAttribute("SlicerAstro.RMS"))
+    # Get dimensions
+    N1 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS1"))
+    N2 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS2"))
+    RMS = float(volumeNode.GetAttribute("SlicerAstro.RMS"))
 
-# Create an empty 2-D image
-imageSize = [N1, N2, 1]
-imageSpacing = [1.0, 1.0, 1.0]
-voxelType = vtk.VTK_FLOAT
-imageDataTemp = vtk.vtkImageData()
-imageDataTemp.SetDimensions(imageSize)
-imageDataTemp.AllocateScalars(voxelType, 1)
+    # Create an empty 2-D image
+    imageSize = [N1, N2, 1]
+    imageSpacing = [1.0, 1.0, 1.0]
+    voxelType = vtk.VTK_FLOAT
+    imageDataTemp = vtk.vtkImageData()
+    imageDataTemp.SetDimensions(imageSize)
+    imageDataTemp.AllocateScalars(voxelType, 1)
 
-extentTemp = imageDataTemp.GetExtent()
-for i in xrange(extentTemp[0], extentTemp[1]+1):
-    for j in xrange(extentTemp[2], extentTemp[3]+1):
-       for k in xrange(extentTemp[4], extentTemp[5]+1):
-          imageDataTemp.SetScalarComponentFromFloat(i,j,k,0,0.)
+    extentTemp = imageDataTemp.GetExtent()
+    for i in xrange(extentTemp[0], extentTemp[1]+1):
+        for j in xrange(extentTemp[2], extentTemp[3]+1):
+           for k in xrange(extentTemp[4], extentTemp[5]+1):
+              imageDataTemp.SetScalarComponentFromFloat(i,j,k,0,0.)
 
-# calculate moment map
-imageData = volumeNode.GetImageData()
-extent = imageData.GetExtent()
-for i in xrange(extent[0], extent[1]+1):
-    for j in xrange(extent[2], extent[3]+1):
-       sum = 0.
-       for k in xrange(extent[4], extent[5]+1):
-          value = imageData.GetScalarComponentAsFloat(i,j,k,0)
-          if value > 3 * RMS:
-             sum += imageData.GetScalarComponentAsFloat(i,j,k,0)
-       imageDataTemp.SetScalarComponentFromFloat(i,j,0,0,sum)
+    # calculate moment map
+    imageData = volumeNode.GetImageData()
+    extent = imageData.GetExtent()
+    for i in xrange(extent[0], extent[1]+1):
+        for j in xrange(extent[2], extent[3]+1):
+           sum = 0.
+           for k in xrange(extent[4], extent[5]+1):
+              value = imageData.GetScalarComponentAsFloat(i,j,k,0)
+              if value > 3 * RMS:
+                 sum += imageData.GetScalarComponentAsFloat(i,j,k,0)
+           imageDataTemp.SetScalarComponentFromFloat(i,j,0,0,sum)
 
-imageDataTemp.Modified()
-point = imageDataTemp.GetPointData()
-array = piont.GetArray("ImageScalars")
-point.Modified()
-array.Modified()
-array.GetValueRange()
+    imageDataTemp.Modified()
+    point = imageDataTemp.GetPointData()
+    array = piont.GetArray("ImageScalars")
+    point.Modified()
+    array.Modified()
+    array.GetValueRange()
+    
+    # create Astro Volume for the moment map
+    astroVolumeLogic = slicer.modules.astrovolume.logic()
+    volumeNodeMomentMap = astroVolumeLogic.CloneVolume(slicer.mrmlScene, volumeNode, 'MomentMap')
 
-# create Astro Volume for the moment map
-astroVolumeLogic = slicer.modules.astrovolume.logic()
-volumeNodeMomentMap = astroVolumeLogic.CloneVolume(slicer.mrmlScene, volumeNode, 'MomentMap')
+    # modify fits attributes
+    volumeNodeMomentMap.SetAttribute("SlicerAstro.NAXIS", "2")
+    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.NAXIS3")
+    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CROTA3")
+    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRPIX3")
+    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRVAL3")
+    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CTYPE3")
+    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CUNIT3")
+    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DTYPE3")
+    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DRVAL3")
+    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DUNIT3")
 
-# modify fits attributes
-volumeNodeMomentMap.SetAttribute("SlicerAstro.NAXIS", "2")
-volumeNodeMomentMap.RemoveAttribute("SlicerAstro.NAXIS3")
-volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CROTA3")
-volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRPIX3")
-volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRVAL3")
-volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CTYPE3")
-volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CUNIT3")
-volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DTYPE3")
-volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DRVAL3")
-volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DUNIT3")
+    # copy 2-D image into the Astro Volume object
+    volumeNodeMomentMap.SetAndObserveImageData(imageDataTemp)
+    volumeNodeMomentMap.UpdateNoiseAttributes()
+    volumeNodeMomentMap.UpdateRangeAttributes()
 
-# copy 2-D image into the Astro Volume object
-volumeNodeMomentMap.SetAndObserveImageData(imageDataTemp)
-volumeNodeMomentMap.UpdateNoiseAttributes()
-volumeNodeMomentMap.UpdateRangeAttributes()
+    # change colorMap of the 2-D image
+    displayNode = volumeNodeMomentMap.GetDisplayNode()
+    displayNode.SetAndObserveColorNodeID('vtkMRMLColorTableNodeRainbow')
 
-# change colorMap of the 2-D image
-displayNode = volumeNodeMomentMap.GetDisplayNode()
-displayNode.SetAndObserveColorNodeID('vtkMRMLColorTableNodeRainbow')
-
-# changing the colorMap parameters
-#displayNode.AutoWindowLevelOff()
-#displayNode.SetWindow(??)
-#displayNode.SetLevel(??)
+    # changing the colorMap parameters
+    #displayNode.AutoWindowLevelOff()
+    #displayNode.SetWindow(??)
+    #displayNode.SetLevel(??)
 
 
-```
+    ```
 
 * **AccessDataAsNumpy.py**:
 
-```
-def array(pattern = "", index = 0):
-  """Return the array you are "most likely to want" from the indexth
-  MRML node that matches the pattern.  Meant to be used in the python
-  console for quick debugging/testing.
-  """
+    ```
+    def array(pattern = "", index = 0):
+      """Return the array you are "most likely to want" from the indexth
+      MRML node that matches the pattern.  Meant to be used in the python
+      console for quick debugging/testing.
+      """
 
-  import vtk.util.numpy_support
-  n = getNode(pattern=pattern, index=index)
-  i = n.GetImageData()
-  shape = list(n.GetImageData().GetDimensions())
-  shape.reverse()
-  a = vtk.util.numpy_support.vtk_to_numpy(i.GetPointData().GetScalars()).reshape(shape)
-  return a
+      import vtk.util.numpy_support
+      n = getNode(pattern=pattern, index=index)
+      i = n.GetImageData()
+      shape = list(n.GetImageData().GetDimensions())
+      shape.reverse()
+      a = vtk.util.numpy_support.vtk_to_numpy(i.GetPointData().GetScalars()).reshape(shape)
+      return a
 
-```
+    ```
 
-more to come...
+* more to come...
