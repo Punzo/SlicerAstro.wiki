@@ -37,6 +37,7 @@ Contributors:
 * **Andras Lasso** (PerkLab, Queen's University) 
 
 ## Acknowledgements
+![](https://www.slicer.org/w/images/c/c5/ERCIcon.png)
 This work was supported by the European Research Council under the European Union's Seventh Framework Programme (FP/2007-2013)/ERC Grant Agreement nr. 291-531.
 
 ## NOTE
