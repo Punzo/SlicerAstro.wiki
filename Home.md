@@ -17,7 +17,7 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C.; Astrophysics Source Code Library, record ascl:1611.021, 2016.
 
 ## Other publications
-* [**3D Visualization and Analysis of HI in and around galaxies**](https://www.dropbox.com/s/9882swic75ut4sw/Manuscript.pdf?dl=0) <br />
+* [**3D Visualization and Analysis of HI in and around galaxies**](https://www.dropbox.com/s/9882swic75ut4sw/Manuscript.pdf?dl=0) [(cover)](https://www.dropbox.com/s/1nw5r4ehebixcc6/Cover.PNG?dl=0) <br />
   Punzo, D.; 2017, PhD Thesis.
 * [**Finding faint HI structure in and around galaxies: Scraping the barrel**](http://adsabs.harvard.edu/abs/2016A%26C....17..163P) [(arXiv e-print)](https://arxiv.org/pdf/1609.03782.pdf) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; 2016, A&C, Volume 17, p. 163-176. 
