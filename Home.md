@@ -38,4 +38,4 @@ Contributors:
 This work was supported by the European Research Council under the European Union's Seventh Framework Programme (FP/2007-2013)/ERC Grant Agreement nr. 291-531.
 
 ## NOTE
-**SlicerAstro is a work in progress project. [**HERE**](https://github.com/Punzo/SlicerAstro/wiki/SlicerAstro-Roadmap) you can find a detailed list of the current status. Please, report any bug and error that you may encounter (https://github.com/Punzo/SlicerAstro/issues).**
+**SlicerAstro is a work in progress project. [**HERE**](https://github.com/Punzo/SlicerAstro/wiki/SlicerAstro-Roadmap) you can find a detailed list of the current status. Please, [report]((https://github.com/Punzo/SlicerAstro/issues)) any bug and error that you may encounter.**
