@@ -7,7 +7,7 @@
 * [ ] Introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
 </div>
 
-**SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/)** any bug and error that you may encounter.
+**SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/) any bug and error that you may encounter.**
 
 #### Progress (1):
 
