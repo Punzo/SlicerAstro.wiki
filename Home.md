@@ -18,7 +18,7 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
 
 ## Other publications
 * [**3D Visualization and Analysis of HI in and around galaxies**](https://www.dropbox.com/s/9882swic75ut4sw/Manuscript.pdf?dl=0) <br />
-  Punzo, D. 2017 PhD Thesis.
+  Punzo, D. 2017, PhD Thesis.
 * [**Finding faint HI structure in and around galaxies: Scraping the barrel**](http://adsabs.harvard.edu/abs/2016A%26C....17..163P) [(arXiv e-print)](https://arxiv.org/pdf/1609.03782.pdf) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M. 2016, A&C, Volume 17, p. 163-176. 
 * [**The role of 3D interactive visualization in blind surveys of HI in galaxies**](http://adsabs.harvard.edu/abs/2015A%26C....12...86P) [(arXiv e-print)](https://arxiv.org/pdf/1505.06976.pdf) <br />
