@@ -32,9 +32,9 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
 
 ## Contributors 
 Contributors: 
-* **Jean-Christophe Fillion-Robin** (Kitware) 
-* **Steve Pieper** (Isomics) 
-* **Andras Lasso** (PerkLab, Queen's) 
+* **Jean-Christophe Fillion-Robin** (Kitware Inc.) 
+* **Steve Pieper** (Isomics Inc.) 
+* **Andras Lasso** (PerkLab, Queen's University) 
 
 ## Acknowledgements
 This work was supported by the European Research Council under the European Union's Seventh Framework Programme (FP/2007-2013)/ERC Grant Agreement nr. 291-531.
