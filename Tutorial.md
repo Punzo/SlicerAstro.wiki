@@ -33,3 +33,10 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 1. Download **NGC2403** data-cube from the **Astro Sample Data** module.
 
 1. Navigate to the [**AstroModeling**](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module) Module and create a model with **<sup>3D</sup>BAROLO**. 
+
+1. [Modify and visualize](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module#panels-and-their-use) the model.
+
+1. Save the scene:
+    ![](https://www.slicer.org/w/images/d/d9/MRB-dialog-option-Screen_Shot_2013-11-19_at_11.27.31_AM.png)
+
+1. Reload the scene. The full session (data, widgets, etc...) will be automatically restored as left. 
