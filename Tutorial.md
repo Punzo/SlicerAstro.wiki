@@ -1,4 +1,4 @@
-1. Downaload **SlicerAstro** following the [instructions](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro).
+1. Downaload **SlicerAstro** following the [**instructions**](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro).
 
 1. Download **WEIN069** datacube from the **Astro Sample Data** module:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroDataSampleMenu.png) 
@@ -6,7 +6,7 @@
 1. Navigate to the [**Data**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Data) module to inspect the 3DSlicer data structure and the **WEIN069** keywords. 
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Data.png)
 
-1. Information regarding the navigation and the [GUI](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI)
+1. Information regarding the navigation and the [**GUI**](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI)
 are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, etc...):
     ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki1.png)
 
@@ -18,7 +18,7 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 1. Change the display coordinates from the widgets.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki4.png)
 
-1. Change the 2D color transfer function from the widgets and directly from the 2D Views. Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [here](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
+1. Change the 2D color transfer function from the widgets and directly from the 2D Views. Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki5.png)
 
 1. Change the 3D color transfer function and navigate the 3D View.
