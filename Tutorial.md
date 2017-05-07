@@ -24,6 +24,9 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 1. Change the 3D color transfer function and navigate the 3D View.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki6.png)
 
+1. Navigate to the [**Volume Rendering**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/VolumeRendering) module and interactively modify the color/opacity tranfer functions: 
+    ![](https://www.slicer.org/w/images/5/5b/VolumeRenderingPanel.png)
+
 1. Download **WEIN069 mask** from the **Astro Sample Data** module and convert it to a segmentations object in the **AstroVolume** module.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki10.png)
 
