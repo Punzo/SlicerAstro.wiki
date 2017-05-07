@@ -7,7 +7,7 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionsManager.jpg)
     * Find the SlicerAstro logo
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager2.png)
-    * Click on **INSTALL**
+    * Click **INSTALL**
 
 1. After the installation, please configure the settings (not necessary, but suggested) with the following instructions 
    (to open the setting interface, you may press ctrl+2 / Command ⌘+2):
