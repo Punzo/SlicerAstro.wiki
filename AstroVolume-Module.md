@@ -8,7 +8,8 @@ The **AstroVolume** module provides specilized interface in the [3DSlicer enviro
 * #### The display of the Astronomical World Coordinate (WCS) and Data Probing for 2D views
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki3.png)
 * #### The control of the display coordinates
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki4.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki4.png) <br />
+    The spacing and the origin values map the ijk to display tranformation. 
 * #### The control of the 2D color transfer function
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki5.png)
 * #### The control of the 3D color transfer function
