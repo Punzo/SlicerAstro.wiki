@@ -19,4 +19,4 @@ The **AstroVolume** module provides specilized interface in the [3DSlicer enviro
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki10.png)
 * #### **CloudLasso** tool to operate 3D selections (segmentations objects)
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki11.png) <br />
-    The automatic Update Thresholding is adviced to be activated only if equiiped with high-end discrete GPUs.
+    The automatic Update Thresholding is adviced to be activated only if equipped with high-end discrete GPUs (e.g., GeForce GTX1070).
