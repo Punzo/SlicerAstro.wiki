@@ -6,4 +6,4 @@ analysis of HI data-cubes: the [**AstroVolume**](https://github.com/Punzo/Slicer
 <br />
 <br />
 
-**NOTE:** SlicerAstro can potentially enhance also the inspection of other datasets such as mm/submm molecular line data and optical integral field spectroscopic data. For any idea and feedback, the user is welcome to share any idea and feedback in the [issue tracker](https://github.com/Punzo/SlicerAstro/issues).
+**NOTE:** SlicerAstro can potentially enhance also the inspection of other datasets such as mm/submm molecular line data and optical integral field spectroscopic data. The user is welcome to share any idea and feedback in the [issue tracker](https://github.com/Punzo/SlicerAstro/issues).
