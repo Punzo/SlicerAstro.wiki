@@ -2,7 +2,7 @@ SlicerAstro development focuses on HI datasets. We currently provide modules whi
 analysis of HI data-cubes: the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) component is the core module; [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) and [**AstroModeling**](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module) modules take care of specific operations (smoothing and modeling respectively), with their own interface widgets for user interaction.
 <br />
 
-![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Capture.PNG)
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Components.PNG)
 <br />
 <br />
 
