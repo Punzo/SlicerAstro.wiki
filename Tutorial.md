@@ -3,7 +3,7 @@
 1. Download **WEIN069** datacube from the **Astro Sample Data** module:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroDataSampleMenu.png) 
 
-1. Navigate to the [**Data**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Data) module to inspect the 3DSlicer data structure and the **WEIN069** keywords. 
+1. Navigate to the [**Data**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Data) module to inspect the 3DSlicer data structure and the **WEIN069** FITS keywords. 
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Data.png)
 
 1. Information regarding the navigation and the [**GUI**](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI)
