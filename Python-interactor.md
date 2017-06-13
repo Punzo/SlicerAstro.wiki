@@ -160,4 +160,27 @@ See also:
 
     ```
 
+* **maskVolumeWithLabelVolume.py**:
+
+    ```
+    # Get the data-cube volumes
+    volumeNode = getNode('Name')
+    volumeLabelNode = getNode('LabelName')
+
+    # masking
+    imageData = volumeNode.GetImageData()
+    imageDataLabel = volumeLabelNode.GetImageData()
+    extent = imageData.GetExtent()
+    for i in xrange(extent[0], extent[1]+1):
+       for j in xrange(extent[2], extent[3]+1):
+          for k in xrange(extent[4], extent[5]+1):
+             if imageDataLabel.GetScalarComponentAsFloat(i,j,k,0) < 1 :
+                imageData.SetScalarComponentFromFloat(i,j,k,0, 0.)
+
+   # update volume keywords
+   volumeNode.UpdateNoiseAttributes()
+   volumeNode.UpdateRangeAttributes()
+
+    ```
+
 * **more to come...**
