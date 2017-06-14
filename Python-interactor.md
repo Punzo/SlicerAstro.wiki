@@ -81,6 +81,7 @@ See also:
     voxelType = vtk.VTK_FLOAT
     imageDataTemp = vtk.vtkImageData()
     imageDataTemp.SetDimensions(imageSize)
+    imageDataTemp.SetSpacing(imageSpacing)
     imageDataTemp.AllocateScalars(voxelType, 1)
 
     extentTemp = imageDataTemp.GetExtent()
@@ -98,12 +99,12 @@ See also:
            for k in xrange(extent[4], extent[5]+1):
               value = imageData.GetScalarComponentAsFloat(i,j,k,0)
               if value > 3 * RMS:
-                 sum += imageData.GetScalarComponentAsFloat(i,j,k,0)
+                 sum += value
            imageDataTemp.SetScalarComponentFromFloat(i,j,0,0,sum)
 
     imageDataTemp.Modified()
     point = imageDataTemp.GetPointData()
-    array = piont.GetArray("ImageScalars")
+    array = point.GetArray("ImageScalars")
     point.Modified()
     array.Modified()
     array.GetValueRange()
