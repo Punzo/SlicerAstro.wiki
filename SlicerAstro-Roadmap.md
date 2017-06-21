@@ -27,8 +27,8 @@
 * [ ] Beam;
 * [ ] Histogram;
 * [ ] flux density profiles;
-* [ ] easy creation of contour plots;
-* [ ] moment maps;
+* [x] easy creation of contour plots;
+* [x] moment maps;
 * [ ] position-velocity diagrams and linking with the projected model rotation curve;
 * [ ] statistics;
 * [ ] module for cropping / masking volumes with segmentations (taking care of WCS);
