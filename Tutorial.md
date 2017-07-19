@@ -19,7 +19,7 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Display.png)
 
 1. Enable Astronomical World Coordinates display in the 2D Views.  
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2Daxis.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2Daxes.png)
 
 1. Change the 3D color transfer function from the widget **Rendering** and navigate the 3D View.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Rendering.png)
