@@ -27,16 +27,14 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 1. Download **WEIN069 mask** from the **Astro Sample Data** module and convert it to a segmentations object in the **AstroVolume** module.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki10.png)
 
+1. Navigate to the **Segmentation Editor** Module and modify the segmentation provided by the smoothing module.
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki11.png)
+
 1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume with the Intensity-Driven Gradient and default parameters.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Smoothing.png)
 
 1. Click on the eye to visualize the automated generated, 3 _rms_, selections provided by the smoothing algorithm:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MaskFromFilter.png)
-
-1. Run the Gaussian filter with different parameters and check the differences with the Gradient filter (e.g., overlaying the segmentations on the rendering of the filtered data-cube).
-
-1. Navigate the **Segmentation Editor** Module and modify the segmentation provided by the smoothing module.
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki11.png)
 
 1. Download **NGC2403** data-cube from the **Astro Sample Data** module.
 
