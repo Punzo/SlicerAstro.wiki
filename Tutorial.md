@@ -8,7 +8,7 @@
 
 1. Information regarding the navigation and the [**GUI**](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI)
 are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, etc...):
-    ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/wiki1.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Welcome.png)
 
 1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module. 
 
