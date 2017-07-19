@@ -9,7 +9,7 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager2.png)
     * Click **INSTALL**
 
-1. After the first installation, please configure the settings for the categories Volume Rendering and Modules  using the following instructions (open the setting interface by pressing ctrl+2 / Command ⌘+2):
+1. After the first installation, please configure the settings for the categories Volume Rendering and Modules  using the following instructions (open the setting interface by pressing ctrl+2 / Command ⌘ 2):
     * Volume Rendering: setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM).
     * Modules: 
         * Toggle _Skip loading of any_ for the _command-line plugins_ :   <br />
