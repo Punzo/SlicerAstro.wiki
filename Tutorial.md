@@ -34,19 +34,17 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 
 1. Convert the modified Segmentation back to a labelMap Volume and, then, save it as a FITS file.
 
-1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume with the Intensity-Driven Gradient and default parameters.
+1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module 
+   and smooth the **WEIN069** volume with the Intensity-Driven Gradient and default parameters.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Smoothing.png)
 
-1. Click on the eye to visualize the automated generated, 3 _rms_, selections provided by the smoothing algorithm:
+1. Click on the eye to visualize the automated generated, 3 _rms_, selections provided by the smoothing 
+   algorithm:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MaskFromFilter.png)
 
-1. Download **NGC2403** data-cube from the **Astro Sample Data** module.
-
-1. Navigate to the [**AstroModeling**](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module) Module and create a model with **<sup>3D</sup>BAROLO**. 
-    ![](https://www.slicer.org/w/images/0/08/SlicerAstroWiki12.png)
-
-1. [Modify and visualize](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module#panels-and-their-use) the model.
-    ![](https://www.slicer.org/w/images/6/62/SlicerAstroWiki13.png) 
+1. Navigate to the **AstroMomentMaps** Module and generate the 0th, 1st and 2nd Moment Maps providing as input a 
+   segment. 
+    ![]()
 
 1. Save the scene:
     ![](https://www.slicer.org/w/images/d/d9/MRB-dialog-option-Screen_Shot_2013-11-19_at_11.27.31_AM.png)
