@@ -32,7 +32,7 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 1. Navigate to the **Segmentation Editor** Module and modify the segmentations.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki11.png)
 
-1. Convert the modified Segmentation back to a labelMap Volume and, then, save it as a FITS file.
+1. Convert the modified Segmentation back to a labelMap Volume and, then, save it as a FITS file (ctrl+S; ⌘ S).
 
 1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module 
    and smooth the **WEIN069** volume with the Intensity-Driven Gradient and default parameters.
@@ -42,8 +42,8 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
    algorithm:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MaskFromFilter.png)
 
-1. Navigate to the **AstroMomentMaps** Module and generate the 0th, 1st and 2nd Moment Maps providing as input a 
-   segment. 
+1. Navigate to the **AstroMomentMaps** Module and generate the 0th, 1st and 2nd Moment Maps providing as input 
+   the segmentation provided by the smoothing module. 
     ![]()
 
 1. Save the scene:
