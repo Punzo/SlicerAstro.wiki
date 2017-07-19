@@ -16,10 +16,10 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/VolumeInformation.png)
 
 1. Change the 2D color transfer function from the widget **Display** . Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki5.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Display.png)
 
 1. Enable Astronomical World Coordinates display in the 2D Views.  
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Display.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2Daxis.png)
 
 1. Change the 3D color transfer function from the widget **Rendering** and navigate the 3D View.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Rendering.png)
