@@ -46,7 +46,7 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MaskFromFilter.png)
 
 1. Navigate to the **AstroMomentMaps** Module and generate the 0th, 1st and 2nd Moment Maps providing as input 
-   the segmentation provided by the smoothing module. 
+   the segmentation provided by the smoothing module (in this tutorial, the segmentation WEIN069_Filtered_Gradient_1_3RMS has been refined by using the AstroCloudLasso selection tool in erase mode). 
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MomentMaps.png)
 
 1. Save the scene:
