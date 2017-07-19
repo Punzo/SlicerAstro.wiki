@@ -34,7 +34,7 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask3.png)
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask4.png)
 
-1. Convert the modified Segmentation back to a labelMap Volume and, then, save it as a FITS file (ctrl+S; ⌘ S).
+1. Navigate back to the **AstroVolume** and convert the modified Segmentation back to a labelMap Volume. Finally, save it as a FITS file (ctrl+S; ⌘ S).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask6.png)
 
 1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module 
