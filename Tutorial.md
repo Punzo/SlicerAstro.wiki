@@ -13,26 +13,29 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module. 
 
 1. Change the display coordinates from the widget **Volume Information**.
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki4.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/VolumeInformation.png)
 
 1. Change the 2D color transfer function from the widget **Display** . Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki5.png)
 
 1. Enable Astronomical World Coordinates display in the 2D Views.  
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki3.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Display.png)
 
 1. Change the 3D color transfer function from the widget **Rendering** and navigate the 3D View.
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki6.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Rendering.png)
 
 1. Download **WEIN069 mask** from the **Astro Sample Data** module.
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask.png)
 
 1. Convert **WEIN069 mask** to a segmentations object in the **AstroVolume** module.
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki10.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask2.png)
 
 1. Navigate to the **Segmentation Editor** Module and modify the segmentations.
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki11.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask3.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask4.png)
 
 1. Convert the modified Segmentation back to a labelMap Volume and, then, save it as a FITS file (ctrl+S; ⌘ S).
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask5.png)
 
 1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module 
    and smooth the **WEIN069** volume with the Intensity-Driven Gradient and default parameters.
@@ -44,7 +47,7 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 
 1. Navigate to the **AstroMomentMaps** Module and generate the 0th, 1st and 2nd Moment Maps providing as input 
    the segmentation provided by the smoothing module. 
-    ![]()
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MomentMaps.png)
 
 1. Save the scene:
     ![](https://www.slicer.org/w/images/d/d9/MRB-dialog-option-Screen_Shot_2013-11-19_at_11.27.31_AM.png)
