@@ -24,11 +24,15 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 1. Change the 3D color transfer function from the widget **Rendering** and navigate the 3D View.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki6.png)
 
-1. Download **WEIN069 mask** from the **Astro Sample Data** module and convert it to a segmentations object in the **AstroVolume** module.
+1. Download **WEIN069 mask** from the **Astro Sample Data** module.
+
+1. Convert **WEIN069 mask** to a segmentations object in the **AstroVolume** module.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki10.png)
 
-1. Navigate to the **Segmentation Editor** Module and modify the segmentation provided by the smoothing module.
+1. Navigate to the **Segmentation Editor** Module and modify the segmentations.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroWiki11.png)
+
+1. Convert the modified Segmentation back to a labelMap Volume and, then, save it as a FITS file.
 
 1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module and smooth the **WEIN069** volume with the Intensity-Driven Gradient and default parameters.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Smoothing.png)
