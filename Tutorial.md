@@ -12,16 +12,16 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 
 1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module. 
 
-1. Change the display coordinates from the widgets.
+1. Change the display coordinates from the widget **Volume Information**.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki4.png)
 
-1. Change the 2D color transfer function from the widgets and directly from the 2D Views. Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
+1. Change the 2D color transfer function from the widget **Display** . Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki5.png)
 
 1. Enable Astronomical World Coordinates display in the 2D Views.  
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki3.png)
 
-1. Change the 3D color transfer function and navigate the 3D View.
+1. Change the 3D color transfer function from the widget **Rendering** and navigate the 3D View.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki6.png)
 
 1. Download **WEIN069 mask** from the **Astro Sample Data** module and convert it to a segmentations object in the **AstroVolume** module.
