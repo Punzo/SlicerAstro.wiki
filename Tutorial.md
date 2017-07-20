@@ -7,8 +7,10 @@
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Data.png)
 
 1. Information regarding the navigation and the [**GUI**](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI)
-are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, etc...):
+are given in the **Welcome to Slicer** module (e.g., zooming, rotate 3D View, etc.):
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Welcome.png)
+
+For the various control key shortcuts see the pull down menus, e.g. ctrl+w for close scene, ctrl+s for save data etc. 
 
 1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module. 
 
@@ -18,7 +20,7 @@ are given in the **Welcome to Slicer** module (e.g., zomming, rotate 3D View, et
 1. Change the 2D color transfer function from the widget **Display** . Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Display.png)
 
-1. Enable Astronomical World Coordinates display in the 2D Views.  
+1. Enable display of Astronomical World Coordinate coordinate axes in the 2D views
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2Daxes.png)
 
 1. Change the 3D color transfer function from the widget **Rendering** and navigate the 3D View.
