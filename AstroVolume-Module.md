@@ -6,7 +6,7 @@ The **AstroVolume** module provides specilized interface in the [3DSlicer enviro
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Data.png) <br />
     In the tabular is possibile to modify the fits keywords. Opening the node information menu will list, instead, all the private attributes of the object. 
 * #### The display of the Astronomical World Coordinate (WCS) and Data Probing for 2D views
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki3.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DAxes.png)
 * #### The control of the display coordinates
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki4.png) <br />
     The spacing and the origin values map the ijk to display tranformation. 
