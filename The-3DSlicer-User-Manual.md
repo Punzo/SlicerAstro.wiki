@@ -1,4 +1,4 @@
-[3D Slicer Forum](https://discourse.slicer.org/) </bf>
+An important interactive source of information is the [3D Slicer Forum](https://discourse.slicer.org/). </bf></bf>
 
 For information about the GUI and the navigation, we refer to the Slicer documentation:
 * [Documentation](https://www.slicer.org/wiki/Documentation/Nightly)
