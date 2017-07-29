@@ -1,4 +1,4 @@
-[3D Slicer Forum](https://discourse.slicer.org/) <\bf>
+[3D Slicer Forum](https://discourse.slicer.org/) </bf>
 
 For information about the GUI and the navigation, we refer to the Slicer documentation:
 * [Documentation](https://www.slicer.org/wiki/Documentation/Nightly)
