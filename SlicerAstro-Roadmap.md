@@ -31,7 +31,7 @@
 * [x] moment maps;
 * [ ] position-velocity diagrams and linking with the projected model rotation curve;
 * [ ] statistics;
-* [ ] module for cropping / masking volumes with segmentations (taking care of WCS);
+* [ ] module for cropping / masking volumes with segmentations (taking care of WCS).
 
 #### Progress (3):
 
@@ -51,7 +51,12 @@
 #### Progress (5):
 
 * [ ] implementing SAMP protocol in SlicerAstro;
-* [ ] skill to overlay observations at different wavelength (i.e. different WCS and gridding);
+* [ ] skill to overlay observations at different wavelength (i.e. different WCS and gridding).
+
+
+### Additional TO DO:
+* [ ] Add Developer documentation;
+* [ ] Improve SlicerAstro modules tests.
 
 ### General NOTE
 
