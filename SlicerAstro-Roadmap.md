@@ -56,7 +56,7 @@
 
 ### Additional TO DO:
 * [ ] Add Developer documentation;
-* [ ] Improve SlicerAstro modules tests.
+* [ ] Improve SlicerAstro modules automated tests.
 
 ### General NOTE
 
