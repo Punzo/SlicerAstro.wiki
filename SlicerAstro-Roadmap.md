@@ -29,7 +29,8 @@
 * [ ] flux density profiles;
 * [x] easy creation of contour plots;
 * [x] moment maps;
-* [ ] position-velocity diagrams and linking with the projected model rotation curve;
+* [ ] tools to interactively create position-velocity diagrams;
+* [ ] linking P-V diagrams with projected rotation curves from models;
 * [ ] statistics;
 * [ ] module for cropping / masking volumes with segmentations (taking care of WCS).
 
