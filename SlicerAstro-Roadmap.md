@@ -31,8 +31,8 @@
 * [x] moment maps;
 * [ ] tools to interactively create position-velocity diagrams;
 * [ ] linking P-V diagrams with projected rotation curves from models;
-* [ ] statistics (recalculate RMS and display parameters in a ROI/segmentations;
-* [ ] module for cropping / masking volumes with ROI/segmentations (taking care of WCS).
+* [ ] statistics (recalculate RMS and display parameters in a ROI/segmentations);
+* [ ] module for cropping/masking volumes with ROI/segmentations (taking care of WCS).
 
 #### Progress (3):
 
