@@ -29,4 +29,4 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
 
 1. First-time users are advised to visit the module **Welcome to SlicerAstro** and the online [User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-SlicerAstro-User-Manual).
 
-1. To install additional Python packages visit 
+1. To install additional Python packages visit [Python interactor](https://github.com/Punzo/SlicerAstro/wiki/Python-interactor)
