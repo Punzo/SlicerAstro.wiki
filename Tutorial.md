@@ -6,8 +6,7 @@
 1. Navigate to the [**Data**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Data) module to inspect the 3DSlicer data structure and the **WEIN069** FITS keywords. 
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Data.png)
 
-1. Information regarding the navigation and GUI are given at the following [**link**](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI)
-
+1. Information regarding the navigation and GUI are given at the following [**link**](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI) <\bf>
 For the various control key shortcuts see the pull down menus, e.g. ctrl+w for close scene, ctrl+s for save data etc. 
 
 1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module. 
