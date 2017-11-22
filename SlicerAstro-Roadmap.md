@@ -58,7 +58,8 @@
 
 ### Additional TO DO:
 * [ ] Add Developer documentation;
-* [ ] Improve SlicerAstro modules automated tests.
+* [ ] Improve SlicerAstro modules automated tests;
+* [ ] Add 3D View linking (similar to the 2D) in the Slicer infrastructure.
 
 ### General NOTE
 
