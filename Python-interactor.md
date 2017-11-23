@@ -192,5 +192,13 @@ pip.main(['install', 'astropy'])
    volumeNode.UpdateRangeAttributes()
 
     ```
+* **accessSlicerAstrovtkFits.py**:
+
+    ```
+    import vtkFitsPython as vtkFits
+    vtkFits.vtkFITSReader()
+    dir(vtkFits)
+
+    ```
 
 * **more to come...**
