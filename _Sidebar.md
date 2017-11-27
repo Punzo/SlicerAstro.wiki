@@ -11,6 +11,7 @@
 * [SlicerAstro User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-SlicerAstro-User-Manual) 
     * [AstroVolume Module](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module)
     * [AstroSmoothing Module](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module)
+    * [AstroMomentMaps Module](https://github.com/Punzo/SlicerAstro/wiki/AstroMomentMaps-Module)
     * [AstroModeling Module](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module)
 * [Tutorial](https://github.com/Punzo/SlicerAstro/wiki/Tutorial)
 
