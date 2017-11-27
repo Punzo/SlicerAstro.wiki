@@ -10,7 +10,7 @@ which are mainly aimed for the analysis of HI data-cubes:
 
 Finally SlicerAstro provides additional [segmentation editor effects](http://slicer.readthedocs.io/en/latest/user_guide/module_segmenteditor.html):
 
-* [**AstroCloudLasso**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Effect)
+* [**AstroCloudLasso**](https://github.com/Punzo/SlicerAstro/wiki/AstroCloudLasso-Effect)
 * [**AstroContours**](https://github.com/Punzo/SlicerAstro/wiki/AstroContours-Effect)
 
 
