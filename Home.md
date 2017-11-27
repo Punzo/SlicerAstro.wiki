@@ -38,9 +38,9 @@ Contributors:
 * **Davide Punzo** (Kapteyn Astronomical Institute, University of Groningen) 
 * **Thijs van der Hulst** (Kapteyn Astronomical Institute, University of Groningen) 
 * **Jos Roerdink** (Johann Bernoulli Institute for Mathematics and Computer Science, University of Groningen)
-* **Jean-Christophe Fillion-Robin** (Kitware Inc.) 
-* **Steve Pieper** (Isomics Inc.) 
+* **Jean-Christophe Fillion-Robin** (Kitware Inc.)
 * **Andras Lasso** (PerkLab, Queen's University) 
+* **Steve Pieper** (Isomics Inc.) 
 
 ## Acknowledgements
 This work was supported by the European Research Council under the European Union's Seventh Framework Programme (FP/2007-2013)/ERC Grant Agreement nr. 291-531.
