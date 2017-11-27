@@ -13,8 +13,8 @@
     * [AstroSmoothing Module](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module)
     * [AstroMomentMaps Module](https://github.com/Punzo/SlicerAstro/wiki/AstroMomentMaps-Module)
     * [AstroModeling Module](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module)
-    * [**AstroCloudLasso**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Effect)
-    * [**AstroContours**](https://github.com/Punzo/SlicerAstro/wiki/AstroContours-Effect)
+    * [AstroCloudLasso](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Effect)
+    * [AstroContours](https://github.com/Punzo/SlicerAstro/wiki/AstroContours-Effect)
 * [Tutorial](https://github.com/Punzo/SlicerAstro/wiki/Tutorial)
 
 ### Utility
