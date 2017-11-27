@@ -28,10 +28,10 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
 
 * **Davide Punzo** (Kapteyn Astronomical Institute, University of Groningen) <br /> d.punzo@astro.rug.nl • punzodavide@hotmail.it 
 
+* **Thijs van der Hulst** (Kapteyn Astronomical Institute, University of Groningen) <br /> J.M.van.der.Hulst@astro.rug.nl 
+
     ![](https://www.slicer.org/w/images/c/c0/Kapteyn_logo1.png)
     <br />
-
-* **Thijs van der Hulst** (Kapteyn Astronomical Institute, University of Groningen) <br /> J.M.van.der.Hulst@astro.rug.nl 
 
 ## Contributors 
 Contributors: 
