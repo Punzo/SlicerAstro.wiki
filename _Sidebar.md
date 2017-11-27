@@ -3,10 +3,10 @@
 ## Contents
 
 * [Home](https://github.com/Punzo/SlicerAstro/wiki)
+* [SlicerAstro Roadmap](https://github.com/Punzo/SlicerAstro/wiki/SlicerAstro-Roadmap)
 
 ### User Documentation
 * [Download](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro) 
-* [SlicerAstro Roadmap](https://github.com/Punzo/SlicerAstro/wiki/SlicerAstro-Roadmap)
 * [3DSlicer User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-3DSlicer-User-Manual) 
 * [SlicerAstro User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-SlicerAstro-User-Manual) 
     * [AstroVolume Module](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module)
