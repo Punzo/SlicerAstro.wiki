@@ -9,7 +9,7 @@ It is also possible to edit the value of each parameter for each ring of the til
 ### Panels and their use
 * Select the Inputs:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ModelingInput.png)
-* Modify and Visualize the model: 
+* Modify and visualize the model: 
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ModelingOutput.png) 
     Illustration of the  HI data and model, fitted by <sup>3D</sup>BAROLO, of NGC2403 from the THINGS survey. 
     The galaxy is very well resolved. The top-left view is a 3D view of NGC2403. The white labels represent the 
