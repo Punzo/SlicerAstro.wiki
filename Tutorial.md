@@ -49,6 +49,12 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
    **WEIN069_Filtered_Gradient_1_3RMS** has been refined by using the AstroCloudLasso selection tool in erase mode). 
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MomentMaps.png)
 
+
+1. Navigate to the **AstroModeling** Module and create a model: 
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ModelingInput.png)
+   and modify and visualize the model: 
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ModelingOutput.png) 
+
 1. Save the scene:
     ![](https://www.slicer.org/w/images/d/d9/MRB-dialog-option-Screen_Shot_2013-11-19_at_11.27.31_AM.png)
 
