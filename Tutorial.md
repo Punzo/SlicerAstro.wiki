@@ -1,4 +1,4 @@
-1. Downaload **SlicerAstro** following the [**instructions**](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro).
+1. Download **SlicerAstro** following the [**instructions**](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro).
 
 1. Download **WEIN069** datacube from the **Astro Sample Data** module:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroDataSampleMenu.png) 
