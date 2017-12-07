@@ -16,10 +16,10 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
         ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png) <br />
  
         * Remove all the remaining medical modules by untoggling all the modules which are not included in the 
-          following list: **Annotations, AstroDataProbe, AstroDataSample, AstroModeling, AstroMomentMaps, 
-          AstroSmoothing, AstroVolume, Cameras, Colors, Data, 
-          DataProbe, DataStore, Markups, Reformat, Scene Views, Screen Capture, ScreenShots, Segment Editor, 
-          Segmentations, Subject Hierarchy, Tables, Terminologies, Transforms, Units, Volume Rendering, Volumes, 
+          following list: **Annotations, AstroModeling, AstroMomentMaps, Astro Sample Data
+          AstroSmoothing, AstroVolume, Cameras, Charting, Colors, Data, 
+          DataProbe, DataStore, DoubleArrays, Markups, Models, Reformat, Scene Views, Screen Capture, ScreenShots, Segment Editor, 
+          Segmentations, SlicerAstro Data Probe, Subject Hierarchy, Tables, Terminologies, Transforms, Units, View Controllers, Volume Rendering, Volumes, 
           Welcome to SlicerAstro**.
     * Set the default startup module: [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module).
     * Set as favourite modules the **Astro** modules.
