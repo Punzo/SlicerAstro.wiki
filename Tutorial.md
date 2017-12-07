@@ -58,4 +58,4 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
 1. Save the scene:
     ![](https://www.slicer.org/w/images/d/d9/MRB-dialog-option-Screen_Shot_2013-11-19_at_11.27.31_AM.png)
 
-1. Reload the scene. The full session (data, widgets, etc...) will be automatically restored as left. 
+1. Reload the scene. The full session (data, widgets, etc...) will be automatically restored exactly as it was saved before. 
