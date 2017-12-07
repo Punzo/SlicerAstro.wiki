@@ -11,22 +11,22 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
 
 1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module. 
 
-1. Change the display coordinates from the widget **Volume Information**.
+1. Change the display coordinate settings in the widget **Volume Information** (opens when clicked).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/VolumeInformation.png)
 
-1. Change the 2D color transfer function from the widget **Display** . Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
+1. Change the 2D color transfer function in the widget **Display** . Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Display.png)
 
 1. Enable display of Astronomical World Coordinate coordinate axes in the 2D views
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2Daxes.png)
 
-1. Change the 3D color transfer function from the widget **Rendering** and navigate the 3D View.
+1. Change the 3D color transfer function in the widget **Rendering** and navigate the 3D View.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Rendering.png)
 
-1. Download **WEIN069 mask** from the **Astro Sample Data** module.
+1. Download the **WEIN069 mask** using the **Astro Sample Data** module.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask.png)
 
-1. Convert **WEIN069 mask** to a segmentations object in the **AstroVolume** module.
+1. Convert **WEIN069 mask** to segmentation objects in the **AstroVolume** module.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask2.png)
 
 1. Navigate to the **Segmentation Editor** Module and modify the segmentations.
@@ -37,7 +37,7 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask6.png)
 
 1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module 
-   and smooth the **WEIN069** volume with the Intensity-Driven Gradient and default parameters.
+   and smooth the **WEIN069** cube with the Intensity-Driven Gradient and default parameters.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Smoothing.png)
 
 1. Click on the eye to visualize the automated generated, 3 _rms_, selections provided by the smoothing 
