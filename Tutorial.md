@@ -60,9 +60,9 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
 
 1. Reload the scene. The full session (data, widgets, etc...) will be automatically restored exactly as it was saved before. 
 
-1. Export videos:
+1. Navigate to the **Screen Capture** module and export a video:
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/videoExport.png)
 
-1. Export 3dmodels for 3d printing, 3d pdf, etc...:
+1. Navigate to the **Segmentations** module and export a 3DModel (for 3Dprinting, 3Dpdf, etc...):
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/3dModelExport1.png)
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/3dModelExport2.png)
