@@ -3,13 +3,13 @@
 1. Download the **WEIN069** datacube from the **Astro Sample Data** module:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroDataSampleMenu.png) 
 
-1. Navigate to the [**Data**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Data) module to inspect the 3DSlicer data structure and the **WEIN069** FITS keywords. 
+1. Navigate to the **Data** module to inspect the 3DSlicer data structure and the **WEIN069** FITS keywords. 
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Data.png)
 
 1. Information regarding the navigation and GUI are given at the following [**link**](https://www.slicer.org/wiki/Documentation/Nightly/SlicerApplication/MainApplicationGUI).
 For the various control key shortcuts see the pull down menus, e.g. ctrl+w for close scene, ctrl+s for save data etc. 
 
-1. Navigate to the [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) module. 
+1. Navigate to the **AstroVolume** module. 
 
 1. Change the display coordinate settings in the widget **Volume Information** (opens when clicked).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/VolumeInformation.png)
@@ -36,7 +36,7 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
 1. Navigate back to the **AstroVolume** and convert the modified Segmentation back to a labelMap Volume. Finally, save it as a FITS file (ctrl+S; ⌘ S).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask6.png)
 
-1. Navigate to the [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module) Module 
+1. Navigate to the **AstroSmoothing** Module 
    and smooth the **WEIN069** cube with the Intensity-Driven Gradient and default parameters.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Smoothing.png)
 
