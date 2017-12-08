@@ -59,3 +59,10 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
     ![](https://www.slicer.org/w/images/d/d9/MRB-dialog-option-Screen_Shot_2013-11-19_at_11.27.31_AM.png)
 
 1. Reload the scene. The full session (data, widgets, etc...) will be automatically restored exactly as it was saved before. 
+
+1. Export videos:
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/videoExport.png)
+
+1. Export 3dmodels for 3d printing, 3d pdf, etc...:
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/3dModelExport1.png)
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/3dModelExport2.png)
