@@ -20,5 +20,5 @@ It is also possible to edit the value of each parameter for each ring of the til
     _rms_, clearly shows unsettled gas in the inner region. The top-right view has plotting capabilities and the 
     different parameters of the rings of the output model can be shown and edited. The bottom views are slices of the 
     data-cube: bottom-left, XY; bottom-middle, PV-Major; bottom-right, PV-Minor. The green and the blue segmentations (in 
-    the 2-D views) are contours of the data and model, respectively, at the _rms_ value chosen in the _Contour_ 
+    the 2D views) are contours of the data and model, respectively, at the _rms_ value chosen in the _Contour_ 
     level widget.
