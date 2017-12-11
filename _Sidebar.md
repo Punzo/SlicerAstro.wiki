@@ -9,6 +9,8 @@
 * [Download](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro) 
 * [3DSlicer User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-3DSlicer-User-Manual) 
 * [SlicerAstro User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-SlicerAstro-User-Manual) 
+    * [AstroWelcome Module](https://github.com/Punzo/SlicerAstro/wiki/AstroWelcome-Module)
+    * [AstroSampleData Module](https://github.com/Punzo/SlicerAstro/wiki/AstroSampleData-Module)
     * [AstroVolume Module](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module)
     * [AstroSmoothing Module](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module)
     * [AstroMomentMaps Module](https://github.com/Punzo/SlicerAstro/wiki/AstroMomentMaps-Module)
