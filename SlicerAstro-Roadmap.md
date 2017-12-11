@@ -24,7 +24,7 @@
 
 #### Progress (2):
 
-* [ ] Beam;
+* [ ] Beam information (in 2D views, smoothing module, etc...);
 * [ ] Histogram;
 * [ ] flux density profiles;
 * [x] easy creation of contour plots;
@@ -60,7 +60,8 @@
 * [ ] Add Developer documentation;
 * [ ] Improve SlicerAstro modules automated tests;
 * [ ] Add 3D View linking (similar to the 2D) in the Slicer infrastructure;
-* [ ] Add custom non-linear (inverted and reverse as well) and Ronekers 2D color function.
+* [ ] Add custom non-linear (inverted and reverse as well) and Ronekers 2D color function;
+* [ ] Add Hanning smoothing.
 
 ### General NOTE
 
