@@ -1,6 +1,9 @@
 SlicerAstro development focuses on HI datasets. The [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module) component is the core module 
 and handles the loading/saving, color functions and WCS corrdinates. 
 
+Tutorials and information can be found in the [**AstroWelcome**](https://github.com/Punzo/SlicerAstro/wiki/AstroWelcome-Module) module and sample data are
+available at the [**AstroSampleData**](https://github.com/Punzo/SlicerAstro/wiki/AstroSampleData-Module) module.
+
 We currently provide additional modules with their own interface widgets for user interaction,
 which are mainly aimed for the analysis of HI data-cubes: 
 
