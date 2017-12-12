@@ -24,7 +24,7 @@
 
 #### Progress (2):
 
-* [ ] Beam information (in 2D views, smoothing module, etc...);
+* [ ] Beam information (in 2D views, smoothing module, recovery from HISTORY, etc...);
 * [ ] Histogram;
 * [ ] flux density profiles;
 * [x] easy creation of contour plots;
