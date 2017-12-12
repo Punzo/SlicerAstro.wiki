@@ -60,8 +60,12 @@
 * [ ] Add Developer documentation;
 * [ ] Improve SlicerAstro modules automated tests;
 * [ ] Add 3D View linking (similar to the 2D) in the Slicer infrastructure;
-* [ ] Add custom non-linear (inverted and reverse as well) and Ronekers 2D color function;
-* [ ] Add Hanning smoothing.
+* [ ] Add custom non-linear (log, squareroot; inverted and reverse as well);
+* [ ] Ronekers, Heat, Velocity field 2D color function;
+* [ ] Add Hanning smoothing;
+* [ ] Smoothing in a ROI;
+* [ ] yt-3d color function preset;
+* [ ] Simple interface for contouring in AstroVolume widget.
 
 ### General NOTE
 
