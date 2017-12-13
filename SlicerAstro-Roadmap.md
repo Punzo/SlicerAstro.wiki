@@ -64,8 +64,8 @@
 * [ ] Ronekers, Heat, Velocity field 2D color function;
 * [ ] Add Hanning smoothing;
 * [ ] Smoothing in a ROI;
-* [ ] yt-3d color function preset;
-* [ ] Simple interface for contouring in AstroVolume widget.
+* [ ] Add yt-3d color function preset;
+* [x] Simple interface for contouring in AstroVolume widget.
 
 ### General NOTE
 
