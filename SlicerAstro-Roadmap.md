@@ -65,7 +65,7 @@
 * [x] Add yt-3d color function preset;
 * [x] Simple interface for contouring in AstroVolume widget.
 * [x] Add Ronekers, Heat, Velocity field 2D color functions;
-* [ ] Add custom non-linear (log, squareroot), inverted and reverse 2D color functions;
+* [x] Add custom non-linear (log), inverted and reverse 2D color functions;
 * [ ] Add Hanning smoothing;
 * [ ] Enable smoothing in a ROI;
 
