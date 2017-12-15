@@ -51,10 +51,9 @@
 * [x] Done!
 
 #### Progress (5):
-
-* [ ] implementing SAMP protocol in SlicerAstro;
 * [ ] skill to overlay observations at different wavelength (i.e. different WCS and gridding);
-* [ ] skill to load HI catalogs and overlay fiducials over optical images.
+* [ ] skill to load HI catalogs and overlay fiducials over optical images;
+* [ ] implementing SAMP protocol in SlicerAstro.
 
 ### Additional TO DO:
 * [ ] Add Developer documentation;
