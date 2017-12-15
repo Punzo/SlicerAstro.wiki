@@ -66,7 +66,6 @@
 * [x] Add Ronekers, Heat, Velocity field 2D color functions;
 * [x] Add custom non-linear (log), inverted and reverse 2D color functions;
 * [ ] Add Hanning smoothing;
-* [ ] Enable smoothing in a ROI;
 
 ### General NOTE
 
