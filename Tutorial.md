@@ -14,13 +14,15 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
 1. Change the display coordinate settings in the widget **Volume Information** (opens when clicked).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/VolumeInformation.png)
 
-1. Change the 2D color transfer function in the widget **Display** . Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Display.png)
+1. Change the 2D color transfer function in the widget **2D Display** . Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction1.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction2.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction3.png)
 
 1. Enable display of Astronomical World Coordinate coordinate axes in the 2D views
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2Daxes.png)
 
-1. Change the 3D color transfer function in the widget **Rendering** and navigate the 3D View.
+1. Change the 3D color transfer function in the widget **3D Display** and navigate the 3D View.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Rendering.png)
 
 1. Download the **WEIN069 mask** using the **Astro Sample Data** module.
