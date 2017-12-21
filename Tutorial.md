@@ -11,7 +11,7 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
 
 1. Navigate to the **AstroVolume** module. 
 
-1. Change the display coordinate settings in the widget **Volume Information** (opens when clicked).
+1. Change the display coordinate settings in the widget **Dataset Information** (opens when clicked).
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/VolumeInformation.png)
 
 1. Change the 2D color transfer function in the widget **2D Display** . Navigate also through the 2D Views (info on shortcuts are available in the **Welcome** module and [**here**](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Welcome)).
