@@ -1,4 +1,4 @@
-This editor effect can create multiple segmentation (3D contours) of the input volume. 
+This editor effect can create multiple segmentation (2D/3D contours) of the input volume. 
 
 
 ### Panels and their use
