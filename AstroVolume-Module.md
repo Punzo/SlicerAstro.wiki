@@ -11,7 +11,9 @@ The **AstroVolume** module provides specilized interface in the [3DSlicer enviro
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/VolumeInformation.png) <br />
     The spacing and the origin values map the ijk to display tranformation. 
 * #### The control of the 2D color transfer function
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Display.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction1.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction2.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction3.png)
 * #### The control of the 3D color transfer function
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Rendering.png) <br />
     For more detailed options (e.g., interactively modify the color function), navigate to the Volume Rendering module.
