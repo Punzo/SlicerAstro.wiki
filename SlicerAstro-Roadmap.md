@@ -24,9 +24,9 @@
 
 #### Progress (2):
 
-* [ ] Beam information (in 2D views, smoothing module, recovery from HISTORY, etc...);
-* [ ] Histogram;
-* [ ] flux density profiles;
+* [ ] Beam information (in 2D views, smoothing module (just report info), recovery from HISTORY, etc...);
+* [ ] Histogram (like kvis);
+* [ ] global flux density profiles;
 * [x] easy creation of contour plots;
 * [x] moment maps;
 * [x] P-V diagrams;
@@ -66,6 +66,7 @@
 * [x] Add Ronekers, Heat, Velocity field 2D color functions;
 * [x] Add custom non-linear (log), inverted and reverse 2D color functions;
 * [ ] Add Hanning smoothing;
+* [ ] Add spatial smoothing provided a final Beam.
 
 ### General NOTE
 
