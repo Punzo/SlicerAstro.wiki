@@ -24,7 +24,7 @@
 
 #### Progress (2):
 
-* [ ] Beam information (in 2D views, smoothing module (just report info), recovery from HISTORY, etc...);
+* [ ] Beam information (in 2D views, report beam values for the gaussian filter in the smoothing module, recovery from HISTORY);
 * [ ] Histogram (like kvis);
 * [ ] global flux density profiles;
 * [x] easy creation of contour plots;
