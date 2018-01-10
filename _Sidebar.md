@@ -13,6 +13,7 @@
     * [AstroSampleData Module](https://github.com/Punzo/SlicerAstro/wiki/AstroSampleData-Module)
     * [AstroVolume Module](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module)
     * [AstroSmoothing Module](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module)
+    * [AstroProfiles Module](https://github.com/Punzo/SlicerAstro/wiki/AstroProfiles-Module)
     * [AstroMomentMaps Module](https://github.com/Punzo/SlicerAstro/wiki/AstroMomentMaps-Module)
     * [AstroModeling Module](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module)
     * [AstroCloudLasso](https://github.com/Punzo/SlicerAstro/wiki/AstroCloudLasso-Effect)
