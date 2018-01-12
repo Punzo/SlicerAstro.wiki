@@ -25,7 +25,7 @@
 #### Progress (2):
 
 * [ ] Beam information:
-  * [ ] in 2D views;
+  * [x] in 2D views;
   * [x] report beam values for the gaussian filter in the smoothing module;
   * [ ] recovery from HISTORY fits keywords;
 * [ ] Histogram (like kvis);
