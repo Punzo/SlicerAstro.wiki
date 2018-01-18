@@ -5,15 +5,19 @@ The **AstroVolume** module provides specilized interface in the [3DSlicer enviro
 * #### MRML nodes that store the data-cube and the FITS keywords in the 3DSlicer object-tree ([Data module](https://www.slicer.org/wiki/Documentation/Nightly/Modules/Data))
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Data.png) <br />
     In the tabular is possibile to modify the fits keywords. Opening the node information menu will list, instead, all the private attributes of the object. 
-* #### The display of the Astronomical World Coordinate (WCS) and Data Probing for 2D views
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2Daxes.png)
 * #### The control of the display coordinates
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/VolumeInformation.png) <br />
     The spacing and the origin values map the ijk to display tranformation. 
+* #### Histogram
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Histogram.png)
 * #### The control of the 2D color transfer function
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction1.png)
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction2.png)
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction3.png)
+* #### The display of the Astronomical World Coordinate (WCS) and Data Probing for 2D views
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2Daxes.png)
+* #### The display of Beam information in the XY view
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Beam.png)
 * #### The control of the 3D color transfer function
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Rendering.png) <br />
     For more detailed options (e.g., interactively modify the color function), navigate to the Volume Rendering module.
