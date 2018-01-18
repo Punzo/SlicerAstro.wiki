@@ -28,7 +28,7 @@
   * [x] in 2D views;
   * [x] report beam values for the gaussian filter in the smoothing module;
   * [x] recovery from HISTORY fits keywords;
-* [ ] Histogram (like kvis);
+* [x] Histogram (like kvis);
 * [x] global flux density profiles;
 * [x] easy creation of contour plots;
 * [x] moment maps;
