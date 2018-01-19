@@ -10,6 +10,9 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 
 ## SlicerAstro youtube channel
 https://www.youtube.com/channel/UCSXoLgworw3BNG6rQXAo4PA
+<script src="https://apis.google.com/js/platform.js"></script>
+
+<div class="g-ytsubscribe" data-channelid="UCSXoLgworw3BNG6rQXAo4PA" data-layout="full" data-theme="dark" data-count="hidden"></div>
 
 ## SlicerAstro publications
 If you find SlicerAstro useful and intend to use it for your own research, we would appreciate a **reference** to the original SlicerAstro papers in any publication resulting from that work:
