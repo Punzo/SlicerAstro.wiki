@@ -8,7 +8,7 @@
 
 Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automated processing using the full 3D information (two positional dimensions and one spectral dimension) to find and characterize HI objects is imperative. In this context, visualization is an essential tool for enabling qualitative and quantitative human control on an automated source finding and analysis pipeline. Visual Analytics, the combination of automated data processing and human reasoning, creativity and intuition, supported by interactive visualization, enables flexible and fast interaction with the 3D data, helping the astronomer to deal with the analysis of complex sources. 3D visualization, coupled to modeling, provides additional capabilities helping the discovery and analysis of subtle structures in the 3D domain.
 
-[## SlicerAstro youtube channel](https://www.youtube.com/channel/UCSXoLgworw3BNG6rQXAo4PA)
+## [SlicerAstro youtube channel](https://www.youtube.com/channel/UCSXoLgworw3BNG6rQXAo4PA)
 
 ## SlicerAstro publications
 If you find SlicerAstro useful and intend to use it for your own research, we would appreciate a **reference** to the original SlicerAstro papers in any publication resulting from that work:
