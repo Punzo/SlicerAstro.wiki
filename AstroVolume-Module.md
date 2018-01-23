@@ -8,7 +8,7 @@ The **AstroVolume** module provides specilized interface in the [3DSlicer enviro
 * #### The control of the display coordinates
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/VolumeInformation.png) <br />
     The spacing and the origin values map the ijk to display tranformation. 
-* #### Histogram
+* #### Histogram (for changing interaction/selection in the plotting view press the key 'S')
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Histogram.png)
 * #### The control of the 2D color transfer function
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/2DColorFunction1.png)
