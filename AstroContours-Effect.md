@@ -24,5 +24,7 @@ If the Histogram is active in the plot view and a selection is made, by typing t
 <br>
 The contours in SlicerAstro are a full 3D segmentation. Therefore it can be computationally heavy to segment 
 (marching cubes algorithm) and visualize around the noise range [-2, 2] RMS for large datacubes.
+For the same reason contours bigger than 10^7 voxels will be displayed as binary label and not as a smoothed line. The settings can be changed (after creating the contours) in the segmentations module by choosing closed surface as representations in the 2DViews:
+https://www.slicer.org/wiki/Documentation/Nightly/Modules/Segmentations
 <br>
 <br>
