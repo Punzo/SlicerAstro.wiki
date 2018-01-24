@@ -57,7 +57,7 @@
 * [ ] skill to overlay observations at different wavelength (i.e. different WCS and gridding);
 * [ ] skill to load HI catalogs and overlay fiducials over optical images;
 * [ ] implementing SAMP protocol in SlicerAstro;
-* [ ] skill to add datacubes (e.g., add a galaxy from a simulation datacube).
+* [ ] skill to add datacubes (e.g., add a galaxy from a simulation datacube over a noise datacube).
 
 ### Additional TO DO:
 * [ ] Add Developer documentation;
