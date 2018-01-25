@@ -35,7 +35,7 @@
 * [x] P-V diagrams;
 * [x] linking P-V diagrams with projected rotation curves from models;
 * [ ] tools to interactively create position-velocity diagrams;
-* [ ] statistics in a ROI/segmentation;
+* [x] statistics in a ROI/segmentation;
 * [ ] module for cropping/masking volumes with ROI/segmentations (taking care of WCS).
 
 #### Progress (3):
