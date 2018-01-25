@@ -7,6 +7,7 @@ available at the [**AstroSampleData**](https://github.com/Punzo/SlicerAstro/wiki
 We currently provide additional modules with their own interface widgets for user interaction,
 which are mainly aimed for the analysis of HI data-cubes: 
 
+* [**AstroStatistics**](https://github.com/Punzo/SlicerAstro/wiki/AstroStatistics-Module)
 * [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module)
 * [**AstroProfiles**](https://github.com/Punzo/SlicerAstro/wiki/AstroProfiles-Module)
 * [**AstroMomentMaps**](https://github.com/Punzo/SlicerAstro/wiki/AstroMomentMaps-Module)
@@ -16,7 +17,6 @@ Finally SlicerAstro provides additional [segmentation editor effects](http://sli
 
 * [**AstroCloudLasso**](https://github.com/Punzo/SlicerAstro/wiki/AstroCloudLasso-Effect)
 * [**AstroContours**](https://github.com/Punzo/SlicerAstro/wiki/AstroContours-Effect)
-
 
 
 **NOTE:** SlicerAstro can potentially enhance also the inspection of other datasets such as mm/submm molecular line data and optical integral field spectroscopic data. The user is welcome to share any idea and feedback in the [issue tracker](https://github.com/Punzo/SlicerAstro/issues).
