@@ -17,8 +17,8 @@
     * [AstroProfiles Module](https://github.com/Punzo/SlicerAstro/wiki/AstroProfiles-Module)
     * [AstroMomentMaps Module](https://github.com/Punzo/SlicerAstro/wiki/AstroMomentMaps-Module)
     * [AstroModeling Module](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module)
-    * [AstroCloudLasso](https://github.com/Punzo/SlicerAstro/wiki/AstroCloudLasso-Effect)
-    * [AstroContours](https://github.com/Punzo/SlicerAstro/wiki/AstroContours-Effect)
+    * [AstroCloudLasso Editor](https://github.com/Punzo/SlicerAstro/wiki/AstroCloudLasso-Effect)
+    * [AstroContours Editor](https://github.com/Punzo/SlicerAstro/wiki/AstroContours-Effect)
 * [Tutorial](https://github.com/Punzo/SlicerAstro/wiki/Tutorial)
 
 ### Utility
