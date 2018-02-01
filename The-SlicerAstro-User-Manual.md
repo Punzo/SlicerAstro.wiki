@@ -8,6 +8,7 @@ We currently provide additional modules with their own interface widgets for use
 which are mainly aimed for the analysis of HI data-cubes: 
 
 * [**AstroStatistics**](https://github.com/Punzo/SlicerAstro/wiki/AstroStatistics-Module)
+* [**AstroMasking**](https://github.com/Punzo/SlicerAstro/wiki/AstroMasking-Module)
 * [**AstroSmoothing**](https://github.com/Punzo/SlicerAstro/wiki/AstroSmoothing-Module)
 * [**AstroProfiles**](https://github.com/Punzo/SlicerAstro/wiki/AstroProfiles-Module)
 * [**AstroMomentMaps**](https://github.com/Punzo/SlicerAstro/wiki/AstroMomentMaps-Module)
