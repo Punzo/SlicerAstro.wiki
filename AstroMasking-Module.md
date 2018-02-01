@@ -8,3 +8,5 @@ Two masking operations are available:
 * **Crop**:
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroCroppingROI1.png)
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroCroppingROI2.png)
+
+In the case of cropping with a segmentation, it will be perfomed a blanking with NaN outside the selection as well.
