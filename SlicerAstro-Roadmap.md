@@ -28,15 +28,17 @@
   * [x] in 2D views;
   * [x] report beam values for the gaussian filter in the smoothing module;
   * [x] recovery from HISTORY fits keywords;
-* [x] Histogram (like kvis);
-* [x] global flux density profiles;
+* [x] Histogram;
 * [x] easy creation of contour plots;
+* [x] global flux density profiles;
 * [x] moment maps;
-* [x] P-V diagrams;
-* [x] linking P-V diagrams with projected rotation curves from models;
-* [ ] tools to interactively create position-velocity diagrams;
 * [x] statistics in a ROI/segmentation;
-* [x] module for cropping/masking volumes with ROI/segmentations.
+* [x] module for cropping/masking volumes with ROI/segmentations;
+* [x] PV diagrams;
+* [x] linking PV diagrams with projected rotation curves from models;
+* [ ] tools to interactively create:
+  * [ ] "2-points linear" PV diagrams;
+  * [ ] "multiple points curved" PV diagrams.
 
 #### Progress (3):
 
