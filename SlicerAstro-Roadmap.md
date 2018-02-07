@@ -66,7 +66,7 @@
 * [ ] Improve SlicerAstro modules automated tests;
 * [ ] Add 3D View linking (similar to the 2D) in the Slicer infrastructure;
 
-### TO DO from feedback SlicerAstro kapteyn tutorial (08/12/2017)
+### Additional TO DO from feedback SlicerAstro kapteyn tutorial (08/12/2017)
 * [x] Add yt-3d color function preset;
 * [x] Simple interface for contouring in AstroVolume widget.
 * [x] Add Ronekers, Heat, Velocity field 2D color functions;
