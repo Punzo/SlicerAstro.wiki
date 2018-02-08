@@ -37,7 +37,6 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
     <br />
 
 ## Contributors 
-Contributors: 
 * **Davide Punzo** (Kapteyn Astronomical Institute, University of Groningen) 
 * **Thijs van der Hulst** (Kapteyn Astronomical Institute, University of Groningen) 
 * **Jos Roerdink** (Johann Bernoulli Institute for Mathematics and Computer Science, University of Groningen)
