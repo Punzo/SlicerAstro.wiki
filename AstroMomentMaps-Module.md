@@ -1,5 +1,4 @@
-AstroPVSlice module visualize Position Velocity (PV) Slices by providing customized controls over the GUI. This module provides fast inspection of the data with a PVSlice linked both with 2D and 3D views.
-For creating PV Diagram (e.g., creating a curvilinear PV and save it as fits file), please use the AstroPVDiagram module.
+Create 0th, 1st and 2nd moment maps given a segmentation.
 
 ### Panels and their use 
-![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroPVSlice.png)
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/MomentMaps.png)
