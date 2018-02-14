@@ -13,6 +13,7 @@ which are mainly aimed for the analysis of HI data-cubes:
 * [**AstroProfiles**](https://github.com/Punzo/SlicerAstro/wiki/AstroProfiles-Module)
 * [**AstroMomentMaps**](https://github.com/Punzo/SlicerAstro/wiki/AstroMomentMaps-Module)
 * [**AstroPVSlice**](https://github.com/Punzo/SlicerAstro/wiki/AstroPVSlice-Module)
+* [**AstroPVDiagram**](https://github.com/Punzo/SlicerAstro/wiki/AstroPVDiagram-Module)
 * [**AstroModeling**](https://github.com/Punzo/SlicerAstro/wiki/AstroModeling-Module)
 
 Finally SlicerAstro provides additional [segmentation editor effects](http://slicer.readthedocs.io/en/latest/user_guide/module_segmenteditor.html):
