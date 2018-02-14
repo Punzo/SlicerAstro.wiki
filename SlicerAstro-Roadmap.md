@@ -36,9 +36,9 @@
 * [x] module for cropping/masking volumes with ROI/segmentations;
 * [x] PV diagrams;
 * [x] linking PV diagrams with projected rotation curves from models;
-* [ ] tools to interactively create:
-  * [ ] "2-points linear" PV diagrams;
-  * [ ] "multiple points curved" PV diagrams.
+* [x] tool to interactively visualize a PVSlice (linear selection with two points);
+* [ ] tool to interactively create a PVDiagram (data saved in a fits file, multiple points, Slice from curvilinear selection).
+
 
 #### Progress (3):
 
