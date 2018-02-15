@@ -34,7 +34,7 @@
 * [x] moment maps;
 * [x] statistics in a ROI/segmentation;
 * [x] module for cropping/masking volumes with ROI/segmentations;
-* [x] PVSlice orientation preset and 2D WCS axis;
+* [x] PVSlice orientation preset and 2D PV WCS axis;
 * [x] linking PVSlices with projected rotation curves from models;
 * [x] tool to interactively visualize a PVSlice (linear selection with two points);
 * [ ] tool to interactively create a PVDiagram (data saved in a fits file, multiple points, Slice from curvilinear selection).
