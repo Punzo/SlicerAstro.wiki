@@ -76,5 +76,5 @@
 
 * Datacubes with NAXIS>3 are not supported (in case of NAXIS=4 and NAXIS4=1 are converted to NAXIS=3).
 * SlicerAstro is not aware of the CELLSCAL keyword.
-* In Slicer is possible to overlay two datacubes in the 2D Views, or a segmentation of a datacube over another datacube (both in 2D and 3D). However, at the moment, SlicerAstro does not 
+* In Slicer, it is possible to overlay two datacubes in the 2D views, or a segmentation of a datacube over another datacube (both in 2D and 3D views). However, at the moment, SlicerAstro does not 
 perform any regridding and/or reprojection operations. This means that, at the moment, the user should take care to load datacubes with same gridding and same WCS if she/he desires to overlay them. This issue will be addressed in the implementation of point (5).
