@@ -74,9 +74,7 @@
 
 ### General NOTE
 
-* At the moment datacubes with NAXIS>3 are not supported (in case of NAXIS=4 and NAXIS4=1 are converted to NAXIS=3).
-* In Slicer is possible to overley two datacube in the 2D Views or segmentation of a datacube over another one. However, at the moment, SlicerAstro does not 
-perform any regridding and/or reprojection operations. This means that, at the moment, the user should take care to load datacubes with same gridding and same WCS if she/he desires to overlay them.
-* At the moment the SlicerAstro is not aware of the CELLSCAL keyword.
-* 3DSlicer, at the moment, uses Qt4.8.7. For example, using last versions of Ubuntu, it may happen to spot odd behaviour for the popup menus. This will be solved by the upgrade of [3DSlicer to Qt5](https://www.slicer.org/slicerWiki/index.php/Documentation/Labs/Qt5).
-* OpenGL filters in the current binaries are disabled. They require Slicer_VTK_RENDERING_BACKEND set to OpenGL2 [(current 3DSlicer binaries use OpenGL)](https://www.slicer.org/wiki/Documentation/Labs/VTK7). If such features is required the user may try to [compile](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions) 3DSlicer and setting in cmake Slicer_VTK_RENDERING_BACKEND=OpenGL2.
+* Datacubes with NAXIS>3 are not supported (in case of NAXIS=4 and NAXIS4=1 are converted to NAXIS=3).
+* SlicerAstro is not aware of the CELLSCAL keyword.
+* In Slicer is possible to overlay two datacubes in the 2D Views, or a segmentation of a datacube over another datacube (both in 2D and 3D). However, at the moment, SlicerAstro does not 
+perform any regridding and/or reprojection operations. This means that, at the moment, the user should take care to load datacubes with same gridding and same WCS if she/he desires to overlay them. This issue will be addressed in the implementation of point (5).
