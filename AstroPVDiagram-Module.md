@@ -1,4 +1,4 @@
 The AstroPVDiagram module generates a Position Velocity (PV) diagram. The user can manually place fiducials in the 3D view or on a moment map in the red 2D view. Such fiducials will be connected and a PV Diagram from this selection will be generated.
 
 ### Panels and their use 
-![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroPVDiagram.png) 
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroPVDiagram1.png) 
