@@ -1,7 +1,7 @@
 #### Objective: general description
 
 * [x] Proper visualization of astronomical data cubes: using data astronomical data formats, such as FITS, and astronomical world coordinates system (WCS);
-* [ ] Quantification: visualization of the beam, generation of Histogram, flux density profiles, moment maps and position-velocity diagrams, statistics linked with the 3D view, masking volumes with segmentations;
+* [x] Quantification: visualization of the beam, generation of Histogram, flux density profiles, moment maps and position-velocity diagrams, statistics linked with the 3D view, masking volumes with segmentations;
 * [x] Enabling interactive smoothing in all three dimensions;
 * [x] Interactive HI data modeling coupled to visualization;
 * [ ] Introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
@@ -37,7 +37,7 @@
 * [x] PVSlice orientation preset and 2D PV WCS axis;
 * [x] linking PVSlices with projected rotation curves from models;
 * [x] tool to interactively visualize a PVSlice (linear selection with two points);
-* [ ] tool to interactively create a PVDiagram (data saved in a fits file, multiple points, Slice from curvilinear selection).
+* [x] tool to interactively create a PVDiagram (data saved in a fits file, multiple points, Slice from curvilinear selection).
 
 
 #### Progress (3):
