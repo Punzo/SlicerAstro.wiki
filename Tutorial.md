@@ -35,7 +35,7 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask4.png)
 
 1. Navigate back to the **AstroVolume** and convert the modified Segmentation back to a labelMap Volume. Finally, save it as a FITS file (ctrl+S; ⌘ S).
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask6.png)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask7.png)
 
 1. Navigate to the **AstroSmoothing** Module 
    and smooth the **WEIN069** cube with the Intensity-Driven Gradient and default parameters.
