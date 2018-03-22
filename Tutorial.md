@@ -26,7 +26,6 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Rendering.png)
 
 1. Download the **WEIN069 mask** using the **Astro Sample Data** module.
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask.png)
 
 1. Convert **WEIN069 mask** to segmentation objects in the **AstroVolume** module.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Mask2.png)
