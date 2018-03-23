@@ -4,8 +4,8 @@
 * [x] Quantification: visualization of the beam, generation of Histogram, flux density profiles, moment maps and position-velocity diagrams, statistics linked with the 3D view, masking volumes with segmentations;
 * [x] Enabling interactive smoothing in all three dimensions;
 * [x] Interactive HI data modeling coupled to visualization;
-* [ ] Skill to overlay observations at different wavelength and to plot catalogs info on data.
-* [ ] Interoperability with Topcat, and other VO tools and catalogs.
+* [ ] Skill to overlay observations at different wavelength and to plot catalogs info on data;
+* [ ] Interoperability with Topcat, and other virtual observatory (VO) tools and catalogs.
 </div>
 
 **SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/) any bug and error that you may encounter.**
