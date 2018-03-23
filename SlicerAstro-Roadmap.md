@@ -4,7 +4,8 @@
 * [x] Quantification: visualization of the beam, generation of Histogram, flux density profiles, moment maps and position-velocity diagrams, statistics linked with the 3D view, masking volumes with segmentations;
 * [x] Enabling interactive smoothing in all three dimensions;
 * [x] Interactive HI data modeling coupled to visualization;
-* [ ] Introduction of the SAMP protocol to enable interoperability with Topcat, and other VO tools and catalogs.
+* [ ] Skill to overlay observations at different wavelength and to plot catalogs info on data.
+* [ ] Interoperability with Topcat, and other VO tools and catalogs.
 </div>
 
 **SlicerAstro is a work in progress project. Below you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/) any bug and error that you may encounter.**
@@ -13,10 +14,10 @@
 
 * [x] FITS reader and AstroVolume done;
 * [x] WCS included in AstroVolume;
-* [x] Added AstroLabelMapVolume (WCS compatible);
+* [x] Added AstroLabelMapVolume (WCS compatible) for reading Masks;
 * [x] Generalization of qSlicerUnits;
-* [x] Slicer dataProbe moduile overrided with AstroDataProbe one;
-* [x] First desing of the AstroVolume interface done;
+* [x] Slicer dataProbe module overridden with the AstroDataProbe one;
+* [x] First design of the AstroVolume interface done;
 * [x] Added WCS axis in the 2D views;
 * [x] Customization of 2D and 3D Views;
 * [x] Welcoming to SlicerAstro and AstroSampleData modules implemented;
@@ -25,11 +26,11 @@
 #### Progress (2):
 
 * [x] Beam information:
-  * [x] in 2D views;
+  * [x] visualization in 2D views (XY);
   * [x] report beam values for the gaussian filter in the smoothing module;
   * [x] recovery from HISTORY fits keywords;
-* [x] Histogram;
-* [x] easy creation of contour plots;
+* [x] Interactive Histogram;
+* [x] easy creation of contours over 2D and 3D Views;
 * [x] global flux density profiles;
 * [x] moment maps;
 * [x] statistics in a ROI/segmentation;
@@ -38,7 +39,7 @@
 * [x] linking PVSlices with projected rotation curves from models;
 * [x] tool to interactively visualize a PVSlice (linear selection with two points);
 * [x] tool to interactively create a PVDiagram (data saved in a fits file, multiple points, Slice from curvilinear selection).
-
+* [x] Done!
 
 #### Progress (3):
 
@@ -57,9 +58,10 @@
 
 #### Progress (5):
 * [ ] skill to overlay observations at different wavelength (i.e. different WCS and gridding);
-* [ ] skill to load HI catalogs and overlay fiducials over optical images;
+* [ ] skill to load catalogs (e.g., HI sources info) and overlay markups fiducials over data (e.g., optical images).
+
+#### Progress (6):
 * [ ] implementing SAMP protocol in SlicerAstro;
-* [ ] skill to add datacubes (e.g., add a galaxy from a simulation datacube over a noise datacube).
 
 ### Additional TO DO:
 * [ ] Add Developer documentation;
