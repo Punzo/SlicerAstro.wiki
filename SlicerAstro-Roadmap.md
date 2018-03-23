@@ -1,7 +1,7 @@
 #### Objective: general description
 
 * [x] 1) Proper visualization of astronomical data cubes: using data astronomical data formats, such as FITS, and astronomical world coordinates system (WCS);
-* [x] 2) Quantification: visualization of the beam, interactive histograms, statistics linked with the 2d/3D views, masking volumes with segmentations, flux density profiles, moment maps and position-velocity diagrams;
+* [x] 2) Quantification: visualization of the beam, interactive histograms, contours, statistics linked with the 2d/3D views, masking volumes with segmentations, flux density profiles, moment maps and position-velocity diagrams;
 * [x] 3) Enabling interactive smoothing in all three dimensions;
 * [x] 4) Interactive HI data modeling coupled to visualization;
 * [ ] 5) Skill to overlay observations at different wavelength and to plot catalogs info on data;
@@ -29,16 +29,16 @@
   * [x] visualization in 2D views (XY);
   * [x] report beam values for the gaussian filter in the smoothing module;
   * [x] recovery from HISTORY fits keywords;
-* [x] Interactive Histogram;
-* [x] easy creation of contours over 2D and 3D Views;
-* [x] global flux density profiles;
-* [x] moment maps;
-* [x] statistics in a ROI/segmentation;
-* [x] module for cropping/masking volumes with ROI/segmentations;
+* [x] Interactive histogram;
+* [x] Contours over 2D and 3D Views;
+* [x] Statistics in a ROI/segmentation;
+* [x] Cropping/masking datacubes with ROI/segmentations;
+* [x] Global flux density profiles;
+* [x] Moment maps;
 * [x] PVSlice orientation preset and 2D PV WCS axis;
-* [x] linking PVSlices with projected rotation curves from models;
-* [x] tool to interactively visualize a PVSlice (linear selection with two points);
-* [x] tool to interactively create a PVDiagram (data saved in a fits file, multiple points, Slice from curvilinear selection).
+* [x] Linking PVSlices with projected rotation curves from models;
+* [x] Tool to interactively visualize a PVSlice (linear selection with two points);
+* [x] Tool to interactively create a PVDiagram (data saved in a fits file, multiple points, Slice from curvilinear selection).
 * [x] Done!
 
 #### Progress (3):
