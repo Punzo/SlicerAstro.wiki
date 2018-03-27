@@ -11,12 +11,11 @@ See also:
 * http://www.slicer.org/slicerWiki/images/d/d7/Slicer4_ProgrammingTutorial_SPujol-SPieper_slicer4.4.pdf
 
 ## Install Additional Python packages
-3DSlicer and SlicerAstro binaries deliver its own Python environment. The Python version is 2.7 and it incorporates the additional package **numpy**. It is possible to install additional _'pure'_  python packages 
-from the Python interactor as follow:
+3DSlicer and SlicerAstro binaries deliver its own Python environment. The Python version is 2.7 and it incorporates the additional packages **numpy**, **astropy**, **scipy**. It is possible to install additional _'pure'_  python packages from the Python interactor as follow:
 
 ```python
 import pip 
-pip.main(['install', 'astropy'])
+pip.main(['install', 'package_name'])
 ```
 
 ## 3DSlicer Python scripts repository
