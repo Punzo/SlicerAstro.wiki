@@ -70,7 +70,7 @@
 
 ### Additional TO DO from feedback SlicerAstro kapteyn tutorial (08/12/2017)
 * [x] Add yt-3d color function preset;
-* [x] Simple interface for contouring in AstroVolume widget.
+* [x] Simple interface for contouring in AstroVolume widget;
 * [x] Add Ronekers, Heat, Velocity field 2D color functions;
 * [x] Add custom non-linear (log), inverted and reverse 2D color functions.
 
