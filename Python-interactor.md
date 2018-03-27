@@ -153,19 +153,29 @@ pip.main(['install', 'package_name'])
 * **AccessDataAsNumpy.py**:
 
     ```
-    def array(pattern = "", index = 0):
-      """Return the array you are "most likely to want" from the indexth
-      MRML node that matches the pattern.  Meant to be used in the python
-      console for quick debugging/testing.
+    def astroArrayFromVolume(volumeNode):
+      """Return voxel array from volume node as numpy array.
+      Voxels values are not copied. Voxel values in the volume node can be modified
+      by changing values in the numpy array.
+      After all modifications has been completed, call volumeNode.Modified().
+
+      .. warning:: Memory area of the returned array is managed by VTK, therefore
+      values in the array may be changed, but the array must not be reallocated
+      (change array size, shallow-copy content from other array most likely causes
+      application crash). To allow arbitrary numpy operations on a volume array:
+
+      1. Make a deep-copy of the returned VTK-managed array using :func:`numpy.copy`.
+      2. Perform any computations using the copied array.
+      3. Write results back to the image data using :py:meth:`updateVolumeFromArray`.
       """
 
-      import vtk.util.numpy_support
-      n = getNode(pattern=pattern, index=index)
-      i = n.GetImageData()
-      shape = list(n.GetImageData().GetDimensions())
-      shape.reverse()
-      a = vtk.util.numpy_support.vtk_to_numpy(i.GetPointData().GetScalars()).reshape(shape)
-      return a
+      scalarTypes = ['vtkMRMLAstroVolumeNode', 'vtkMRMLAstroLabelMapVolumeNode']
+      vimage = volumeNode.GetImageData()
+      nshape = tuple(reversed(volumeNode.GetImageData().GetDimensions()))
+      narray = None
+      if volumeNode.GetClassName() in scalarTypes:
+        narray = vtk.util.numpy_support.vtk_to_numpy(vimage.GetPointData().GetScalars()).reshape(nshape)
+      return narray
 
     ```
 
