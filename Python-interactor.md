@@ -151,33 +151,79 @@ pip.main(['install', 'package_name'])
     ```
 
 * **AccessDataAsNumpy.py**:
+ ```
+def astroArrayFromVolume(volumeNode):
+  """Return voxel array from volume node as numpy array.
+  Voxels values are not copied. Voxel values in the volume node can be modified
+  by changing values in the numpy array.
+  After all modifications has been completed, call volumeNode.Modified().
 
-    ```
-    def astroArrayFromVolume(volumeNode):
-      """Return voxel array from volume node as numpy array.
-      Voxels values are not copied. Voxel values in the volume node can be modified
-      by changing values in the numpy array.
-      After all modifications has been completed, call volumeNode.Modified().
-
-      .. warning:: Memory area of the returned array is managed by VTK, therefore
-      values in the array may be changed, but the array must not be reallocated
-      (change array size, shallow-copy content from other array most likely causes
-      application crash). To allow arbitrary numpy operations on a volume array:
+  .. warning:: Memory area of the returned array is managed by VTK, therefore
+    values in the array may be changed, but the array must not be reallocated
+    (change array size, shallow-copy content from other array most likely causes
+    application crash). To allow arbitrary numpy operations on a volume array:
 
       1. Make a deep-copy of the returned VTK-managed array using :func:`numpy.copy`.
       2. Perform any computations using the copied array.
       3. Write results back to the image data using :py:meth:`updateVolumeFromArray`.
-      """
+  """
+  scalarTypes = ['vtkMRMLAstroVolumeNode', 'vtkMRMLAstroLabelMapVolumeNode']
+  vimage = volumeNode.GetImageData()
+  nshape = tuple(reversed(volumeNode.GetImageData().GetDimensions()))
+  narray = None
+  if volumeNode.GetClassName() in scalarTypes:
+    narray = vtk.util.numpy_support.vtk_to_numpy(vimage.GetPointData().GetScalars()).reshape(nshape)
+  return narray
 
-      scalarTypes = ['vtkMRMLAstroVolumeNode', 'vtkMRMLAstroLabelMapVolumeNode']
-      vimage = volumeNode.GetImageData()
-      nshape = tuple(reversed(volumeNode.GetImageData().GetDimensions()))
-      narray = None
-      if volumeNode.GetClassName() in scalarTypes:
-        narray = vtk.util.numpy_support.vtk_to_numpy(vimage.GetPointData().GetScalars()).reshape(nshape)
-      return narray
+ ```
+ ```
+def astroUpdateVolumeFromArray(volumeNode, narray):
+  """Sets voxels of a volume node from a numpy array.
+  Voxels values are deep-copied, therefore if the numpy array
+  is modified after calling this method, voxel values in the volume node will not change.
+  Dimensions and data size of the source numpy array does not have to match the current
+  content of the volume node.
+  """
 
-    ```
+  vshape = tuple(reversed(narray.shape))
+  if len(vshape) == 1:
+    narray = numpy.expand_dims(narray, axis=0)
+    narray = numpy.expand_dims(narray, axis=0)
+    vshape = tuple(reversed(narray.shape))
+    vcomponents = 1
+  elif len(vshape) == 2:
+    narray = numpy.expand_dims(narray, axis=0)
+    vshape = tuple(reversed(narray.shape))
+    vcomponents = 1
+  elif len(vshape) == 3:
+    vcomponents = 1
+  else:
+    raise RuntimeError("Unsupported numpy array shape: "+str(narray.shape))
+
+  vimage = volumeNode.GetImageData()
+  if vimage is None:
+    vimage = vtk.vtkImageData()
+    volumeNode.SetAndObserveImageData(vimage)
+
+  vtype = vtk.util.numpy_support.get_vtk_array_type(narray.dtype)
+  vimage.SetDimensions(vshape)
+  vimage.AllocateScalars(vtype, vcomponents)
+
+  narrayTarget = astroArrayFromVolume(volumeNode)
+  narrayTarget[:] = narray
+
+  # Notify the application that image data is changed
+  # (same notifications as in vtkMRMLVolumeNode.SetImageDataConnection)
+  imageData = volumeNode.GetImageData()
+  pointData = imageData.GetPointData() if imageData else None
+  if pointData is not None:
+    if pointData.GetScalars() is not None:
+      pointData.GetScalars().Modified()
+
+  volumeNode.StorableModified()
+  volumeNode.Modified()
+  volumeNode.InvokeEvent(slicer.vtkMRMLVolumeNode.ImageDataModifiedEvent, volumeNode)
+ ```
 
 * **maskVolumeWithLabelVolume.py**:
 
