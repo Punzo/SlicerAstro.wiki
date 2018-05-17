@@ -6,3 +6,4 @@ and that the two datasets ahve the same celestial system of reference (e.g., J20
 
 ### Panels and their use 
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroReproject.png)
+![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroReprojectContours.png)
