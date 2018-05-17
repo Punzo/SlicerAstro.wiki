@@ -57,7 +57,7 @@
 * [x] Done!
 
 #### Progress (5):
-* [ ] skill to overlay observations at different wavelength (i.e. different WCS and gridding);
+* [x] skill to overlay observations at different wavelength (i.e. different WCS and gridding);
 * [ ] skill to load catalogs (e.g., HI sources info) and overlay markups fiducials over data (e.g., optical images).
 
 #### Progress (6):
