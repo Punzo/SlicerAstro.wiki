@@ -6,4 +6,7 @@ and that the two datasets ahve the same celestial system of reference (e.g., J20
 
 ### Panels and their use 
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroReproject.png)
+
+Additionally, the reprojection module is used in the AstroVolume GUI to create contours of datasets reprojected over another dataset.
+
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroReprojectContours.png)
