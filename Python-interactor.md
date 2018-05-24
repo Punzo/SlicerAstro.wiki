@@ -256,4 +256,46 @@ def astroUpdateVolumeFromArray(volumeNode, narray):
 
     ```
 
+* **loadAndVisualizeSofiaCatalog.py**:
+
+    ```
+    import numpy as np
+
+    # load the data
+    slicer.util.loadVolume("/home/davide/Slicer/Data/Sofia/sofiatestcube.fits",{"center":True})
+    volumeNode = getNode("sofiatestcube")
+    volumeDisplayNode = volumeNode.GetDisplayNode()
+    IJKToRASMatrix = vtk.vtkMatrix4x4()
+    volumeNode.GetIJKToRASMatrix(IJKToRASMatrix)
+
+    # load the Sofia catalog
+    table = np.genfromtxt("/home/davide/Slicer/Data/Sofia/test4slicerastro_cat.ascii", dtype='str')
+    shape = table.shape
+
+    # create markups node
+    markupsNode = slicer.mrmlScene.AddNewNodeByClass("vtkMRMLMarkupsFiducialNode")
+    markupsNode.CreateDefaultDisplayNodes()
+    markupsDisplayNode = markupsNode.GetDisplayNode()
+    markupsDisplayNode.SetGlyphScale(3)
+    markupsDisplayNode.SetTextScale(3)
+    markupsDisplayNode.SliceProjectionOn()
+    markupsDisplayNode.SliceProjectionUseFiducialColorOff()
+    markupsDisplayNode.SetColor(0.4, 1., 1.)
+    markupsDisplayNode.SetSelectedColor(0.4, 1., 1.)
+    markupsDisplayNode.SetSliceProjectionColor(1., 0.733, 0.078)
+
+    # Sofia version 1.2 the colomun indexes for ra, dec and vopt are respectively: 33, 34, 35
+    for ii in range(shape[0]):
+       world = [(float)(table[ii][32]), (float) (table[ii][33]), (float) (table[ii][34])]
+       ijk = [0., 0., 0.]
+       volumeDisplayNode.GetIJKSpace(world, ijk)
+       position_Ijk = [ijk[0], ijk[1], ijk[2], 1]
+       ras = IJKToRASMatrix.MultiplyPoint(position_Ijk)
+       markupsNode.AddFiducial(ras[0], ras[1], ras[2])
+       markupsNode.SetNthFiducialLabel(ii, table[ii][36])
+       markupsNode.SetNthMarkupLocked(ii, 1)
+
+
+    ```
+
 * **more to come...**
