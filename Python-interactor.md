@@ -262,15 +262,11 @@ def astroUpdateVolumeFromArray(volumeNode, narray):
     import numpy as np
 
     # load the data
-    slicer.util.loadVolume("/home/davide/Slicer/Data/Sofia/sofiatestcube.fits",{"center":True})
+    slicer.util.loadVolume("fullpath/sofiatestcube.fits",{"center":True})
     volumeNode = getNode("sofiatestcube")
     volumeDisplayNode = volumeNode.GetDisplayNode()
     IJKToRASMatrix = vtk.vtkMatrix4x4()
     volumeNode.GetIJKToRASMatrix(IJKToRASMatrix)
-
-    # load the Sofia catalog
-    table = np.genfromtxt("/home/davide/Slicer/Data/Sofia/test4slicerastro_cat.ascii", dtype='str')
-    shape = table.shape
 
     # create markups node
     markupsNode = slicer.mrmlScene.AddNewNodeByClass("vtkMRMLMarkupsFiducialNode")
@@ -284,6 +280,10 @@ def astroUpdateVolumeFromArray(volumeNode, narray):
     markupsDisplayNode.SetSelectedColor(0.4, 1., 1.)
     markupsDisplayNode.SetSliceProjectionColor(1., 0.733, 0.078)
 
+    # load the Sofia catalog
+    table = np.genfromtxt("fullpath/test4slicerastro_cat.ascii", dtype='str')
+    shape = table.shape
+    
     # Sofia version 1.2 the column indexes for ra, dec and vopt are respectively: 33, 34, 35
     # It is assumed that the epoch of the catalog is the same as the epoch of the data 
     # on which the catalog is over-plotted (volumeNode)    
