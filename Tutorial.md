@@ -24,6 +24,7 @@ For the various control key shortcuts see the pull down menus, e.g. ctrl+w for c
 
 1. Change the 3D color transfer function in the widget **3D Display** and navigate the 3D View.
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Rendering.png)
+   Here is a link to a video showing how to use multi-volume rendering: https://www.youtube.com/watch?v=gKok44BqC44
 
 1. Download the **WEIN069 mask** using the **Astro Sample Data** module.
 
