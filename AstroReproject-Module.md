@@ -2,7 +2,7 @@ The AstroReproject module implements image reprojection (resampling) methods for
 However, overlaying two 3D astronomical datasets requires also to resample the velocity axes, which is not implemented in this module. 
 
 The AstroReproject module requires that the WCS information contained in the fits header are correct
-and that the two datasets ahve the same celestial system of reference (e.g., J2000/FK5).
+and that the two datasets have the same celestial system of reference (e.g., J2000/FK5).
 
 ### Panels and their use 
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroReproject.png)
