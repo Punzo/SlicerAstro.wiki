@@ -66,7 +66,7 @@
 ### Additional TO DO:
 * [ ] Add Developer documentation;
 * [x] Improve SlicerAstro modules automated tests;
-* [ ] Add 3D View linking (similar to the 2D) in the Slicer infrastructure;
+* [ ] Add 3D View linking (similar to the 2D) in the Slicer infrastructure (https://na-mic.github.io/ProjectWeek/PW28_2018_GranCanaria/);
 
 ### Additional TO DO from feedback SlicerAstro kapteyn tutorial (08/12/2017)
 * [x] Add yt-3d color function preset;
