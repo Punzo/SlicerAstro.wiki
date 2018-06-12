@@ -40,8 +40,21 @@ Before starting developing for SlicerAstro and 3DSlicer, it is advisable to navi
 1. Start 3DSlicer and add SlicerAstro modules in the 3DSlicer Settings (modules)
 1. Restart 3DSlicer with the option: ```--launcher-additional-settings /path/SlicerAstro-SuperBuild-Debug/inner-build/AdditionalLauncherSettings.ini```
 
+### Testing
+It is possible to lunch automated tests by typing the following command in the inner-builds (Slicer-SuperBuild-Debug/Slicer-build and SlicerAstro-SuperBuild-Debug/inner-build):
+
+```
+ctest -j8
+``` 
+
 ### Packing
 For generating binaries:
+
 ```
 cpack -j8
-``` 
+```
+
+### Continuous Integration
+3DSlicer and SlicerAstro builds and tests are available every day at the following links:
+1. 3DSlicer download [page](https://download.slicer.org/) and check [Get-SlicerAstro link](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro);
+1. 3DSlicer [CDash](http://slicer.cdash.org/index.php?project=SlicerPreview).
