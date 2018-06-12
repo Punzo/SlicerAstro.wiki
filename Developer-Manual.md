@@ -10,7 +10,7 @@ Before starting developing for SlicerAstro and 3DSlicer, it is advisable to navi
 
 ## Build 3DSlicer and SlicerAstro
 
-### Prerequisites
+### Common Prerequisites
 ### Ubuntu 18.04
 1. sudo apt-get install subversion git-core git-svn 
 1. sudo apt-get install make gcc g++ cmake cmake-curses-gui clibx11-dev libxt-dev libgl1-mesa-dev libglu1-mesa-dev libfontconfig-dev libxrender-dev libncurses5-dev install libosmesa6-dev
