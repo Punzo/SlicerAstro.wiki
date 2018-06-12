@@ -13,9 +13,9 @@ Before starting developing for SlicerAstro and 3DSlicer, it is advisable to navi
 ### Common Prerequisites
 ### Ubuntu 18.04
 1. ```sudo apt-get install subversion git-core git-svn```
-1. sudo apt-get install make gcc g++ cmake cmake-curses-gui clibx11-dev libxt-dev libgl1-mesa-dev libglu1-mesa-dev libfontconfig-dev libxrender-dev libncurses5-dev install libosmesa6-dev
-1. sudo apt-get install bison build-essential flex gperf ibgstreamer-plugins-base1.0-dev libasound2-dev libatkmm-1.6-dev libbz2-dev libcap-dev libcups2-dev libdrm-dev libegl1-mesa-dev libfontconfig1-dev libfreetype6-dev libgcrypt11-dev libglu1-mesa-dev libgstreamer1.0-dev libicu-dev libnss3-dev libpci-dev libpulse-dev libssl-dev libudev-dev libx11-dev libx11-xcb-dev libxcb-composite0 libxcb-composite0-dev libxcb-cursor-dev libxcb-cursor0 libxcb-damage0 libxcb-damage0-dev libxcb-dpms0 libxcb-dpms0-dev libxcb-dri2-0 libxcb-dri2-0-dev libxcb-dri3-0 libxcb-dri3-dev libxcb-ewmh-dev libxcb-ewmh2 libxcb-glx0 libxcb-glx0-dev libxcb-icccm4 libxcb-icccm4-dev libxcb-image0 libxcb-image0-dev libxcb-keysyms1 libxcb-keysyms1-dev libxcb-present-dev libxcb-present0 libxcb-randr0 libxcb-randr0-dev libxcb-record0 libxcb-record0-dev libxcb-render-util0 libxcb-render-util0-dev libxcb-render0 libxcb-render0-dev libxcb-res0 libxcb-res0-dev libxcb-screensaver0 libxcb-screensaver0-dev libxcb-shape0 libxcb-shape0-dev libxcb-shm0 libxcb-shm0-dev libxcb-sync-dev libxcb-sync-dev libxcb-sync1 libxcb-util-dev libxcb-util0-dev libxcb-util1 libxcb-xf86dri0 libxcb-xf86dri0-dev libxcb-xfixes0 libxcb-xfixes0-dev libxcb-xinerama0 libxcb-xinerama0-dev libxcb-xkb-dev libxcb-xkb1 libxcb-xtest0 libxcb-xtest0-dev libxcb-xv0 libxcb-xv0-dev libxcb-xvmc0 libxcb-xvmc0-dev libxcb1 libxcb1-dev libxcomposite-dev libxcursor-dev libxdamage-dev libxext-dev libxfixes-dev libxi-dev libxrandr-dev libxrender-dev libxslt1-dev libxss-dev libxtst-dev perl python ruby
-1. compile qt5.10 following this [link](https://github.com/jcfr/qt-easy-build/tree/5.10.0#readme)
+1. ```sudo apt-get install make gcc g++ cmake cmake-curses-gui clibx11-dev libxt-dev libgl1-mesa-dev libglu1-mesa-dev libfontconfig-dev libxrender-dev libncurses5-dev install libosmesa6-dev```
+1. ```sudo apt-get install bison build-essential flex gperf ibgstreamer-plugins-base1.0-dev libasound2-dev libatkmm-1.6-dev libbz2-dev libcap-dev libcups2-dev libdrm-dev libegl1-mesa-dev libfontconfig1-dev libfreetype6-dev libgcrypt11-dev libglu1-mesa-dev libgstreamer1.0-dev libicu-dev libnss3-dev libpci-dev libpulse-dev libssl-dev libudev-dev libx11-dev libx11-xcb-dev libxcb-composite0 libxcb-composite0-dev libxcb-cursor-dev libxcb-cursor0 libxcb-damage0 libxcb-damage0-dev libxcb-dpms0 libxcb-dpms0-dev libxcb-dri2-0 libxcb-dri2-0-dev libxcb-dri3-0 libxcb-dri3-dev libxcb-ewmh-dev libxcb-ewmh2 libxcb-glx0 libxcb-glx0-dev libxcb-icccm4 libxcb-icccm4-dev libxcb-image0 libxcb-image0-dev libxcb-keysyms1 libxcb-keysyms1-dev libxcb-present-dev libxcb-present0 libxcb-randr0 libxcb-randr0-dev libxcb-record0 libxcb-record0-dev libxcb-render-util0 libxcb-render-util0-dev libxcb-render0 libxcb-render0-dev libxcb-res0 libxcb-res0-dev libxcb-screensaver0 libxcb-screensaver0-dev libxcb-shape0 libxcb-shape0-dev libxcb-shm0 libxcb-shm0-dev libxcb-sync-dev libxcb-sync-dev libxcb-sync1 libxcb-util-dev libxcb-util0-dev libxcb-util1 libxcb-xf86dri0 libxcb-xf86dri0-dev libxcb-xfixes0 libxcb-xfixes0-dev libxcb-xinerama0 libxcb-xinerama0-dev libxcb-xkb-dev libxcb-xkb1 libxcb-xtest0 libxcb-xtest0-dev libxcb-xv0 libxcb-xv0-dev libxcb-xvmc0 libxcb-xvmc0-dev libxcb1 libxcb1-dev libxcomposite-dev libxcursor-dev libxdamage-dev libxext-dev libxfixes-dev libxi-dev libxrandr-dev libxrender-dev libxslt1-dev libxss-dev libxtst-dev perl python ruby
+1. compile qt5.10 following this [link](https://github.com/jcfr/qt-easy-build/tree/5.10.0#readme)```
 
 
 ### High sierra 10.13.4
@@ -26,18 +26,18 @@ Before starting developing for SlicerAstro and 3DSlicer, it is advisable to navi
 1. Install qt5.11 with brew (this can not be used for packing. For packing is needed to compile qt from source)
 
 ### CONFIGURE and generate Slicer solution files
-1. git clone https://github.com/Slicer/Slicer.git
-1. mkdir Slicer-SuperBuild-Debug
-1. cd Slicer-SuperBuild-Debug
-1. cmake -DCMAKE_BUILD_TYPE:STRING=Debug -DSlicer_VTK_VERSION_MAJOR=9 -DSlicer_VTK_SMP_IMPLEMENTATION=TBB -DSlicer_REQUIRED_QT_VERSION=5.10 -DQt5_DIR=path/qt/lib/cmake/Qt5 -DQT_QMAKE_EXECUTABLE=path/qt/bin/qmake ../Slicer
-1. for High Sierra add: -DSlicer_USE_PYTHONQT_WITH_TCL=OFF -DCMAKE_OSX_DEPLOYMENT_TARGET=10.13
-1. if Qt has not been built from source (e.g., in this case the high sierra one) add: -DSlicer_USE_SYSTEM_QT:BOOL=1
-1. make -j n (n is the number of cores, e.g. 8) 
-1. git clone https://github.com/Punzo/SlicerAstro.git
-1. mkdir SlicerAstro-Build-Debug
-1. cd  SlicerAstro-Build-Debug
-1. cmake -DSLicer_DIR=/path/Slicer-SuperBuild-Debug/Slicer-build -DCMAKE_BUILD_TYPE:STRING=Debug ../SlicerAstro
-1. for High Sierra add: -DCMAKE_OSX_DEPLOYMENT_TARGET=10.13
-1. Make -j 8
+1. ```git clone https://github.com/Slicer/Slicer.git```
+1. ```mkdir Slicer-SuperBuild-Debug```
+1. ```cd Slicer-SuperBuild-Debug```
+1. ```cmake -DCMAKE_BUILD_TYPE:STRING=Debug -DSlicer_VTK_VERSION_MAJOR=9 -DSlicer_VTK_SMP_IMPLEMENTATION=TBB -DSlicer_REQUIRED_QT_VERSION=5.10 -DQt5_DIR=path/qt/lib/cmake/Qt5 -DQT_QMAKE_EXECUTABLE=path/qt/bin/qmake ../Slicer```
+1. for High Sierra add: ```-DSlicer_USE_PYTHONQT_WITH_TCL=OFF -DCMAKE_OSX_DEPLOYMENT_TARGET=10.13```
+1. if Qt has not been built from source (e.g., in this case the high sierra one) add: ```-DSlicer_USE_SYSTEM_QT:BOOL=1```
+1. ```make -j 8``` (8 is the number of cores) 
+1. ```git clone https://github.com/Punzo/SlicerAstro.git```
+1. ```mkdir SlicerAstro-Build-Debug```
+1. ```cd  SlicerAstro-Build-Debug```
+1. ```cmake -DSLicer_DIR=/path/Slicer-SuperBuild-Debug/Slicer-build -DCMAKE_BUILD_TYPE:STRING=Debug ../SlicerAstro```
+1. for High Sierra add: ```-DCMAKE_OSX_DEPLOYMENT_TARGET=10.13```
+1. ```make -j 8```
 1. Start 3DSlicer and add SlicerAstro modules in the 3DSlicer Settings (modules)
-1. Restart 3DSlicer with the option: --launcher-additional-settings /path/SlicerAstro-SuperBuild-Debug/inner-build/AdditionalLauncherSettings.ini
+1. Restart 3DSlicer with the option: ```--launcher-additional-settings /path/SlicerAstro-SuperBuild-Debug/inner-build/AdditionalLauncherSettings.ini```
