@@ -23,7 +23,7 @@ Before starting developing for SlicerAstro and 3DSlicer, it is advisable to navi
 1. Xquartz (https://www.xquartz.org/ 2.7.11)
 1. Install qt5.11 with brew (this can not be used for packing. For packing is needed to compile qt from source)
 
-### CONFIGURE and generate Slicer solution files
+### Configure and generate Slicer solution files
 1. ```git clone https://github.com/Slicer/Slicer.git```
 1. ```mkdir Slicer-SuperBuild-Debug```
 1. ```cd Slicer-SuperBuild-Debug```
@@ -39,3 +39,9 @@ Before starting developing for SlicerAstro and 3DSlicer, it is advisable to navi
 1. ```make -j 8```
 1. Start 3DSlicer and add SlicerAstro modules in the 3DSlicer Settings (modules)
 1. Restart 3DSlicer with the option: ```--launcher-additional-settings /path/SlicerAstro-SuperBuild-Debug/inner-build/AdditionalLauncherSettings.ini```
+
+### Packing
+For generating binaries:
+```
+cpack -j8
+``` 
