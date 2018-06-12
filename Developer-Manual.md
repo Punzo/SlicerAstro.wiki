@@ -37,7 +37,7 @@ Before starting developing for SlicerAstro and 3DSlicer, it is advisable to navi
 1. ```cmake -DSLicer_DIR=/path/Slicer-SuperBuild-Debug/Slicer-build -DCMAKE_BUILD_TYPE:STRING=Debug ../SlicerAstro```
 1. for High Sierra add: ```-DCMAKE_OSX_DEPLOYMENT_TARGET=10.13```
 1. ```make -j 8```
-1. Start 3DSlicer and add SlicerAstro modules in the 3DSlicer Settings (modules)
+1. Start 3DSlicer and add SlicerAstro modules in the 3DSlicer Settings (modules):
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ModulesSettings.png)
 1. Restart 3DSlicer with the option: ```--launcher-additional-settings /path/SlicerAstro-SuperBuild-Debug/inner-build/AdditionalLauncherSettings.ini```
 
