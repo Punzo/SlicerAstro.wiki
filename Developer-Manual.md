@@ -2,4 +2,5 @@ The SlicerAstro functionality is implemented as multiple plug-in modules, bundle
 
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroDesign.PNG)
 
+## Doxygen
 Doxygen documentation is available at the following [link](https://codedocs.xyz/Punzo/SlicerAstro/index.html)
