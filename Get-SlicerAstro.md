@@ -20,7 +20,7 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
 setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM);
     * Modules: 
         * Toggle _Skip loading of any_ for the _command-line plugins_ :   <br />
-        ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png) <br />;
+        ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/wiki9.png) <br />
 
         * Restart;
  
