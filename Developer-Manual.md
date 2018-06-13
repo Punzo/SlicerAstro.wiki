@@ -60,5 +60,5 @@ cpack -j8
 1. 3DSlicer download [page](https://download.slicer.org/) and check [Get-SlicerAstro link](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro);
 1. 3DSlicer [CDash](http://slicer.cdash.org/index.php?project=SlicerPreview).
 
-### Additional information 
+### Additional build information 
 Additional 3DSlicer build instructions are available at the following [link](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions).
