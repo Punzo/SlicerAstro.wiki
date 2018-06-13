@@ -11,11 +11,13 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
 
 1. After the first installation, please configure the settings for the categories Volume Rendering and Modules  using the following instructions (open the setting interface by pressing ctrl+2 / Command ⌘ 2):
     * Volume Rendering: 
-        * choose VTK GPU Ray Casting;
+        * Choose VTK GPU Ray Casting;
         
-        * set the default quality according, interactive speed, surface smoothing according your GPU (e.g., NVIDIA GeForce GTX970: quality to maximum, speed to 8 fps, surface smoothing on);
+        * Set the default quality according, interactive speed, surface smoothing according your GPU (e.g., NVIDIA GeForce GTX970: quality to maximum, speed to 8 fps, surface smoothing on);
 
-        * set the amount of your DRAM (e.g., NVIDIA GeForce GTX970: 4 GB). The GPU memory is usually reported in the system info. For linux, lunch one of these commands in the terminal: ```nvidia-smi``` (only NVIDIA gpu) or ```glxinfo | grep "Total available memory"```. For mac, navigate to **System Information** window from **About This Mac**.
+        * Set the amount of your DRAM (e.g., NVIDIA GeForce GTX970: 4 GB). The GPU memory is usually reported in the system info. For linux, lunch one of these commands in the terminal: ```nvidia-smi``` (only NVIDIA gpu) or ```glxinfo | grep "Total available memory"```. For mac, navigate to **System Information** window from **About This Mac**.
+     
+        * Setting the volume rendering settings is **necessary**.
 
     * Modules: 
         * Toggle _Skip loading of any_ for the _command-line plugins_ :
@@ -30,11 +32,11 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
           Screen Capture, Segment Editor, Segmentations, SlicerAstro Data Probe, Subject Hierarchy, Tables, 
           Terminologies, Transforms, Units, View Controllers, Volume Rendering, Volumes, 
           Welcome to SlicerAstro**.
-    * Set the default startup module: [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module);
-    * Set as favourite modules the **Astro** modules;
-    * Restart;
-    * Changing the settings is not necessary, but strongly advised; settings are stored in a local file and 
-      remain active after subsequent installations. Therefore, you have to do this only once.
+        * Set the default startup module: [**AstroVolume**](https://github.com/Punzo/SlicerAstro/wiki/AstroVolume-Module);
+        * Set as favourite modules the **Astro** modules;
+        * Restart;
+        * Changing the module settings is not necessary, but strongly advised; settings are stored in a local 
+file and remain active after subsequent installations. Therefore, you have to do this only once.
 
 1. First-time users are advised to visit the module **Welcome to SlicerAstro** and the online [User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-SlicerAstro-User-Manual).
 
