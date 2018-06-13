@@ -15,7 +15,7 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
         
         * set the default quality according, interactive speed, surface smoothing according your GPU (e.g., NVIDIA GeForce GTX970: quality to maximum, speed to 8 fps, surface smoothing on);
 
-        * set the amount of your DRAM (e.g., NVIDIA GeForce GTX970: 4 GB). The GPU memory is usually reported in the system info. For linux, lunch one of these commands: ```nvidia-smi``` (only NVIDIA gpu) or ```glxinfo | grep "Total available memory"```. For mac nagivate to **System Information** window from **About This Mac**.
+        * set the amount of your DRAM (e.g., NVIDIA GeForce GTX970: 4 GB). The GPU memory is usually reported in the system info. For linux, lunch one of these commands in the terminal: ```nvidia-smi``` (only NVIDIA gpu) or ```glxinfo | grep "Total available memory"```. For mac, navigate to **System Information** window from **About This Mac**.
 
 setup if the default rendering pipeline runs on CPU or GPU (and the amount of your DRAM);
     * Modules: 
