@@ -61,4 +61,4 @@ cpack -j8
 1. 3DSlicer [CDash](http://slicer.cdash.org/index.php?project=SlicerPreview).
 
 ### Additional information 
-3DSlicer build instructions at the following [link] (https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions).
+3DSlicer build instructions at the following [link]https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions).
