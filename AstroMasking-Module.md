@@ -1,4 +1,4 @@
-Blank or Crop a datacube given either a segmentation or a region of interest.
+Blank or Crop a datacube given selection (ROI or segmentation).
 
 ### Panels and their use 
 Two masking operations are available:
