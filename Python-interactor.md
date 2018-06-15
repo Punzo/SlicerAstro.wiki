@@ -299,5 +299,3 @@ def astroUpdateVolumeFromArray(volumeNode, narray):
 
 
     ```
-
-* **more to come...**
