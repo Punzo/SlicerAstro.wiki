@@ -19,8 +19,7 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
 * [**SlicerAstro: Astronomy (HI) extension for 3D Slicer**](http://adsabs.harvard.edu/abs/2016ascl.soft11021P) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C.; Astrophysics Source Code Library, record ascl:1611.021, 2016.
 
-## SlicerAstro google [slides]
-(https://docs.google.com/presentation/d/1nfBQul_XENvYHQvPe2c_DCJmSOk13eX0GEoBoHz8MFU/edit?usp=sharing)
+## [SlicerAstro google slides](https://docs.google.com/presentation/d/1nfBQul_XENvYHQvPe2c_DCJmSOk13eX0GEoBoHz8MFU/edit?usp=sharing)
 
 ## Other publications
 * [**3D Visualization and Analysis of HI in and around galaxies**](http://www.rug.nl/research/portal/publications/3d-visualization-and-analysis-of-hi-in-and-around-galaxies(9a8a0ee9-5c0d-4554-ad56-98f371bf6ced).html) [(cover)](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Cover.PNG) <br />
