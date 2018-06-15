@@ -8,7 +8,8 @@
 
 Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automated processing using the full 3D information (two positional dimensions and one spectral dimension) to find and characterize HI objects is imperative. In this context, visualization is an essential tool for enabling qualitative and quantitative human control on an automated source finding and analysis pipeline. Visual Analytics, the combination of automated data processing and human reasoning, creativity and intuition, supported by interactive visualization, enables flexible and fast interaction with the 3D data, helping the astronomer to deal with the analysis of complex sources. 3D visualization, coupled to modeling, provides additional capabilities helping the discovery and analysis of subtle structures in the 3D domain.
 
-## [SlicerAstro youtube channel](https://www.youtube.com/channel/UCSXoLgworw3BNG6rQXAo4PA)
+## [SlicerAstro youtube channel](https://www.youtube.com/channel/UCSXoLgworw3BNG6rQXAo4PA) and [SlicerAstro google slides](https://docs.google.com/presentation/d/1nfBQul_XENvYHQvPe2c_DCJmSOk13eX0GEoBoHz8MFU/edit?usp=sharing)
+
 ![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/WEIN069.png)
 
 ## SlicerAstro publications
@@ -18,8 +19,6 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C.; Yu, L.; 2017, A&C, Volume 19, p. 45-59.
 * [**SlicerAstro: Astronomy (HI) extension for 3D Slicer**](http://adsabs.harvard.edu/abs/2016ascl.soft11021P) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C.; Astrophysics Source Code Library, record ascl:1611.021, 2016.
-
-## [SlicerAstro google slides](https://docs.google.com/presentation/d/1nfBQul_XENvYHQvPe2c_DCJmSOk13eX0GEoBoHz8MFU/edit?usp=sharing)
 
 ## Other publications
 * [**3D Visualization and Analysis of HI in and around galaxies**](http://www.rug.nl/research/portal/publications/3d-visualization-and-analysis-of-hi-in-and-around-galaxies(9a8a0ee9-5c0d-4554-ad56-98f371bf6ced).html) [(cover)](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/Cover.PNG) <br />
