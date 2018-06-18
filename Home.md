@@ -16,7 +16,7 @@ Upcoming HI (neutral Hydrogen) surveys will deliver large datasets, and automate
 ## SlicerAstro publications
 If you find SlicerAstro useful and intend to use it for your own research, we would appreciate a **reference** to the original SlicerAstro papers in any publication resulting from that work:
 
-* [**SlicerAstro: A 3-D interactive visual analytics tool for HI data**](https://doi.org/10.1016/j.ascom.2017.03.004) [(arXiv e-print)](https://arxiv.org/pdf/1703.06651.pdf) <br />
+* [**SlicerAstro: A 3D interactive visual analytics tool for HI data**](https://doi.org/10.1016/j.ascom.2017.03.004) [(arXiv e-print)](https://arxiv.org/pdf/1703.06651.pdf) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C.; Yu, L.; 2017, A&C, Volume 19, p. 45-59.
 * [**SlicerAstro: Astronomy (HI) extension for 3D Slicer**](http://adsabs.harvard.edu/abs/2016ascl.soft11021P) <br />
   Punzo, D.; van der Hulst, J. M.; Roerdink, J. B. T. M.; Fillion-Robin, J. C.; Astrophysics Source Code Library, record ascl:1611.021, 2016.
