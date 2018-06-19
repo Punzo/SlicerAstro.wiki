@@ -14,7 +14,7 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
     * Volume Rendering: 
         * Choose VTK GPU Ray Casting;
         
-        * Set the default quality according, interactive speed, surface smoothing according your GPU (e.g., NVIDIA GeForce GTX970: quality to maximum, speed to 8 fps, surface smoothing on);
+        * Set the default quality, interactive speed and surface smoothing settings according to your GPU specs (e.g., NVIDIA GeForce GTX970: quality to maximum, speed to 8 fps, surface smoothing on);
 
         * Set the amount of your DRAM (e.g., NVIDIA GeForce GTX970: 4 GB). The GPU memory is usually reported in the system info. For linux, lunch one of these commands in the terminal: ```nvidia-smi``` (only NVIDIA gpu) or ```glxinfo | grep "Total available memory"```. For mac, navigate to **System Information** window from **About This Mac**.
      
