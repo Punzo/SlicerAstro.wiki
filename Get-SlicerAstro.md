@@ -8,7 +8,7 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
     * Find the SlicerAstro logo under category Astronomy:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager2.png)
     * Click **INSTALL**
-    * If SlicerAstro is not showing up, it may be possible that the binaries are still not ready. The binaries are compiled every night/morning and their status can be checked (and downloaded) at the following [link](http://slicer.cdash.org/index.php?project=SlicerPreview). 
+    * If SlicerAstro is not showing up, it may be possible that the binaries are still not ready. The binaries are compiled every night/morning and their status can be checked at the following [link](http://slicer.cdash.org/index.php?project=SlicerPreview). 
 
 1. After the first installation, please configure the settings for the categories Volume Rendering and Modules  using the following instructions (open the setting interface by pressing ctrl+2 / Command ⌘ 2):
     * Volume Rendering: 
