@@ -2,11 +2,11 @@ The SlicerAstro functionality is implemented as multiple plug-in modules, bundle
 
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroDesign.PNG)
 
-## SlicerAstro Doxygen
-SlicerAstro Doxygen documentation is available at the following [link](https://codedocs.xyz/Punzo/SlicerAstro/index.html).
+## SlicerAstro [Doxygen](https://codedocs.xyz/Punzo/SlicerAstro/index.html)
+SlicerAstro Doxygen documentation.
 
-## 3DSlicer Doxygen
-3DSlicer Doxygen documentation is available at the following [link](http://apidocs.slicer.org/master/index.html).
+## 3DSlicer [Doxygen](http://apidocs.slicer.org/master/index.html)
+3DSlicer Doxygen documentation.
 
 ## 3DSlicer [developer manual](https://www.slicer.org/wiki/Documentation/Nightly/Developers) 
 Before starting developing for SlicerAstro and 3DSlicer, it is advisable to consult the developer manual. This provides many resources such as tutorial and instructions (e.g., how's to use QtCreator and QtDesigner with 3DSlicer).
