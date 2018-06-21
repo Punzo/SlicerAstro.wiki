@@ -8,6 +8,16 @@ Doxygen documentation is available at the following [link](https://codedocs.xyz/
 ## 3DSlicer developer manual 
 Before starting developing for SlicerAstro and 3DSlicer, it is advisable to navigate at the following [link](https://www.slicer.org/wiki/Documentation/Nightly/Developers), where it is possible to find many resources such as tutorial and instructions (e.g., how's to use QtCreator and QtDesigner with 3DSlicer).
 
+## 3DSlicer [Developer meetings](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Meetings)
+It is open to everyone, feel free to join.
+
+## 3DSlicer [Discussion Forum](https://discourse.slicer.org)
+The most effective way to get help from the community
+
+## 3DSlicer [FAQ](https://www.slicer.org/wiki/Documentation/Nightly/Developers/FAQ)
+Set of common development questions/answers
+
+
 ## Build 3DSlicer and SlicerAstro
 
 ### Common Prerequisites
