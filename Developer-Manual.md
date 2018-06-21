@@ -27,7 +27,7 @@ Before starting developing for SlicerAstro and 3DSlicer, it is advisable to navi
 1. ```git clone https://github.com/Slicer/Slicer.git```
 1. ```mkdir Slicer-SuperBuild-Debug```
 1. ```cd Slicer-SuperBuild-Debug```
-1. ```cmake -DCMAKE_BUILD_TYPE:STRING=Debug -DSlicer_VTK_VERSION_MAJOR=9 -DSlicer_VTK_SMP_IMPLEMENTATION=TBB -DSlicer_REQUIRED_QT_VERSION=5.10 -DQt5_DIR=path/qt/lib/cmake/Qt5 -DQT_QMAKE_EXECUTABLE=path/qt/bin/qmake ../Slicer```
+1. ```cmake -DCMAKE_BUILD_TYPE:STRING=Debug -DSlicer_VTK_VERSION_MAJOR=9 -DSlicer_REQUIRED_QT_VERSION=5.10 -DQt5_DIR=path/qt/lib/cmake/Qt5 ../Slicer```
 1. for High Sierra add: ```-DSlicer_USE_PYTHONQT_WITH_TCL=OFF -DCMAKE_OSX_DEPLOYMENT_TARGET=10.13```
 1. if Qt has not been built from source (e.g., in this case the high sierra one) add: ```-DSlicer_USE_SYSTEM_QT:BOOL=1```
 1. ```make -j 8``` (8 is the number of cores) 
