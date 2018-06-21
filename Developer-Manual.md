@@ -47,7 +47,7 @@ Set of common development questions/answers.
 1. ```git clone https://github.com/Punzo/SlicerAstro.git```
 1. ```mkdir SlicerAstro-Build-Debug```
 1. ```cd  SlicerAstro-Build-Debug```
-1. ```cmake -DSLicer_DIR=/path/Slicer-SuperBuild-Debug/Slicer-build -DCMAKE_BUILD_TYPE:STRING=Debug ../SlicerAstro```
+1. ```cmake -DSlicer_DIR=/path/Slicer-SuperBuild-Debug/Slicer-build -DCMAKE_BUILD_TYPE:STRING=Debug ../SlicerAstro```
 1. for High Sierra add: ```-DCMAKE_OSX_DEPLOYMENT_TARGET=10.13```
 1. ```make -j 8```
 1. Start 3DSlicer and add SlicerAstro modules in the 3DSlicer Settings (modules):
