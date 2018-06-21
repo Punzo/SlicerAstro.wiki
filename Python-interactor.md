@@ -68,6 +68,8 @@ pip.main(['install', 'package_name'])
     instance.videoLengthSliderWidget.setValue(6)
     instance.onCaptureButton()
     ```
+    This script require ffmpeg which for license issue can not be included in SlicerAstro binaries.
+    Therefore, it is necessary to install it manually if it is not preset on your system
 
 
 * **Create(alike)MomentMap.py**:
