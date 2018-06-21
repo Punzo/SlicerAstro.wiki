@@ -68,8 +68,10 @@ pip.main(['install', 'package_name'])
     instance.videoLengthSliderWidget.setValue(6)
     instance.onCaptureButton()
     ```
-    This script require ffmpeg which for license issue can not be included in SlicerAstro binaries.
-    Therefore, it is necessary to install it manually if it is not preset on your system
+    This script requires ffmpeg which for license incompatibility can not be included in 3DSlicer binaries.
+    Therefore, it is necessary to install the ffmpeg binary manually, in the case it is not preset 
+    in the system, and select it in the advanced widget of the screen capture (this last step is required 
+    to do only once).
 
 
 * **Create(alike)MomentMap.py**:
