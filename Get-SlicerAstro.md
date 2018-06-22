@@ -8,7 +8,8 @@ SlicerAstro is an official 3DSlicer extension. Please follow the instructions be
     * Find the SlicerAstro logo under category Astronomy:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager2.png)
     * Click **INSTALL**
-    * If SlicerAstro is not showing up, it may be possible that the binaries are still not ready. The binaries are compiled every night/morning and their status can be checked at the following [link](http://slicer.cdash.org/index.php?project=SlicerPreview). 
+    * If SlicerAstro is not showing up, it may be possible that the binaries are still not ready. The binaries are compiled every night/morning and their status can be checked at the following [link](http://slicer.cdash.org/index.php?project=SlicerPreview).
+    * The MacOS binaries are compiled with Xcode8 (Clang8.0.0) which does not offer OpenMP capabilities. Therefore, some modules such as the smoothing or the modeling may suffer a considerable loss in performance. If you desire OpenMP support, you may try to build 3DSlicer and SlicerAstro (instructions at the following [link](https://github.com/Punzo/SlicerAstro/wiki/Developer-Manual#build-3dslicer-and-slicerastro)) on your machine using a different compiler (llvm or gcc). 
 
 1. After the first installation, please configure the settings for the categories Volume Rendering and Modules  using the following instructions (open the setting interface by pressing ctrl+2 / Command ⌘ 2):
     * Volume Rendering: 
