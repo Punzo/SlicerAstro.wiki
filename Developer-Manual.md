@@ -81,7 +81,7 @@ Additional utilities at:
 
 ### Create Docker image with OpenGL
 This is very useful to run Slicer on a server (e.g., making videos of many sources). Slicer is an OpenGL application and normal ssh will not work to run scripts on the server.
-[Docker-OpenGL](https://github.com/thewtex/docker-opengl/)
+[Docker-OpenGL](https://github.com/thewtex/docker-opengl/).
 
 ### Additional build information 
 Additional 3DSlicer build instructions are available at the following [link](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions).
