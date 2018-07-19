@@ -21,7 +21,6 @@
 * [x] Added WCS axis in the 2D views;
 * [x] Customization of 2D and 3D Views;
 * [x] Welcoming to SlicerAstro and AstroSampleData modules implemented;
-* [x] Done!
 
 #### Progress (2):
 
@@ -39,7 +38,6 @@
 * [x] Linking PVSlices with projected rotation curves from models;
 * [x] Tool to interactively visualize a PVSlice (linear selection with two points);
 * [x] Tool to interactively create a PVDiagram (data saved in a fits file, multiple points, Slice from curvilinear selection).
-* [x] Done!
 
 #### Progress (3):
 
@@ -47,14 +45,12 @@
 * [x] interface designed;
 * [x] Logic methods implemented on CPU (OpenMP);
 * [x] Logic methods implemented on GPU (OpenGL);
-* [x] Done!
 
 ##### Progress (4):
 
 * [x] implementing CloudLasso (3D Lasso) effect in the segmentation editor;
 * [x] implementing interface for easy conversion of AstroLabelMapVolume to/from SegmentationNode;
 * [x] adding tilted-ring model routine [(**<sup>3D</sup>Barolo**)](http://editeodoro.github.io/Bbarolo);
-* [x] Done!
 
 #### Progress (5):
 * [x] skill to overlay observations at different wavelength (i.e. different WCS and gridding);
