@@ -22,6 +22,7 @@ Set of common development questions/answers.
 
 
 ## Build 3DSlicer and SlicerAstro
+3DSlicer and SlicerAstro are built everyday from Kitware on their factory machines (see [CDash](http://slicer.cdash.org/index.php?project=SlicerPreview). Here we give a guide (July 2018) how's to compile 3DSlicer and SlicerAstro for people interested in developing SlicerAstro. However for people interested only in using SlicerAstro, we do not advice to take the efforts to try to compile Slicer.  
 
 ### Common Prerequisites
 #### Ubuntu 18.04
@@ -78,6 +79,8 @@ Additional utilities at:
 3DSlicer and SlicerAstro builds and tests are available every day at the following links:
 1. 3DSlicer download [page](https://download.slicer.org/) and check [Get-SlicerAstro link](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro);
 1. 3DSlicer [CDash](http://slicer.cdash.org/index.php?project=SlicerPreview).
+
+[CustomSlicerGenerator](https://github.com/pieper/CustomSlicerGenerator) can be used to create custom binaries of SlicerAstro using the binaries compiled by the kitware factory machines avoiding the build process ([CDash](http://slicer.cdash.org/index.php?project=SlicerPreview)).
 
 ### Create Docker image with OpenGL
 This is very useful to run Slicer on a server (e.g., making videos of many sources). Slicer is an OpenGL application and normal ssh will not work to run scripts on the server.
