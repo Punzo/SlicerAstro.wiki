@@ -22,7 +22,7 @@ Set of common development questions/answers.
 
 
 ## Build 3DSlicer and SlicerAstro
-3DSlicer and SlicerAstro are built everyday from Kitware on their factory machines (see [CDash](http://slicer.cdash.org/index.php?project=SlicerPreview). Here we give a guide (July 2018) how's to compile 3DSlicer and SlicerAstro for people interested in developing SlicerAstro. However for people interested only in using SlicerAstro, we do not advice to take the efforts to try to compile Slicer.  
+3DSlicer and SlicerAstro are built everyday from Kitware on their factory machines (see [CDash](http://slicer.cdash.org/index.php?project=SlicerPreview)). Here we give a guide (updated up to July 2018) how's to compile 3DSlicer and SlicerAstro for people interested in developing SlicerAstro. However for people interested only in using SlicerAstro, we do not advice to take the efforts to try to compile Slicer.  
 
 ### Common Prerequisites
 #### Ubuntu 18.04
