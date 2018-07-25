@@ -83,10 +83,11 @@ Additional utilities at:
 [CustomSlicerGenerator](https://github.com/pieper/CustomSlicerGenerator) can be used to create custom binaries of SlicerAstro using the binaries compiled by the kitware factory machines avoiding the build process ([CDash](http://slicer.cdash.org/index.php?project=SlicerPreview)).
 
 ### Create Docker image with OpenGL
-This is very useful to run Slicer on a server (e.g., making videos of many sources). Slicer is an OpenGL application and normal ssh will not work to run scripts on the server.
-[Docker-OpenGL](https://github.com/thewtex/docker-opengl/).
+This is very useful to run Slicer on a server (e.g., making videos of many sources). Slicer is an OpenGL application and the ssh protocol is not enough to run scripts on the server.
 
-### 3DSlicer Docker [image](https://github.com/thewtex/SlicerDocker)
+How's to create an OpenGL docker image:
+1. [Docker-OpenGL](https://github.com/thewtex/docker-opengl/);
+1. [3DSlicer Docker image](https://github.com/thewtex/SlicerDocker).
 
 ### Additional build information 
 Additional 3DSlicer build instructions are available at the following [link](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions).
