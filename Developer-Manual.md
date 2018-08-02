@@ -72,7 +72,7 @@ SlicerAstro is an extension of 3DSlicer. Therefore to incorporate SlicerAstro bi
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager3.png)
 
 Additional utilities at:
-1. [CustomSlicerGenerator](https://github.com/pieper/CustomSlicerGenerator)
+1. [CustomSlicerGenerator](https://github.com/Punzo/CustomSlicerGenerator)
 1. [SlicerCustomAppTemplate by Kitware](https://github.com/KitwareMedical/SlicerCustomAppTemplate)
 
 ### Continuous Integration
@@ -80,7 +80,7 @@ Additional utilities at:
 1. 3DSlicer download [page](https://download.slicer.org/) and check [Get-SlicerAstro link](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro);
 1. 3DSlicer [CDash](http://slicer.cdash.org/index.php?project=SlicerPreview).
 
-[CustomSlicerGenerator](https://github.com/pieper/CustomSlicerGenerator) can be used to create custom binaries of SlicerAstro using the binaries compiled by the kitware factory machines avoiding the build process ([CDash](http://slicer.cdash.org/index.php?project=SlicerPreview)).
+[CustomSlicerGenerator](https://github.com/Punzo/CustomSlicerGenerator) can be used to create custom binaries of SlicerAstro using the binaries compiled by the kitware factory machines avoiding the build process ([CDash](http://slicer.cdash.org/index.php?project=SlicerPreview)).
 
 ### Create Docker image with OpenGL
 This is very useful to run Slicer on a server (e.g., making videos of many sources). Slicer is an OpenGL application and the ssh protocol is not enough to run scripts on the server.
