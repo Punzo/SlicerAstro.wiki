@@ -1,6 +1,7 @@
 SlicerAstro is an official 3DSlicer extension. SlicerAstro customized stable binaries are available at the following [link](https://github.com/Punzo/SlicerAstro/releases).
 
 For downloading the latest developments (currently even with the stable version), follow the instructions below:
+1. **NOTE**: In August/2018, SlicerAstro financial support has been ended (ERC Grant Agreement nr. 291-531). The software will be maintained, however further development is currently on hold. If you have any query, pull request and/or ideas you can still contact [us](https://github.com/Punzo/SlicerAstro/wiki#contacts) or submit a [ticket](https://github.com/Punzo/SlicerAstro/issues).
 
 1. Download 3DSlicer [**nightly build**](http://download.slicer.org/) binaries.
 
@@ -45,6 +46,3 @@ file and remain active after subsequent installations. Therefore, you have to do
 1. First-time users are advised to visit the module **Welcome to SlicerAstro** and the online [User Manual](https://github.com/Punzo/SlicerAstro/wiki/The-SlicerAstro-User-Manual).
 
 1. To install additional Python packages visit [Python interactor](https://github.com/Punzo/SlicerAstro/wiki/Python-interactor).
-
-## NOTE
-In August/2018, SlicerAstro financial support has been ended (ERC Grant Agreement nr. 291-531). The software will be maintained, however further development is momentarily on hold. If you have any query, pull request and/or ideas you can still contact [us](https://github.com/Punzo/SlicerAstro/wiki#contacts) or submit a [ticket](https://github.com/Punzo/SlicerAstro/issues).
