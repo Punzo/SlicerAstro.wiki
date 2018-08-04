@@ -47,4 +47,4 @@ file and remain active after subsequent installations. Therefore, you have to do
 1. To install additional Python packages visit [Python interactor](https://github.com/Punzo/SlicerAstro/wiki/Python-interactor).
 
 ## NOTE
-**SlicerAstro is a work in progress project. [**HERE**](https://github.com/Punzo/SlicerAstro/wiki/SlicerAstro-Roadmap) you can find a detailed list of the current status. Please, [report](https://github.com/Punzo/SlicerAstro/issues) any bug and error that you may encounter.**
+SlicerAstro financial support has been ended (ERC Grant Agreement nr. 291-531). The software will be maintained, however further development is momentarily on hold. If you have any query, pull request and/or ideas please contact [us](https://github.com/Punzo/SlicerAstro/wiki#contacts) or submit a [ticket](https://github.com/Punzo/SlicerAstro/issues).
