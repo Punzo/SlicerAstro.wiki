@@ -56,7 +56,7 @@ Set of common development questions/answers.
 1. Restart 3DSlicer with the option: ```--launcher-additional-settings /path/SlicerAstro-SuperBuild-Debug/inner-build/AdditionalLauncherSettings.ini```
 
 ### Testing
-It is possible to lunch automated tests by typing the following command in the inner-build folders (Slicer-SuperBuild-Debug/Slicer-build and SlicerAstro-SuperBuild-Debug/inner-build):
+It is possible to run automated tests by typing the following command in the inner-build folders (Slicer-SuperBuild-Debug/Slicer-build and SlicerAstro-SuperBuild-Debug/inner-build):
 
 ```
 ctest -j8
