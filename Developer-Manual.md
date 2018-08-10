@@ -35,7 +35,7 @@ Set of common development questions/answers.
 1. Install the following with brew: cmake (tested with 3.11.2), Git (2.17.0), Svn (1.10.0)
 1. Install Xcode (9.4)
 1. Xquartz (https://www.xquartz.org/ 2.7.11)
-1. Install qt5.11 with brew. This can not be used for packing. For packing is needed to compile qt from source (see [link](https://github.com/jcfr/qt-easy-build/tree/5.10.0#readme)), however, with this configuration, the compilation of Qt5.10 didn't work.
+1. Install qt5.11 with brew. This can not be used for packing binaries. For packing binaries one must compile qt from source (see [link](https://github.com/jcfr/qt-easy-build/tree/5.10.0#readme)), however, with this configuration, the compilation of Qt5.10 didn't work.
 
 ### Configure and generate Slicer solution files
 1. ```git clone https://github.com/Slicer/Slicer.git```
