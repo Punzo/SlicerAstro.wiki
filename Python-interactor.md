@@ -290,10 +290,10 @@ def astroUpdateVolumeFromArray(volumeNode, narray):
     table = np.genfromtxt("fullpath/test4slicerastro_cat.ascii", dtype='str')
     shape = table.shape
     
-    # In catalogue files produced by Sofia version 1.2 the column indexes for ra, dec and vopt 
-    # are respectively: 33, 34, 35.
-    # It is assumed that the epoch of the catalog is the same as the epoch of the data 
-    # on which the catalog is over-plotted (volumeNode)    
+    # In catalogue files produced by Sofia version 1.2 the column indexes for  
+    # ra, dec and vopt are respectively: 33, 34, 35.
+    # It is assumed that the epoch of the catalog is the same as the epoch of the  
+    # data on which the catalog is over-plotted (volumeNode)    
     for ii in range(shape[0]):
        world = [(float)(table[ii][32]), (float) (table[ii][33]), (float) (table[ii][34])]
        ijk = [0., 0., 0.]
