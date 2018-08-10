@@ -1,4 +1,4 @@
-The **AstroSmoothing** module contains a set of filters aimed to denoise astronomical (HI) dataset: 
+The **AstroSmoothing** module contains a set of filters aimed improving the signal to noise of an astronomical (HI) dataset: 
 
 * Anisotropic Box; 
 * Anisotropic Gaussian; 
