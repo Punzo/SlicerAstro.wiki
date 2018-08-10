@@ -1,10 +1,10 @@
-The **AstroModeling** module is a C++ SlicerAstro wrapping of [**<sup>3D</sup>BAROLO**](http://editeodoro.github.io/Bbarolo/), a 3D algorithm to derive rotation curves of galaxies, developed by [**Enrico di Teodoro**](https://github.com/editeodoro). In addition, SlicerAstro provides an easy and interactive interface for comparing the automated-generated models with the data. 
+The **AstroModeling** module is a C++ SlicerAstro wrapping of [**<sup>3D</sup>BAROLO**](http://editeodoro.github.io/Bbarolo/), a 3D algorithm to derive rotation curves of galaxies, developed by [**Enrico di Teodoro**](https://github.com/editeodoro). In addition, SlicerAstro provides an easy and interactive interface for comparing the models with the data. 
 
 
 
 
 
-It is also possible to edit the value of each parameter for each ring of the tilted-ring model for refining the analysis of the kinematics of the galaxy in study. 
+It is also possible to edit the value of each parameter for each ring of the tilted-ring model for refining the analysis of the kinematics of the object under study. 
 
 ### Panels and their use
 * Select the Inputs:
