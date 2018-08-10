@@ -1,4 +1,4 @@
-The SlicerAstro functionality is implemented as multiple plug-in modules, bundled as one downloadable extension as shown in figure:
+The SlicerAstro functionality is implemented as multiple plug-in modules, bundled as one downloadable extension as shown in the figure below:
 
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/SlicerAstroDesign.PNG)
 
