@@ -39,11 +39,11 @@ Set of common development questions/answers.
 
 ### Configure and generate Slicer solution files
 1. ```git clone https://github.com/Slicer/Slicer.git```
-1. ```mkdir Slicer-SuperBuild-Debug``` (be aware that for MacOS long building path can break the compiling, navigate to the following [link](https://discourse.slicer.org/t/macos-sierra-10-12-6-dynamic-linker-errors/2339) for further details)
+1. ```mkdir Slicer-SuperBuild-Debug``` (be aware that for MacOS the long building path can break the compilation; navigate to the following [link](https://discourse.slicer.org/t/macos-sierra-10-12-6-dynamic-linker-errors/2339) for further details)
 1. ```cd Slicer-SuperBuild-Debug```
 1. ```cmake -DCMAKE_BUILD_TYPE:STRING=Debug -DSlicer_VTK_VERSION_MAJOR=9 -DSlicer_REQUIRED_QT_VERSION=5.10 -DQt5_DIR=path/qt/lib/cmake/Qt5 ../Slicer```
 1. for High Sierra add: ```-DSlicer_USE_PYTHONQT_WITH_TCL=OFF -DCMAKE_OSX_DEPLOYMENT_TARGET=10.13```
-1. if Qt has not been built from source (e.g., in this case the high sierra one) add: ```-DSlicer_USE_SYSTEM_QT:BOOL=1```
+1. if Qt has not been built from source (e.g., in this case for High Sierra) add: ```-DSlicer_USE_SYSTEM_QT:BOOL=1```
 1. ```make -j 8``` (8 is the number of cores) 
 1. ```git clone https://github.com/Punzo/SlicerAstro.git```
 1. ```mkdir SlicerAstro-Build-Debug```
@@ -68,7 +68,7 @@ For generating binaries (again in the inner-build folders):
 ```
 cpack -j8
 ```
-SlicerAstro is an extension of 3DSlicer. Therefore to incorporate SlicerAstro binaries in 3DSlicer, the files has to be moved inside the 3DSlicer package. The SlicerAstro binaries can be included in the 3DSlicer package using the following feature in the extension manager:
+SlicerAstro is an extension of 3DSlicer. Therefore to incorporate SlicerAstro binaries in 3DSlicer, the files have to be moved inside the 3DSlicer package. The SlicerAstro binaries can be included in the 3DSlicer package using the following feature in the extension manager:
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager3.png)
 
 Additional utilities at:
@@ -83,7 +83,7 @@ Additional utilities at:
 [CustomSlicerGenerator](https://github.com/Punzo/CustomSlicerGenerator) can be used to create custom binaries of SlicerAstro using the binaries compiled by the kitware factory machines avoiding the build process ([CDash](http://slicer.cdash.org/index.php?project=SlicerPreview)).
 
 ### Create Docker image with OpenGL
-This is very useful to run Slicer on a server (e.g., making videos of many sources). Slicer is an OpenGL application and the ssh protocol is not enough to run scripts on the server.
+Slicer is an OpenGL application and the ssh protocol does not support running scripts on a server. To solve this problem one can run Slicer in a docker image on a server (e.g., for making videos of many sources).
 
 How's to create an OpenGL docker image:
 1. [SlicerAstro-Docker-OpenGL](https://github.com/Punzo/docker-opengl/blob/master/README.rst);
