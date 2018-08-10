@@ -1,4 +1,4 @@
-Blank or Crop a datacube given selection (ROI or segmentation).
+Blank or Crop a data cube within a given selection (ROI or segmentation).
 
 ### Panels and their use 
 Two masking operations are available:
@@ -9,4 +9,4 @@ Two masking operations are available:
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroCroppingROI1.png)
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroCroppingROI2.png)
 
-In the case of cropping with a segmentation, it will be performed a blanking with NaN outside the selection as well.
+In the case of cropping with a segmentation, all pixels outside the selection will be blanked with NaN as well.
