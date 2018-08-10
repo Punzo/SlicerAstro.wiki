@@ -178,7 +178,7 @@ def astroArrayFromVolume(volumeNode):
   nshape = tuple(reversed(volumeNode.GetImageData().GetDimensions()))
   narray = None
   if volumeNode.GetClassName() in scalarTypes:
-    narray = vtk.util.numpy_support.vtk_to_numpy(vimage.GetPointData().GetScalars()).reshape(nshape)
+    narray = vtk.util.numpy_support.vtk_to_numpy(vimage.GetPointData().GetScalars()).reshape(nshape)       
   return narray
 
  ```
