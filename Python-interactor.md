@@ -29,9 +29,8 @@ as an example a number of Python scripts are provided below for a variety of app
 
 *  **SmoothRenderSaveVideos.py**:
     This script requires ffmpeg which for license incompatibility can not be included in 3DSlicer binaries.
-    Therefore, it is necessary to install the ffmpeg binary manually, in the case it is not preset 
-    in the system, and select it in the advanced widget of the screen capture (this last step is required 
-    to do only once).
+    It is therefore necessary to install the ffmpeg binary manually when it is not present in the system, 
+    and select it in the advanced widget of the screen capture (this last step is required only once).
 
     ```python
     slicer.util.loadVolume("/full_path/galaxy.fits",{"center":True})
