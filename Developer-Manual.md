@@ -30,7 +30,7 @@ Set of common development questions/answers.
 1. compile qt5.10 following this [link](https://github.com/jcfr/qt-easy-build/tree/5.10.0#readme)
 
 
-#### High sierra 10.13.4
+#### High Sierra 10.13.4
 1. Install brew (tested with 1.6.6)
 1. Install the following with brew: cmake (tested with 3.11.2), Git (2.17.0), Svn (1.10.0)
 1. Install Xcode (9.4)
