@@ -25,6 +25,8 @@ pipmain(['install', 'package_name'])
 
 ## SlicerAstro Python scripts repository
 
+as an example a number of Python scripts are provided below for a variety of applications:
+
 *  **SmoothRenderSaveVideos.py**:
     This script requires ffmpeg which for license incompatibility can not be included in 3DSlicer binaries.
     Therefore, it is necessary to install the ffmpeg binary manually, in the case it is not preset 
