@@ -159,15 +159,15 @@ as an example a number of Python scripts are provided below for a variety of app
 * **AccessDataAsNumpy.py**:
  ```
 def astroArrayFromVolume(volumeNode):
-  """Return voxel array from volume node as numpy array.
-  Voxels values are not copied. Voxel values in the volume node can be modified
+  """Return a voxel array from the volume node as a numpy array.
+  Voxel values are not copied. Voxel values in the volume node can be modified
   by changing values in the numpy array.
-  After all modifications has been completed, call volumeNode.Modified().
+  After all modifications have been completed, call volumeNode.Modified().
 
-  .. warning:: Memory area of the returned array is managed by VTK, therefore
+  .. warning:: the memory area of the returned array is managed by VTK, therefore
     values in the array may be changed, but the array must not be reallocated
-    (change array size, shallow-copy content from other array most likely causes
-    application crash). To allow arbitrary numpy operations on a volume array:
+    (change of array size, shallow-copy content from other array most likely will cause
+    the application to crash). To allow arbitrary numpy operations on a volume array:
 
       1. Make a deep-copy of the returned VTK-managed array using :func:`numpy.copy`.
       2. Perform any computations using the copied array.
@@ -187,7 +187,7 @@ def astroUpdateVolumeFromArray(volumeNode, narray):
   """Sets voxels of a volume node from a numpy array.
   Voxels values are deep-copied, therefore if the numpy array
   is modified after calling this method, voxel values in the volume node will not change.
-  Dimensions and data size of the source numpy array does not have to match the current
+  Dimensions and data size of the source numpy array do not have to match the current
   content of the volume node.
   """
 
@@ -290,7 +290,8 @@ def astroUpdateVolumeFromArray(volumeNode, narray):
     table = np.genfromtxt("fullpath/test4slicerastro_cat.ascii", dtype='str')
     shape = table.shape
     
-    # Sofia version 1.2 the column indexes for ra, dec and vopt are respectively: 33, 34, 35
+    # In catalogue files produced by Sofia version 1.2 the column indexes for ra, dec and vopt 
+    # are respectively: 33, 34, 35.
     # It is assumed that the epoch of the catalog is the same as the epoch of the data 
     # on which the catalog is over-plotted (volumeNode)    
     for ii in range(shape[0]):
