@@ -86,7 +86,6 @@ Additional utilities at:
 Slicer is an OpenGL application and the ssh protocol does not support running scripts on a server. To solve this problem one can run Slicer in a docker image on a server (e.g., for making videos of many sources).
 
 How's to create an OpenGL docker image: 
-
 [SlicerAstro-Docker-OpenGL](https://github.com/Punzo/docker-opengl/blob/master/README.rst);
 
 ### Additional build information 
