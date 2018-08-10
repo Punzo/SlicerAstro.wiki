@@ -1,4 +1,4 @@
-The Python interactor is a very useful util to access run-time any 3DSlicer and SlicerAstro classes: MRML nodes, Widgets and Logics (e.g., the data of the fits file are stored in the MRML AstroVolume class). Python script can also be runned by typing on the terminal:
+The Python interactor is a very useful utility to access run-time any 3DSlicer and SlicerAstro class: MRML nodes, Widgets and Logics (N.B. the data of the fits file are stored in the MRML AstroVolume class). Python scripts can also be run by typing in a terminal window:
 ```
 Slicer --python-script example.py
 ```
@@ -11,7 +11,7 @@ See also:
 * http://www.slicer.org/slicerWiki/images/d/d7/Slicer4_ProgrammingTutorial_SPujol-SPieper_slicer4.4.pdf
 
 ## Install Additional Python packages
-3DSlicer and SlicerAstro binaries deliver its own Python environment. The Python version is 2.7.13 and it incorporates the additional packages **numpy**, **astropy**, **scipy**. It is possible to install additional _'pure'_  python packages from the Python interactor as follow:
+3DSlicer and SlicerAstro binaries deliver their own Python environment. The Python version is 2.7.13 and it incorporates the additional packages **numpy**, **astropy**, **scipy**. It is possible to install additional _'pure'_  python packages from the Python interactor as follow:
 
 ```python
 from pip._internal import main as pipmain
