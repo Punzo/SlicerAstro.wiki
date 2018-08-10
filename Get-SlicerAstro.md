@@ -1,7 +1,7 @@
-# Quick and easy install from github
+## Quick and easy install from github
 SlicerAstro is an official 3DSlicer extension. SlicerAstro stable binaries are available at the following [link](https://github.com/Punzo/SlicerAstro/releases). This version of 3DSlicer is already customized including the installation of SlicerAstro. 
 
-# Get SlicerAstro from 3DSlicer website
+## Get SlicerAstro from 3DSlicer website
 For downloading the latest developments of 3DSlicer follow the instructions below (**NOTE**: In August 2018 financial support (ERC Grant Agreement nr. 291-531) for SlicerAstro development has ended. The software will be maintained at the Kapteyn Astronomical Institute of the University of Groningen, but further development is currently on hold. If you have any query, pull request and/or ideas you can still contact [us](https://github.com/Punzo/SlicerAstro/wiki#contacts) or submit a [ticket](https://github.com/Punzo/SlicerAstro/issues)):
 
 1. Download 3DSlicer [**nightly build**](http://download.slicer.org/) binaries.
