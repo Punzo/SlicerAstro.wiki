@@ -12,15 +12,15 @@ For downloading the latest developments (currently even with the stable version)
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager2.png)
     * Click **INSTALL**
     * If SlicerAstro is not showing up, it may be possible that the binaries are still not ready. The binaries are compiled every night/morning and their status can be checked at the following [link](http://slicer.cdash.org/index.php?project=SlicerPreview).
-    * The MacOS libraries are based on Clang which does not offer OpenMP capabilities (i.e., OpenMP libraries are not available on a "clean" MacOS distribution) and from point of view of redistribution is not possible to ship software with OpenMP. Therefore, some modules such as the smoothing or the modeling may suffer a considerable loss in performance. If you desire OpenMP CPU acceleration, you may try to build 3DSlicer and SlicerAstro (instructions at the following [link](https://github.com/Punzo/SlicerAstro/wiki/Developer-Manual#build-3dslicer-and-slicerastro)) on your machine using a different compiler (llvm or gcc) respect to the one used to compile the current SlicerAstro binaries (Xcode8, Clang8.0.0) on the [Kitware factory machines](http://slicer.cdash.org/index.php?project=SlicerPreview). 
+    * The MacOS libraries are based on Clang which does not offer OpenMP capabilities (i.e., OpenMP libraries are not available on a "clean" MacOS distribution) and from point of view of redistribution is not possible to ship software with OpenMP. Therefore, some modules such as the smoothing or the modeling may suffer a considerable loss in performance. If you desire OpenMP CPU acceleration, you may try to build 3DSlicer and SlicerAstro (instructions at the following [link](https://github.com/Punzo/SlicerAstro/wiki/Developer-Manual#build-3dslicer-and-slicerastro)) on your machine using a different compiler (llvm or gcc) respect to the one used to compile the current SlicerAstro binaries (Xcode 8, Clang 8.0.0) on the [Kitware factory machines](http://slicer.cdash.org/index.php?project=SlicerPreview). 
 
-1. After the first installation, please configure the settings for the categories Volume Rendering and Modules  using the following instructions (open the setting interface by pressing ctrl+2 / Command ⌘ 2):
+1. After the first installation, please configure the settings for the categories Volume Rendering and Modules using the following instructions (open the setting interface by pressing ctrl+2 / Command ⌘ 2):
     * Volume Rendering: 
         * Choose VTK GPU Ray Casting;
         
         * Set the default quality, interactive speed and surface smoothing settings according to your GPU specs (e.g., NVIDIA GeForce GTX970: quality to maximum, speed to 8 fps, surface smoothing on);
 
-        * Set the amount of your DRAM (e.g., NVIDIA GeForce GTX970: 4 GB). The GPU memory is usually reported in the system info. For linux, lunch one of these commands in the terminal: ```nvidia-smi``` (only NVIDIA gpu) or ```glxinfo | grep "Total available memory"```. For mac, navigate to **System Information** window from **About This Mac**.
+        * Set the amount of your DRAM (e.g., NVIDIA GeForce GTX970: 4 GB). The GPU memory is usually reported in the system info. For linux, launch one of these commands in the terminal: ```nvidia-smi``` (only NVIDIA gpu) or ```glxinfo | grep "Total available memory"```. For MacOS, navigate to **System Information** window from **About This Mac**.
      
         * Setting the volume rendering settings is **necessary**.
 
