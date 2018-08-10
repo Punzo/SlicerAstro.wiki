@@ -7,7 +7,7 @@ For downloading the latest developments (currently even with the stable version)
 
 1. Donwload SlicerAstro (available for Linux and MAC) using the [**3DSlicer extension manager tool**](http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/SlicerApplication/ExtensionsManager).
     * Open the extension manager tool:
-    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager.jpg)
+    ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionsManager.jpg)
     * Find the SlicerAstro logo under category Astronomy:
     ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager2.png)
     * Click **INSTALL**
