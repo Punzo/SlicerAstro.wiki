@@ -3,7 +3,7 @@
 # Welcome to the SlicerAstro wiki 
 
 ***
-![](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/WEIN069.png)(http://www.youtube.com/watch?v=D-4G9lKVjaY "Wein069")
+![[](https://github.com/Punzo/SlicerAstroWikiImages/blob/master/WEIN069.png)](http://www.youtube.com/watch?v=D-4G9lKVjaY "Wein069")
 
 ## Intro: SlicerAstro, an Astronomy (HI) extension for [3DSlicer](https://www.slicer.org/)
 
