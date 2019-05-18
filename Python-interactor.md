@@ -81,78 +81,73 @@ as an example a number of Python scripts are provided below for a variety of app
 
     ```
     # Get the data-cube volume
-    volumeNode = getNode('name of the object')
-    datacube = volumeNode.GetImageData()
+   slicer.util.loadVolume("/full_path/galaxy.fits",{"center":True})
+   volumeNode = getNode('galaxy')
+   datacube = volumeNode.GetImageData()
 
-    # Get dimensions
-    N1 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS1"))
-    N2 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS2"))
-    RMS = float(volumeNode.GetAttribute("SlicerAstro.RMS"))
+  # Get dimensions
+  N1 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS1"))
+  N2 = int(volumeNode.GetAttribute("SlicerAstro.NAXIS2"))
+  RMS = float(volumeNode.GetAttribute("SlicerAstro.DisplayThreshold"))
 
-    # Create an empty 2-D image
-    imageSize = [N1, N2, 1]
-    imageSpacing = [1.0, 1.0, 1.0]
-    voxelType = vtk.VTK_FLOAT
-    imageDataTemp = vtk.vtkImageData()
-    imageDataTemp.SetDimensions(imageSize)
-    imageDataTemp.SetSpacing(imageSpacing)
-    imageDataTemp.AllocateScalars(voxelType, 1)
+  # Create an empty 2-D image
+  imageSize = [N1, N2, 1]
+  imageSpacing = [1.0, 1.0, 1.0]
+  voxelType = vtk.VTK_FLOAT
+  imageDataTemp = vtk.vtkImageData()
+  imageDataTemp.SetDimensions(imageSize)
+  imageDataTemp.SetSpacing(imageSpacing)
+  imageDataTemp.AllocateScalars(voxelType, 1)
 
-    extentTemp = imageDataTemp.GetExtent()
-    for i in xrange(extentTemp[0], extentTemp[1]+1):
-        for j in xrange(extentTemp[2], extentTemp[3]+1):
-           for k in xrange(extentTemp[4], extentTemp[5]+1):
-              imageDataTemp.SetScalarComponentFromFloat(i,j,k,0,0.)
+  extentTemp = imageDataTemp.GetExtent()
+  for i in range(extentTemp[0], extentTemp[1]+1):
+      for j in range(extentTemp[2], extentTemp[3]+1):
+         for k in range(extentTemp[4], extentTemp[5]+1):
+            imageDataTemp.SetScalarComponentFromFloat(i,j,k,0,0.)
 
-    # calculate moment map
-    imageData = volumeNode.GetImageData()
-    extent = imageData.GetExtent()
-    for i in xrange(extent[0], extent[1]+1):
-        for j in xrange(extent[2], extent[3]+1):
-           sum = 0.
-           for k in xrange(extent[4], extent[5]+1):
-              value = imageData.GetScalarComponentAsFloat(i,j,k,0)
-              if value > 3 * RMS:
-                 sum += value
-           imageDataTemp.SetScalarComponentFromFloat(i,j,0,0,sum)
+  # calculate moment map
+  imageData = volumeNode.GetImageData()
+  extent = imageData.GetExtent()
+  for i in range(extent[0], extent[1]+1):
+      for j in range(extent[2], extent[3]+1):
+         sum = 0.
+         for k in range(extent[4], extent[5]+1):
+            value = imageData.GetScalarComponentAsFloat(i,j,k,0)
+            if value > 3 * RMS:
+               sum += value
+         imageDataTemp.SetScalarComponentFromFloat(i,j,0,0,sum)
 
-    imageDataTemp.Modified()
-    point = imageDataTemp.GetPointData()
-    array = point.GetArray("ImageScalars")
-    point.Modified()
-    array.Modified()
-    array.GetValueRange()
-    
-    # create Astro Volume for the moment map
-    astroVolumeLogic = slicer.modules.astrovolume.logic()
-    volumeNodeMomentMap = astroVolumeLogic.CloneVolume(slicer.mrmlScene, volumeNode, 'MomentMap')
+  imageDataTemp.Modified()
+  point = imageDataTemp.GetPointData()
+  array = point.GetArray("ImageScalars")
+  point.Modified()
+  array.Modified()
+  array.GetValueRange()
 
-    # modify fits attributes
-    volumeNodeMomentMap.SetAttribute("SlicerAstro.NAXIS", "2")
-    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.NAXIS3")
-    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CROTA3")
-    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRPIX3")
-    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRVAL3")
-    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CTYPE3")
-    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CUNIT3")
-    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DTYPE3")
-    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DRVAL3")
-    volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DUNIT3")
+  # create Astro Volume for the moment map
+  astroVolumeLogic = slicer.modules.astrovolume.logic()
+  volumeNodeMomentMap = astroVolumeLogic.CloneVolume(slicer.mrmlScene, volumeNode, 'MomentMap')
 
-    # copy 2-D image into the Astro Volume object
-    volumeNodeMomentMap.SetAndObserveImageData(imageDataTemp)
-    volumeNodeMomentMap.UpdateNoiseAttributes()
-    volumeNodeMomentMap.UpdateRangeAttributes()
+  # modify fits attributes
+  volumeNodeMomentMap.SetAttribute("SlicerAstro.NAXIS", "2")
+  volumeNodeMomentMap.RemoveAttribute("SlicerAstro.NAXIS3")
+  volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CROTA3")
+  volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRPIX3")
+  volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CRVAL3")
+  volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CTYPE3")
+  volumeNodeMomentMap.RemoveAttribute("SlicerAstro.CUNIT3")
+  volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DTYPE3")
+  volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DRVAL3")
+  volumeNodeMomentMap.RemoveAttribute("SlicerAstro.DUNIT3")
 
-    # change colorMap of the 2-D image
-    displayNode = volumeNodeMomentMap.GetDisplayNode()
-    displayNode.SetAndObserveColorNodeID('vtkMRMLColorTableNodeRainbow')
+  # copy 2-D image into the Astro Volume object
+  volumeNodeMomentMap.SetAndObserveImageData(imageDataTemp)
+  volumeNodeMomentMap.UpdateDisplayThresholdAttributes()
+  volumeNodeMomentMap.UpdateRangeAttributes()
 
-    # changing the colorMap parameters
-    #displayNode.AutoWindowLevelOff()
-    #displayNode.SetWindow(??)
-    #displayNode.SetLevel(??)
-
+  # change colorMap of the 2-D image
+  displayNode = volumeNodeMomentMap.GetDisplayNode()
+  displayNode.SetAndObserveColorNodeID('vtkMRMLColorTableNodeRainbow')
 
     ```
 
@@ -242,14 +237,14 @@ def astroUpdateVolumeFromArray(volumeNode, narray):
     imageData = volumeNode.GetImageData()
     imageDataLabel = volumeLabelNode.GetImageData()
     extent = imageData.GetExtent()
-    for i in xrange(extent[0], extent[1]+1):
-       for j in xrange(extent[2], extent[3]+1):
-          for k in xrange(extent[4], extent[5]+1):
+    for i in range(extent[0], extent[1]+1):
+       for j in range(extent[2], extent[3]+1):
+          for k in range(extent[4], extent[5]+1):
              if imageDataLabel.GetScalarComponentAsFloat(i,j,k,0) < 1 :
                 imageData.SetScalarComponentFromFloat(i,j,k,0, 0.)
 
    # update volume keywords
-   volumeNode.UpdateNoiseAttributes()
+   volumeNode.UpdateDisplayThresholdAttributes()
    volumeNode.UpdateRangeAttributes()
 
     ```
