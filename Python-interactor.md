@@ -8,16 +8,9 @@ or by copying and pasting the code in the python console of 3DSlicer:
 
 See also:
 * https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Python_scripting
-* http://www.slicer.org/slicerWiki/images/d/d7/Slicer4_ProgrammingTutorial_SPujol-SPieper_slicer4.4.pdf
 
 ## Install Additional Python packages
-3DSlicer and SlicerAstro binaries deliver their own Python environment. The Python version is 2.7.13 and it incorporates the additional packages **numpy**, **astropy**, **scipy**. It is possible to install additional _'pure'_  python packages from the Python interactor as follow:
-
-```python
-from pip._internal import main as pipmain
-pipmain(['install', 'package_name'])
-
-```
+3DSlicer and SlicerAstro binaries deliver their own Python environment. The Python version is 3.6.7 and it incorporates the additional packages **numpy**, **astropy**, **scipy**. It is possible to install additional _'pure'_ python wheels. Instructions are at the following [link](https://www.slicer.org/wiki/Documentation/Labs/Pip#Using_Pip).
 
 ## 3DSlicer Python scripts repository
 
