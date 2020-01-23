@@ -3,8 +3,3 @@ For creating a PV Diagram (i.e., a (curvi-)linear PV and be able to save it as f
 
 ### Panels and their use 
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/AstroPVSlice.png)
-
-### Shortcuts
-These shortcuts are available in the 2D Red slice view:
-1. 'c': Activate/Deactivate the interaction "move ruler center"
-2. move the mouse: will after activating the "move ruler center" will update the position of the ruler in the 2D/3D views and in the GUI.
