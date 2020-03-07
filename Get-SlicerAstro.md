@@ -2,7 +2,7 @@
 SlicerAstro is an official 3DSlicer extension. SlicerAstro stable binaries are available at the following [link](https://github.com/Punzo/SlicerAstro/releases). This version of 3DSlicer is already customized including the installation of SlicerAstro. Please note that these binaries use an old version of 3DSlicer and Python (2.7). Newer versions of 3DSlicer use Python3 and provide many perfomances improvements. To use newer versions of 3DSlicer, please read the instructions in the next section. 
 
 ## Get SlicerAstro from the 3DSlicer website
-For downloading the latest developments of 3DSlicer (**NOTE**: latest tested version is  from 23/01/2020) follow the instructions below (**NOTE**: In August 2018 financial support (ERC Grant Agreement nr. 291-531) for SlicerAstro development has ended. The software will be maintained at the Kapteyn Astronomical Institute of the University of Groningen, but further development is currently on hold. If you have any query, pull request and/or ideas you can still contact [us](https://github.com/Punzo/SlicerAstro/wiki#contacts) or submit a [ticket](https://github.com/Punzo/SlicerAstro/issues)):
+For downloading the latest developments of 3DSlicer (**NOTE**: latest tested version is  from 23/01/2020) follow the instructions below. The software will be maintained at the Kapteyn Astronomical Institute of the University of Groningen, but further development is currently on hold. If you have any query, pull request and/or ideas you can still contact [us](https://github.com/Punzo/SlicerAstro/wiki#contacts) or submit a [ticket](https://github.com/Punzo/SlicerAstro/issues)):
 
 1. Download [3DSlicer](http://download.slicer.org/).
 
