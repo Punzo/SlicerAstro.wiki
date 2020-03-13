@@ -89,5 +89,7 @@ How's to create an OpenGL docker image:
 <br> 
 [SlicerAstro-Docker-OpenGL](https://github.com/Punzo/docker-opengl/blob/master/README.rst)
 
+TeamViewer can also be used to work remotely (the remote workstation still needs a connected graphical output, see [link](https://community.teamviewer.com/t5/General-Questions/Some-applications-does-not-show-content-white-window-Windows-10/td-p/10718) for more information). 
+
 ### Additional build information 
 Additional 3DSlicer build instructions are available at the following [link](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions).
