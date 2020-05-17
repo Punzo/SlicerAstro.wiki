@@ -91,8 +91,7 @@ How's to create an OpenGL docker image:
 
 TeamViewer can also be used to work remotely (the remote workstation still needs a connected graphical output, see [link](https://community.teamviewer.com/t5/General-Questions/Some-applications-does-not-show-content-white-window-Windows-10/td-p/10718) for more information). 
 
-Finally Slicer (and therefore also SlicerAstro) can be used as a fully interactive jupyter notebook, see:
-https://discourse.slicer.org/t/run-slicer-in-your-web-browser-as-a-jupyter-notebook-or-as-a-full-application/11569
+Finally Slicer (and therefore also SlicerAstro) can be used as a fully interactive jupyter notebook, see [link].(https://discourse.slicer.org/t/run-slicer-in-your-web-browser-as-a-jupyter-notebook-or-as-a-full-application/11569)
 
 ### Additional build information 
 Additional 3DSlicer build instructions are available at the following [link](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions).
