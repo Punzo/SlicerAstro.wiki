@@ -10,7 +10,7 @@ See also:
 * https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Python_scripting
 
 Note also:
-* Slicer (and therefore also SlicerAstro) can be used as a fully interactive jupyter notebook, see [link].(https://discourse.slicer.org/t/run-slicer-in-your-web-browser-as-a-jupyter-notebook-or-as-a-full-application/11569)
+* Slicer (and therefore also SlicerAstro) can be used as a fully interactive jupyter notebook, see [link](https://discourse.slicer.org/t/run-slicer-in-your-web-browser-as-a-jupyter-notebook-or-as-a-full-application/11569).
 
 ## Install Additional Python packages
 3DSlicer and SlicerAstro binaries deliver their own Python environment. The Python version is 3.6.7 and it incorporates the additional packages **numpy**, **astropy**, **scipy**. It is possible to install additional _'pure'_ python wheels. Instructions are at the following [link](https://www.slicer.org/wiki/Documentation/Labs/Pip#Using_Pip).
