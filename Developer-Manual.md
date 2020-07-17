@@ -32,7 +32,10 @@ Set of common development questions/answers.
 1. download the qt (version 5.15.0) online [installer](https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run) and install the following: Desktop gcc 64-bit, Sources, Qt Debug Information Files and Qt Creator (this last it is installed in default).
 
 #### MacOSX
-1. refer to [link](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions#MacOSX)
+1. Refer to [link](https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions#MacOSX).
+
+#### Windows
+1. Currently SlicerAstro does not compile/work under Windows (because of specific libraries deps, e.g. wcslib).
 
 ### Configure and generate Slicer solution files
 1. ```git clone https://github.com/Slicer/Slicer.git```
