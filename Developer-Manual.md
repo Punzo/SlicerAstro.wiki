@@ -65,6 +65,8 @@ For generating binaries (again in the inner-build folder):
 ```
 cpack -j8
 ```
+**NOTE:** Use -DCMAKE_BUILD_TYPE:STRING=Release in compilation if you would like to release the software.
+
 SlicerAstro is an extension of 3DSlicer. Therefore to incorporate SlicerAstro binaries in 3DSlicer, the files have to be moved inside the 3DSlicer package. The SlicerAstro binaries can be included in the 3DSlicer package using the following feature in the extension manager:
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager3.png)
 
