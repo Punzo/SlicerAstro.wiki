@@ -50,7 +50,7 @@ Set of common development questions/answers.
 1. ```cmake -DSlicer_DIR=/path/Slicer-SuperBuild-Debug/Slicer-build -DCMAKE_BUILD_TYPE:STRING=Debug ../SlicerAstro```
 1. for MacOSX add: ```-DCMAKE_OSX_DEPLOYMENT_TARGET=10.X where X is the OS version```
 1. ```make -j 8```
-1. Start SlicerAstro with the custom binaries in the inner-build folder.
+1. Start SlicerAstro with the custom binaries (**SlicerWithSlicerAstro**) in the inner-build folder.
 
 ### Testing
 It is possible to run automated tests by typing the following command in the inner-build folders (Slicer-SuperBuild-Debug/Slicer-build and SlicerAstro-SuperBuild-Debug/inner-build):
