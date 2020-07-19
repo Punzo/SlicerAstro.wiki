@@ -34,7 +34,7 @@ If you find SlicerAstro useful and intend to use it for your own research, we wo
 
 * **Thijs van der Hulst** (Kapteyn Astronomical Institute, University of Groningen) <br /> J.M.van.der.Hulst@astro.rug.nl 
 
-    ![](https://www.slicer.org/w/images/c/c0/Kapteyn_logo1.png)
+    ![](https://www.slicer.org/w/img_auth.php/c/c0/Kapteyn_logo1.png)
     <br />
 
 ## Contributors 
@@ -50,7 +50,7 @@ This work was supported by the European Research Council under the European Unio
 <br />
 <br />
 
-![](https://www.slicer.org/w/images/c/c5/ERCIcon.png)
+![](https://www.slicer.org/w/img_auth.php/c/c5/ERCIcon.png)
 
 ## NOTE
 In August 2018 financial support (ERC Grant Agreement nr. 291-531) for SlicerAstro development has ended. The software will be maintained at the Kapteyn Astronomical Institute of the University of Groningen, but further development is currently on hold. If you have any query, pull request and/or ideas you can still contact [us](https://github.com/Punzo/SlicerAstro/wiki#contacts) or submit a [ticket](https://github.com/Punzo/SlicerAstro/issues).
