@@ -70,6 +70,6 @@
 
 ### General NOTE
 
-* Datacubes with NAXIS>3 are not supported (in case of NAXIS=4 and NAXIS4=1 are converted to NAXIS=3).
+* Datacubes with NAXIS>3 are not supported (N.B. cases with NAXIS=4 and NAXIS4=1 are converted to NAXIS=3).
 * SlicerAstro is not aware of the CELLSCAL keyword.
 * In August 2018 financial support (ERC Grant Agreement nr. 291-531) for SlicerAstro development has ended. The software will be maintained at the Kapteyn Astronomical Institute of the University of Groningen, but further development is currently on hold. If you have any query, pull request and/or ideas you can still contact [us](https://github.com/Punzo/SlicerAstro/wiki#contacts) or submit a [ticket](https://github.com/Punzo/SlicerAstro/issues).
