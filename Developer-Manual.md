@@ -77,8 +77,6 @@ Full 3DSlicer customization is possible using the [SlicerAstroApp](https://githu
 1. 3DSlicer download [page](https://download.slicer.org/) and check [Get-SlicerAstro link](https://github.com/Punzo/SlicerAstro/wiki/Get-SlicerAstro);
 1. 3DSlicer [CDash](http://slicer.cdash.org/index.php?project=SlicerPreview).
 
-[CustomSlicerGenerator](https://github.com/Punzo/CustomSlicerGenerator) can be used to create custom binaries of SlicerAstro using the binaries compiled by the kitware factory machines avoiding the build process ([CDash](http://slicer.cdash.org/index.php?project=SlicerPreview)). **Currently not working, see [commit](https://github.com/pieper/CustomSlicerGenerator/commit/00c4ba491fdf9ff84763604683fdfa9e40e875b6)).**
-
 ### Create Docker image with OpenGL
 Slicer is an OpenGL application and the ssh protocol does not support running scripts on a server. To solve this problem one can run Slicer in a docker image on a server (e.g., for making videos of many sources).
 
