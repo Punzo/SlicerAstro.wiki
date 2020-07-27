@@ -70,9 +70,7 @@ cpack -j8
 SlicerAstro is an extension of 3DSlicer. Therefore to incorporate SlicerAstro binaries in 3DSlicer, the files have to be moved inside the 3DSlicer package. The SlicerAstro binaries can be included in the 3DSlicer package using the following feature in the extension manager:
 ![](https://raw.githubusercontent.com/Punzo/SlicerAstroWikiImages/master/ExtensionManager3.png)
 
-Additional utilities at:
-1. [CustomSlicerGenerator](https://github.com/Punzo/CustomSlicerGenerator)
-1. [SlicerCustomAppTemplate by Kitware](https://github.com/KitwareMedical/SlicerCustomAppTemplate)
+Full 3DSlicer customization is possible using the [SlicerAstroApp](https://github.com/Punzo/SlicerAstroApp).
 
 ### Continuous Integration
 3DSlicer and SlicerAstro builds and tests are available every day at the following links:
