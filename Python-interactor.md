@@ -9,7 +9,7 @@ or by copying and pasting the code in the python console of 3DSlicer:
 See also:
 * https://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Python_scripting
 
-Note also:
+Note:
 * **Slicer (and therefore also SlicerAstro) can be used as a fully interactive jupyter notebook, see [link](https://discourse.slicer.org/t/run-slicer-in-your-web-browser-as-a-jupyter-notebook-or-as-a-full-application/11569).**
 
 ## Install Additional Python packages
