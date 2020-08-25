@@ -22,8 +22,6 @@ For downloading the latest developments of 3DSlicer (**NOTE**: latest tested ver
         * Choose VTK GPU Ray Casting;
         
         * Set the default quality and interactive speed settings according to your GPU specs (e.g., NVIDIA GeForce GTX970: quality to maximum and speed to 8 fps);
-
-        * Set the amount of your DRAM (e.g., NVIDIA GeForce GTX970: 4 GB). The GPU memory is usually reported in the system info. For linux, launch one of these commands in the terminal: ```nvidia-smi``` (only NVIDIA gpu) or ```glxinfo | grep "Total available memory"```. For MacOS, navigate to **System Information** window from **About This Mac**.
      
         * Setting the volume rendering settings is **necessary**.
 
