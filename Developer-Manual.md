@@ -42,7 +42,8 @@ Currently SlicerAstro extension does not compile/work under Windows (because of 
 1. ```git clone https://github.com/Slicer/Slicer.git```
 1. ```mkdir Slicer-SuperBuild-Debug``` (be aware that for MacOS the long building path can break the compilation; navigate to the following [link](https://discourse.slicer.org/t/macos-sierra-10-12-6-dynamic-linker-errors/2339) for further details)
 1. ```cd Slicer-SuperBuild-Debug```
-1. ```cmake -DCMAKE_BUILD_TYPE:STRING=Debug -DQt5_DIR=path-to-Qt/lib/cmake/Qt5 -DSlicer_VTK_VERSION_MAJOR=9 ../Slicer```
+1. ```cmake -DCMAKE_BUILD_TYPE:STRING=Debug -DQt5_DIR=path-to-Qt/lib/cmake/Qt5 ../Slicer```
+1. for setting the VTK version add: ```-DSlicer_VTK_VERSION_MAJOR=9``` (Note: at the moment vtk9 is not officially supported by 3DSlicer yet)
 1. for MacOS add: ```-DCMAKE_OSX_DEPLOYMENT_TARGET=10.X where X is the OS version```
 1. ```make -j 8``` (8 is the number of cores) 
 1. ```git clone https://github.com/Punzo/SlicerAstro.git```
